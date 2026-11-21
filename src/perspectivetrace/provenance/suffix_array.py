@@ -228,7 +228,8 @@ class SuffixArrayProvenanceIndex:
                 char_offset=best_match.char_offset,
                 ngram_len=best_match.token_count,
                 cosine_sim=1.0,
-                nli_entailment_prob=1.0
+                nli_entailment_prob=1.0,
+                attention_coverage=1.0
             )
         
         return ProvenanceTrace(

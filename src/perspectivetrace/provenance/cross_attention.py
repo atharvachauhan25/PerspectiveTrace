@@ -5,13 +5,16 @@ Adapts token-level cross-attention analysis from the proposal:
 2. Teacher-forces the candidate claim through the decoder with `output_attentions=True`.
 3. Extracts decoder-to-encoder cross-attentions across the last 3 decoder layers.
 4. Computes alignment coverage for candidate paraphrase spans.
-
-Reference: PerspectiveTrace Formal Proposal §4.3 & Plan §4.3
 """
 
 from __future__ import annotations
 from typing import Optional, List, Tuple, Dict, Any
 import numpy as np
+
+
+# Alignment threshold scaling factor: A claim token is considered grounded/aligned
+# to the evidence if its maximum cross-attention weight exceeds 1.5x the uniform distribution baseline.
+ALIGNMENT_BOOST_FACTOR: float = 1.5
 
 
 class CrossAttentionAligner:
@@ -116,5 +119,5 @@ class CrossAttentionAligner:
         
         max_per_token = np.max(mat, axis=-1)
         uniform_thresh = 1.0 / max(1, mat.shape[1])
-        aligned = np.sum(max_per_token > (uniform_thresh * 1.5))
+        aligned = np.sum(max_per_token > (uniform_thresh * ALIGNMENT_BOOST_FACTOR))
         return float(aligned / len(max_per_token))

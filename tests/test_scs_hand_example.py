@@ -60,7 +60,7 @@ def test_hand_computed_scs_pass_and_bleed():
     assert res_a.diagnostic_status == "PASS"
 
     # Verify to_schema_detail converts to Nikunj's SCSDetail schema
-    detail = res_a.to_schema_detail()
+    detail = res_a.to_schema_detail(strict_gate=True)
     assert detail.status == "positive"
     assert detail.strict_gate_pass is True
 
@@ -77,9 +77,68 @@ def test_hand_computed_scs_pass_and_bleed():
 
     assert res_bleed.scs_score <= 0.0, "Stance bleed option must have SCS <= 0"
     assert res_bleed.diagnostic_status == "REVIEW"
-    bleed_detail = res_bleed.to_schema_detail()
+    bleed_detail = res_bleed.to_schema_detail(strict_gate=True)
     assert bleed_detail.status == "review_attribution"
     assert bleed_detail.strict_gate_pass is False
+
+
+def test_scs_empty_partition_returns_unavailable():
+    nli_scorer = MockNLIScorer()
+    p_comp = Passage(
+        passage_id="PASS-LEFT-089",
+        doc_id="DOC-LEFT-089",
+        partition_id="Left",
+        topic_id="fuel-subsidies",
+        title="Labor Watch",
+        text="Maintain targeted fuel price caps.",
+        char_start=0,
+        char_end=35,
+        source="MultiOpEd"
+    )
+    res_empty = compute_scs(
+        option_id="OPT-NO-DOCS",
+        target_stance="Right",
+        option_statement="Eliminate subsidies.",
+        own_partition_docs=[],
+        competing_partitions_docs={"Left": [p_comp]},
+        nli_scorer=nli_scorer
+    )
+    assert res_empty.diagnostic_status == "UNAVAILABLE"
+    detail = res_empty.to_schema_detail(strict_gate=False)
+    assert detail.status == "unavailable"
+    assert detail.strict_gate_pass is None
+    assert detail.own_partition_max is None
+
+
+def test_to_schema_detail_diagnostic_vs_strict_gate():
+    p_right = Passage(
+        passage_id="PASS-RIGHT-104",
+        doc_id="DOC-RIGHT-104",
+        partition_id="Right",
+        topic_id="fuel-subsidies",
+        title="Fiscal Review",
+        text="Eliminate fuel subsidies immediately to curb public deficit expansion.",
+        char_start=0,
+        char_end=72,
+        source="MultiOpEd"
+    )
+    nli_scorer = MockNLIScorer()
+    res = compute_scs(
+        option_id="OPT-A",
+        target_stance="Right",
+        option_statement="Eliminate fuel subsidies immediately.",
+        own_partition_docs=[p_right],
+        competing_partitions_docs={},
+        nli_scorer=nli_scorer
+    )
+    # Diagnostic mode: strict_gate_pass is None
+    diag_detail = res.to_schema_detail(strict_gate=False)
+    assert diag_detail.strict_gate_pass is None
+    assert diag_detail.status == "positive"
+
+    # Strict gate mode (Ablation A3): strict_gate_pass is True/False
+    strict_detail = res.to_schema_detail(strict_gate=True)
+    assert strict_detail.strict_gate_pass is True
 
 
 def test_lexical_scs_bci_form():

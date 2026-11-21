@@ -19,3 +19,11 @@ def test_cross_attention_alignment():
 
     coverage = aligner.compute_alignment_coverage(evidence, claim)
     assert coverage > 0.0, "Alignment coverage must be non-zero for overlapping semantics"
+
+
+def test_cross_attention_boost_factor_and_boundaries():
+    from perspectivetrace.provenance.cross_attention import ALIGNMENT_BOOST_FACTOR
+    assert ALIGNMENT_BOOST_FACTOR == 1.5
+
+    aligner = CrossAttentionAligner(use_mock=True)
+    assert aligner.compute_alignment_coverage("", "") == 0.0

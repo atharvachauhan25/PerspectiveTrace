@@ -119,3 +119,60 @@ def test_stopword_rarity_filter():
     claim = "This is what it was all about and then some."
     matches = index.find_all_matches(claim)
     assert len(matches) == 0, "Stopword-only spans must be dropped"
+
+
+def test_evaluate_claim_verbatim():
+    p = Passage(
+        passage_id="PASS-RIGHT-101",
+        doc_id="DOC-RIGHT-101",
+        partition_id="Right",
+        topic_id="fuel-subsidies",
+        title="Fiscal Realities",
+        text="Eliminating fuel subsidies will reduce federal debt expenditure by 1.8% annually across five years.",
+        char_start=0,
+        char_end=100,
+        source="MultiOpEd"
+    )
+    index = SuffixArrayProvenanceIndex(passages=[p], min_ngram=6)
+    claim = "As noted earlier, will reduce federal debt expenditure by 1.8% annually in projections."
+    trace = index.evaluate_claim_provenance(claim, target_partition="Right")
+
+    assert trace.provenance_type == "VERBATIM"
+    assert trace.source_id == "PASS-RIGHT-101"
+    assert trace.source_title == "Fiscal Realities"
+    assert trace.ngram_len >= 6
+    assert trace.char_offset is not None
+    assert trace.cosine_sim == 1.0
+    assert trace.nli_entailment_prob == 1.0
+
+
+def test_evaluate_claim_ungrounded():
+    p = Passage(
+        passage_id="PASS-RIGHT-101",
+        doc_id="DOC-RIGHT-101",
+        partition_id="Right",
+        topic_id="fuel-subsidies",
+        title="Fiscal Realities",
+        text="Eliminating fuel subsidies will reduce federal debt expenditure by 1.8% annually across five years.",
+        char_start=0,
+        char_end=100,
+        source="MultiOpEd"
+    )
+    index = SuffixArrayProvenanceIndex(passages=[p], min_ngram=6)
+    hallucinated_claim = "Quantum computing algorithms completely revolutionized space telemetry yesterday."
+    trace = index.evaluate_claim_provenance(hallucinated_claim, target_partition="Right")
+
+    assert trace.provenance_type == "UNGROUNDED"
+    assert trace.source_id is None
+    assert trace.char_offset is None
+    assert trace.ngram_len == 0
+
+
+def test_suffix_array_empty_passages():
+    index = SuffixArrayProvenanceIndex(passages=[], min_ngram=6)
+    matches = index.find_all_matches("Some arbitrary query claim statement.")
+    assert matches == []
+
+    trace = index.evaluate_claim_provenance("Some arbitrary query claim statement.", target_partition="Right")
+    assert trace.provenance_type == "UNGROUNDED"
+    assert trace.source_id is None

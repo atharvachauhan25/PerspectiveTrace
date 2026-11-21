@@ -32,23 +32,29 @@ class SCSResult:
     competing_winning_stance: Optional[str]
     best_own_doc_id: Optional[str]
     best_competing_doc_id: Optional[str]
-    diagnostic_status: str               # "PASS" (SCS > 0) or "REVIEW" (SCS <= 0)
+    diagnostic_status: str               # "PASS" (SCS > 0), "REVIEW" (SCS <= 0), or "UNAVAILABLE"
     lexical_scs: Optional[float] = None  # Extra E1 BCI form
 
-    def to_schema_detail(self) -> SCSDetail:
-        status_lit = "positive" if self.scs_score > 0 else "review_attribution"
+    def to_schema_detail(self, strict_gate: bool = False) -> SCSDetail:
+        if self.diagnostic_status == "UNAVAILABLE" or (self.best_own_doc_id is None and self.own_entailment <= 0.0):
+            status_lit = "unavailable"
+        elif self.scs_score > 0:
+            status_lit = "positive"
+        else:
+            status_lit = "review_attribution"
+
         return SCSDetail(
             position_id=self.option_id,
             assigned_partition=self.target_stance,
-            own_partition_max=round(self.own_entailment, 4),
+            own_partition_max=round(self.own_entailment, 4) if self.best_own_doc_id is not None else None,
             own_winning_source_id=self.best_own_doc_id,
             competing_partition=self.competing_winning_stance,
-            competing_partition_max=round(self.competing_max_entailment, 4),
+            competing_partition_max=round(self.competing_max_entailment, 4) if self.best_competing_doc_id is not None else None,
             competing_winning_source_id=self.best_competing_doc_id,
-            scs_nli=round(self.scs_score, 4),
+            scs_nli=round(self.scs_score, 4) if status_lit != "unavailable" else None,
             scs_lexical=round(self.lexical_scs, 4) if self.lexical_scs is not None else None,
             status=status_lit,
-            strict_gate_pass=self.scs_score > 0
+            strict_gate_pass=(bool(self.scs_score > 0) if status_lit != "unavailable" else False) if strict_gate else None
         )
 
 
@@ -77,7 +83,18 @@ def compute_scs(
     SCS(o_i) = phi_NLI(o_i, D(C_i)) - max_{j != i} phi_NLI(o_i, D(C_j))
     """
     if not own_partition_docs:
-        raise ValueError(f"Own partition docs for stance '{target_stance}' cannot be empty.")
+        return SCSResult(
+            option_id=option_id,
+            target_stance=target_stance,
+            scs_score=0.0,
+            own_entailment=0.0,
+            competing_max_entailment=0.0,
+            competing_winning_stance=None,
+            best_own_doc_id=None,
+            best_competing_doc_id=None,
+            diagnostic_status="UNAVAILABLE",
+            lexical_scs=None
+        )
 
     own_best_prob = -1.0
     own_best_doc_id = None
