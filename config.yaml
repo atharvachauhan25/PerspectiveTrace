@@ -10,6 +10,14 @@ paths:
   runs_dir: artifacts/runs
   cache_dir: artifacts/cache/llm
 
+corpus:
+  multioped_csv: data/raw/MultiOpEd.csv
+  multioped_sha1: 154970e842cf257390d26fd9f86a84efde9be089
+  processed_dir: data/processed
+  manifests_dir: artifacts/manifests
+  # "paragraph" is ThePerspective's own summary (near-copy of the gold perspective): never index it.
+  fallback_to_paragraph: false
+
 retrieval:
   dense_model: BAAI/bge-large-en-v1.5
   dense_query_instruction: "Represent this sentence for searching relevant passages: "
