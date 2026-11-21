@@ -18,6 +18,7 @@ dependencies = [
     "sentencepiece",
     "protobuf",
     "accelerate",
+    "pydivsufsort>=0.0.23",
     "pytest>=8.0",
 ]
 
