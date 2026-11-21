@@ -1,0 +1,129 @@
+project:
+  name: PerspectiveTrace
+  version: "0.1.0"
+  corpus_version: unfrozen
+  index_version: unfrozen
+
+paths:
+  data_dir: data
+  artifacts_dir: artifacts
+  runs_dir: artifacts/runs
+  cache_dir: artifacts/cache/llm
+
+retrieval:
+  dense_model: BAAI/bge-large-en-v1.5
+  dense_query_instruction: "Represent this sentence for searching relevant passages: "
+  bm25_k1: 0.9
+  bm25_b: 0.4
+  k_per_partition: 3
+  k_dev_grid: [2, 3, 5, 8]
+  passage_tokens: 250
+  passage_overlap: 50
+  evidence_token_budget: 2400
+
+provenance:
+  exact_min_ngram: 6
+  paraphrase_cosine_threshold: 0.82
+  paraphrase_nli_threshold: 0.50
+  flan_t5_model: google/flan-t5-base
+  flan_t5_layers: [-3, -2, -1]
+  flan_t5_coverage_threshold: null
+
+stance:
+  nli_model: cross-encoder/nli-deberta-v3-large
+  nli_max_length: 512
+  scs_mode: diagnostic
+
+agents:
+  max_repairs: 2
+  temperature: 0.2
+  max_tokens: 2048
+
+llm:
+  active_generator: gen-groq-qwen
+  fallback_generator: gen-local-7b
+  cache_enabled: true
+  profiles:
+    gen-groq-qwen:
+      provider: groq
+      model: qwen/qwen3.8-27b
+      base_url: https://api.groq.com/openai/v1
+      api_key_env: GROQ_API_KEY
+    gen-groq-gptoss:
+      provider: groq
+      model: openai/gpt-oss-20b
+      base_url: https://api.groq.com/openai/v1
+      api_key_env: GROQ_API_KEY
+    gen-local-7b:
+      provider: ollama
+      model: qwen2.5:7b
+      base_url: http://localhost:11434/v1
+      api_key_env: null
+    gen-local-3b:
+      provider: ollama
+      model: qwen2.5:3b
+      base_url: http://localhost:11434/v1
+      api_key_env: null
+    gen-gemini:
+      provider: gemini
+      model: gemini-2.5-flash
+      base_url: https://generativelanguage.googleapis.com/v1beta/openai/
+      api_key_env: GEMINI_API_KEY
+
+pilot_measured:
+  status: complete
+  date: "2026-11-21"
+  hardware:
+    python: "3.11.15"
+    torch: "2.15.0+cu132"
+    device: cuda
+    gpu_name: NVIDIA GeForce RTX 4050 Laptop GPU
+    vram_total_mb: 5770.8
+  models:
+    bge_large:
+      model: BAAI/bge-large-en-v1.5
+      revision: d4aa6901d3a41ba39fb536a557fa166f842b0e09
+      embedding_dim: 1024
+      encode_s: 0.3268
+      peak_vram_mb: 1287.4
+    deberta_nli:
+      model: cross-encoder/nli-deberta-v3-large
+      revision: bab4bc7178836f731dcfd18c06ca9def0a137712
+      id2label:
+        "0": contradiction
+        "1": entailment
+        "2": neutral
+      entail_index: 1
+      infer_s: 0.1242
+      peak_vram_mb: 1700.1
+      sample_scs_nli: 0.9979
+    flan_t5:
+      model: google/flan-t5-base
+      revision: 7bcac572ce56db69c1ea7c8af255c5d7c9672fc2
+      attn_implementation: eager
+      cross_attn_shape_LHDE: [12, 12, 12, 29]
+      forward_s: 0.0926
+      peak_vram_mb: 961.2
+  generators:
+    frozen_choice: gen-groq-qwen (qwen/qwen3.8-27b)
+    gen-groq-qwen:
+      model: qwen/qwen3.8-27b
+      schema_passed: true
+      no_invented_proposal_b: true
+      tool_call_passed: true
+      schema_latency_s: 0.8475
+      tool_latency_s: 0.222
+    gen-groq-gptoss:
+      model: openai/gpt-oss-20b
+      schema_passed: true
+      no_invented_proposal_b: true
+      tool_call_passed: true
+      schema_latency_s: 2.3434
+      tool_latency_s: 0.4653
+    gen-local-7b:
+      model: qwen2.5:7b
+      schema_passed: true
+      no_invented_proposal_b: true
+      tool_call_passed: true
+      schema_latency_s: 30.9031
+      tool_latency_s: 1.3671

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=69.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perspectivetrace"
+version = "0.1.0"
+description = "Retrieval and provenance-grounded reporting of reactions and perspectives from polarized news corpora."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+    "openai>=1.50",
+    "torch",
+    "transformers>=4.45",
+    "sentence-transformers>=3.0",
+    "sentencepiece",
+    "protobuf",
+    "accelerate",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+perspectivetrace = "perspectivetrace.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
