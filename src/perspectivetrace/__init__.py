@@ -3,6 +3,7 @@
 from perspectivetrace.schemas import (
     AttemptRecord,
     AuditReport,
+    Decomposition,
     Doc,
     Document,
     DocumentedItem,
@@ -25,6 +26,7 @@ __all__ = [
     "__version__",
     "AttemptRecord",
     "AuditReport",
+    "Decomposition",
     "Doc",
     "Document",
     "DocumentedItem",

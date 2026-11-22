@@ -3,12 +3,13 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 
 from perspectivetrace import corpus_cli
 from perspectivetrace.config import compute_config_hash, load_config
-from perspectivetrace.run_logger import get_git_revision
+from perspectivetrace.run_logger import RunLogger, get_git_revision
 
 
 def _cmd_check_config(config_path: str) -> int:
@@ -44,8 +45,85 @@ def build_parser() -> argparse.ArgumentParser:
 
     check_p = sub.add_parser("check-config", help="Validate config.yaml and print hashes/model status.")
     check_p.add_argument("--config", default="config.yaml", help="Path to config.yaml")
+
+    run_p = sub.add_parser("run", help="Run the end-to-end PerspectiveTrace LangGraph pipeline on a query.")
+    run_p.add_argument("query", help="Contested policy or editorial query")
+    run_p.add_argument("--query-id", default="q-cli", help="Query identifier for run logging")
+    run_p.add_argument("--config", default="config.yaml", help="Path to config.yaml")
+    run_p.add_argument(
+        "--system",
+        default="perspectivetrace",
+        choices=["perspectivetrace", "a1_no_partition", "a2_no_provenance", "a3_strict_scs"],
+    )
+    run_p.add_argument("--mode", default="hybrid", choices=["hybrid", "bm25", "dense"])
+    run_p.add_argument("--encoder", default="bge", choices=["bge", "hash"])
+    run_p.add_argument("--output", default="artifacts/runs/cli_runs.jsonl", help="JSONL RunRecord log path")
+    run_p.add_argument("--mock-nli", action="store_true", help="Use lightweight mock NLI instead of DeBERTa")
+    run_p.add_argument("--no-paraphrase", action="store_true", help="Skip dense cosine paraphrase fallback")
+
     corpus_cli.register(sub)  # ingest, embed, build-indexes, retrieve, eval-retrieval (Aaditya)
     return parser
+
+
+def _cmd_run(args: argparse.Namespace) -> int:
+    from perspectivetrace.agents import make_paraphrase_verifier, run_pipeline
+    from perspectivetrace.llm import LLMClient
+    from perspectivetrace.provenance.nli import DeBERTaNLIScorer
+
+    cfg = load_config(args.config)
+    ret = corpus_cli.load_retriever(cfg, args.encoder, args.mode != "bm25")
+    llm = LLMClient(cfg)
+    nli = DeBERTaNLIScorer(
+        model_name=cfg.get("stance", {}).get("nli_model", "cross-encoder/nli-deberta-v3-large"),
+        use_mock=args.mock_nli,
+    )
+    prov_cfg = cfg.get("provenance", {})
+    paraphrase_fn = None
+    if not args.no_paraphrase and ret.encoder is not None:
+        paraphrase_fn = make_paraphrase_verifier(
+            ret.encoder,
+            nli,
+            cos_threshold=float(prov_cfg.get("paraphrase_cosine_threshold", 0.82)),
+            nli_threshold=float(prov_cfg.get("paraphrase_nli_threshold", 0.50)),
+        )
+
+    logger = RunLogger(args.output, cfg)
+    record, tool_trace = run_pipeline(
+        args.query,
+        config=cfg,
+        retriever=ret,
+        llm=llm,
+        nli_scorer=nli,
+        query_id=args.query_id,
+        system_id=args.system,
+        mode=args.mode,
+        paraphrase_fn=paraphrase_fn,
+        logger=logger,
+    )
+
+    print(f"Run ID   : {record.run_id}")
+    print(f"Status   : {record.status} (attempts={len(record.attempts)}, latency={record.total_latency_s}s)")
+    print(f"Tokens   : {record.total_prompt_tokens} in / {record.total_completion_tokens} out")
+    print(f"Log file : {args.output}")
+    if record.error_message:
+        print(f"Error    : {record.error_message}", file=sys.stderr)
+    if record.attempts and record.attempts[-1].audit_report:
+        last_audit = record.attempts[-1].audit_report
+        counts = {"VERBATIM": 0, "PARAPHRASE": 0, "UNGROUNDED": 0}
+        for t in last_audit.provenance_traces:
+            counts[t.provenance_type] = counts.get(t.provenance_type, 0) + 1
+        scs_vals = [(s.position_id, s.assigned_partition, s.scs_nli, s.status) for s in last_audit.scs_details]
+        print(f"Provenance (last attempt): {counts}")
+        print(f"SCS details              : {scs_vals}")
+        if last_audit.framing_audit:
+            print(f"Framing balance delta    : {last_audit.framing_audit.framing_balance}")
+    if record.final_report is not None:
+        print("\n=== LEGACY DILEMMA CARD ===")
+        print(json.dumps(record.final_report.to_legacy_dilemma_card(), indent=2))
+    elif record.attempts and record.attempts[-1].audit_report:
+        print("Rejection reasons:", record.attempts[-1].audit_report.rejection_reasons)
+    print(f"Trace steps recorded: {len(tool_trace)}")
+    return 0 if record.status in {"approved", "failed_audit", "insufficient_evidence"} else 1
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -53,6 +131,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.command == "check-config":
         return _cmd_check_config(args.config)
+    if args.command == "run":
+        return _cmd_run(args)
     result = corpus_cli.dispatch(args)
     return 1 if result is None else result
 

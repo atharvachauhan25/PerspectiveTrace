@@ -12,6 +12,7 @@ dependencies = [
     "pydantic>=2.7",
     "pyyaml>=6.0",
     "openai>=1.50",
+    "langgraph>=0.2",
     "torch",
     "transformers>=4.45",
     "sentence-transformers>=3.0",

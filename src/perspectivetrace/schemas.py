@@ -311,3 +311,27 @@ class RunRecord(BaseModel):
         if self.status == "approved" and self.final_report is None:
             raise ValueError(f"Run {self.run_id} has status='approved' but final_report is None.")
         return self
+
+
+class Decomposition(BaseModel):
+    """Structured query decomposition produced by the Decomposer node."""
+
+    query: str
+    issue: str
+    actors: list[str] = Field(default_factory=list)
+    candidate_axes: list[str] = Field(default_factory=list)
+    selected_partitions: list[str] = Field(default_factory=list)
+    sub_queries: dict[str, str] = Field(default_factory=dict)
+
+    @model_validator(mode="after")
+    def _validate_partitions_and_subqueries(self) -> Decomposition:
+        if not self.selected_partitions:
+            raise ValueError("Decomposition must select at least one partition.")
+        for pid in self.selected_partitions:
+            sub_q = self.sub_queries.get(pid, "")
+            if not isinstance(sub_q, str) or not sub_q.strip():
+                raise ValueError(
+                    f"Decomposition selected partition {pid!r} but sub_queries[{pid!r}] is missing or empty."
+                )
+        return self
+
