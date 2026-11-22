@@ -34,3 +34,19 @@ All shared Pydantic contracts live in `src/perspectivetrace/schemas.py`. Every c
 - **FACTOID** (Rawte et al., TrustNLP 2025, arXiv:2403.19113): Motivates entity/number/date/negation verification alongside plain textual entailment.
 - **HILT** (Rawte et al., EMNLP 2023, arXiv:2310.04988): Hallucination error taxonomy used to categorize rejected claims.
 - **Wallat et al.** (ICTIR 2025, arXiv:2412.18004): Counterfactual citation faithfulness perturbation protocol (removal and swap/plant).
+
+## Corpus & Retrieval (Aaditya)
+
+```bash
+./scripts/get_multioped.sh                                  # data/raw/MultiOpEd.csv (never commit it)
+uv run python -m perspectivetrace.cli ingest                # documents, passages, ledger, stats, draft queries
+uv run python -m perspectivetrace.cli embed                 # BGE-large passage vectors (GPU, ~minutes)
+uv run python -m perspectivetrace.cli build-indexes         # BM25 + FAISS per partition (A, B) and pooled
+uv run python -m perspectivetrace.cli retrieve "Is it right to tear down statues some see as problematic?"
+uv run python -m perspectivetrace.cli eval-retrieval --split dev
+```
+
+Data facts recorded in `artifacts/manifests/ledger_multioped.json`: 1,397 question pairs; 210 editorials are the
+literal string "N/A" and 4 are exact duplicates (all excluded); stance is issue-relative (A = argues yes to its own
+question, B = argues no), not left/right ideology; the gold `original_text`/`paragraph` fields are never indexed.
+The train/dev/test split reproduces the MultiOpEd authors' code exactly (seed 4, 70/10/20; tested).

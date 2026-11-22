@@ -20,6 +20,10 @@ dependencies = [
     "accelerate",
     "pydivsufsort>=0.0.23",
     "pytest>=8.0",
+    "bm25s>=0.3.16",
+    "PyStemmer>=3.1",
+    "faiss-cpu>=1.16",
+    "numpy>=2.0",
 ]
 
 [project.scripts]

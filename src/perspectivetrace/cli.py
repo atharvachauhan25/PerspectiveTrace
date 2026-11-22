@@ -6,6 +6,7 @@ import argparse
 import os
 import sys
 
+from perspectivetrace import corpus_cli
 from perspectivetrace.config import compute_config_hash, load_config
 from perspectivetrace.run_logger import get_git_revision
 
@@ -43,6 +44,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     check_p = sub.add_parser("check-config", help="Validate config.yaml and print hashes/model status.")
     check_p.add_argument("--config", default="config.yaml", help="Path to config.yaml")
+    corpus_cli.register(sub)  # ingest, embed, build-indexes, retrieve, eval-retrieval (Aaditya)
     return parser
 
 
@@ -51,7 +53,8 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     if args.command == "check-config":
         return _cmd_check_config(args.config)
-    return 1
+    result = corpus_cli.dispatch(args)
+    return 1 if result is None else result
 
 
 if __name__ == "__main__":
