@@ -12,3 +12,7 @@ artifacts/runs/hardware_pilot_report.json
 data/raw/
 data/processed/
 .DS_Store
+
+# Aaditya: stand-in (hash) encoder outputs are smoke tests, never results
+artifacts/manifests/embed_hash.json
+artifacts/tables/*_hash_*

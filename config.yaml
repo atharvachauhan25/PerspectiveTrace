@@ -18,6 +18,13 @@ corpus:
   # "paragraph" is ThePerspective's own summary (near-copy of the gold perspective): never index it.
   fallback_to_paragraph: false
 
+splits:
+  seed: 4            # reproduces the MultiOpEd authors' 70/10/20 split (utils.py, random.Random(4))
+  n_test_queries: 30
+  n_dev_queries: 10
+  per_group_test: 5
+  selection_seed: 2026
+
 retrieval:
   dense_model: BAAI/bge-large-en-v1.5
   dense_query_instruction: "Represent this sentence for searching relevant passages: "
@@ -25,9 +32,13 @@ retrieval:
   bm25_b: 0.4
   k_per_partition: 3
   k_dev_grid: [2, 3, 5, 8]
-  passage_tokens: 250
+  passage_tokens: 250          # counted in whitespace words until the generator tokenizer is frozen
   passage_overlap: 50
   evidence_token_budget: 2400
+  index_dir: artifacts/indexes
+  hybrid_rrf_k: 60
+  candidates_per_retriever: 50
+  embed_batch_size: 32
 
 provenance:
   exact_min_ngram: 6

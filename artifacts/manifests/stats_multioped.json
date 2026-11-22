@@ -1,0 +1,16 @@
+{
+  "documents": 2580,
+  "passages": 12777,
+  "docs_per_partition": {
+    "A": 1305,
+    "B": 1275
+  },
+  "passages_per_partition": {
+    "A": 6524,
+    "B": 6253
+  },
+  "doc_words_mean": 935.6,
+  "doc_words_median": 811.5,
+  "passage_words_mean": 217.5,
+  "passages_per_doc_mean": 4.95
+}

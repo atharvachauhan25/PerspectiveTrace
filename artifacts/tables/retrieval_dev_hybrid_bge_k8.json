@@ -1,0 +1,14 @@
+{
+  "split": "dev",
+  "mode": "hybrid",
+  "encoder": "bge",
+  "n_queries": 112,
+  "k": 8,
+  "k_per_partition": 3,
+  "token_budget": 2400,
+  "recall@8_per_partition": 0.812,
+  "ndcg@8_per_partition": 0.677,
+  "stance_balance_partitioned": 1.0,
+  "stance_balance_pooled": 0.579,
+  "pooled_own_editorial_coverage": 0.679
+}
