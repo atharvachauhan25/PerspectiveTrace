@@ -1,0 +1,247 @@
+{
+  "report_id": "REF-MOE-0272",
+  "query_topic": "do \"sin taxes\" on unhealthy foods work?",
+  "neutral_framing": "Governments use or consider taxes on sugary drinks, alcohol, tobacco and unhealthy foods, and disagree about whether these taxes improve health without harming the poor.",
+  "fronts": [
+    {
+      "front_id": "front-A",
+      "partition_id": "A",
+      "stance_label": "Sin taxes reduce harmful consumption, including among the poor",
+      "reactions": [
+        {
+          "item_id": "A-reaction-1",
+          "statement": "The experts analysed the effects of taxes on sugary drinks, tobacco and alcohol in countries that have introduced them and found that the criticism that they are regressive – penalising the poorest – is unfounded.",
+          "speaker": "Sarah Boseley (reporting a Lancet analysis)",
+          "outlet": "The Guardian",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "The experts analysed the effects of taxes on sugary drinks, tobacco and alcohol in countries that have introduced them and found that the criticism that they are regressive – penalising the poorest – is unfounded.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0272-A-p001",
+              "source_title": "do \"sin taxes\" on unhealthy foods work?",
+              "char_offset": [
+                158,
+                371
+              ],
+              "claim_char_offset": [
+                0,
+                213
+              ],
+              "ngram_len": 35,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-2",
+          "statement": "In Mexico, the introduction of a sugary drinks tax resulted in an average of 4.2 litres less of soft drinks purchased per person, with a 17% decrease in purchases among lower income groups and almost no change in higher income groups.",
+          "speaker": "Sarah Boseley (reporting a Lancet analysis)",
+          "outlet": "The Guardian",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "In Mexico, the introduction of a sugary drinks tax resulted in an average of 4.2 litres less of soft drinks purchased per person, with a 17% decrease in purchases among lower income groups and almost no change in higher income groups.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0272-A-p002",
+              "source_title": "do \"sin taxes\" on unhealthy foods work?",
+              "char_offset": [
+                265,
+                499
+              ],
+              "claim_char_offset": [
+                0,
+                234
+              ],
+              "ngram_len": 41,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "A-proposal-1",
+          "statement": "there is much more governments should be doing – in both high and low income countries – to consider the careful introduction of taxes on other unhealthy products like soft drinks and snacks",
+          "speaker": "Dr Rachel Nugent, RTI International",
+          "outlet": "The Guardian",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "there is much more governments should be doing – in both high and low income countries – to consider the careful introduction of taxes on other unhealthy products like soft drinks and snacks",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0272-A-p002",
+              "source_title": "do \"sin taxes\" on unhealthy foods work?",
+              "char_offset": [
+                1032,
+                1222
+              ],
+              "claim_char_offset": [
+                0,
+                190
+              ],
+              "ngram_len": 33,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    },
+    {
+      "front_id": "front-B",
+      "partition_id": "B",
+      "stance_label": "Sin taxes often fail and cause unintended harm",
+      "reactions": [
+        {
+          "item_id": "B-reaction-1",
+          "statement": "However, the technical merits of taxes like these are lacking and, worse, they’re often liable for inadvertent harm.",
+          "speaker": "Michael Shindler",
+          "outlet": "RealClearHealth",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "However, the technical merits of taxes like these are lacking and, worse, they’re often liable for inadvertent harm.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0272-B-p000",
+              "source_title": "do \"sin taxes\" on unhealthy foods work?",
+              "char_offset": [
+                580,
+                696
+              ],
+              "claim_char_offset": [
+                0,
+                116
+              ],
+              "ngram_len": 18,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-2",
+          "statement": "According to the ABS, while there was a commendable reduction in the consumption of alcopops in the three years following the tax’s introduction, consumption of much stronger pure spirits increased by about 20 percent.",
+          "speaker": "Michael Shindler",
+          "outlet": "RealClearHealth",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "According to the ABS, while there was a commendable reduction in the consumption of alcopops in the three years following the tax’s introduction, consumption of much stronger pure spirits increased by about 20 percent.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0272-B-p002",
+              "source_title": "do \"sin taxes\" on unhealthy foods work?",
+              "char_offset": [
+                700,
+                918
+              ],
+              "claim_char_offset": [
+                0,
+                218
+              ],
+              "ngram_len": 34,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-3",
+          "statement": "Only a disappointing seven percent of Danes reportedly reduced their consumption of affected goods.",
+          "speaker": "Michael Shindler",
+          "outlet": "RealClearHealth",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Only a disappointing seven percent of Danes reportedly reduced their consumption of affected goods.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0272-B-p003",
+              "source_title": "do \"sin taxes\" on unhealthy foods work?",
+              "char_offset": [
+                150,
+                249
+              ],
+              "claim_char_offset": [
+                0,
+                99
+              ],
+              "ngram_len": 14,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "B-proposal-1",
+          "statement": "Burke is right; lawmakers should refrain from experimenting with historically unreliable legislative mechanisms like sin taxes lest they join the ranks of all those who’ve learned the hard way that good policy requires more than good intentions.",
+          "speaker": "Michael Shindler",
+          "outlet": "RealClearHealth",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Burke is right; lawmakers should refrain from experimenting with historically unreliable legislative mechanisms like sin taxes lest they join the ranks of all those who’ve learned the hard way that good policy requires more than good intentions.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0272-B-p003",
+              "source_title": "do \"sin taxes\" on unhealthy foods work?",
+              "char_offset": [
+                712,
+                957
+              ],
+              "claim_char_offset": [
+                0,
+                245
+              ],
+              "ngram_len": 37,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    }
+  ],
+  "coverage_status": "full",
+  "coverage_gaps": [],
+  "framing_balance": null
+}

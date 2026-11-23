@@ -1,0 +1,309 @@
+{
+  "report_id": "REF-MOE-0355",
+  "query_topic": "should plastic straws be banned?",
+  "neutral_framing": "Cities and states are weighing restrictions on single-use plastic straws, balancing plastic waste against the needs of people who rely on straws to drink.",
+  "fronts": [
+    {
+      "front_id": "front-A",
+      "partition_id": "A",
+      "stance_label": "Straws are a significant plastic-waste problem",
+      "reactions": [
+        {
+          "item_id": "A-reaction-1",
+          "statement": "So yes, little straws are a big problem.",
+          "speaker": "Los Angeles Times Editorial Board",
+          "outlet": "Los Angeles Times",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "So yes, little straws are a big problem.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-A-p002",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                424,
+                464
+              ],
+              "claim_char_offset": [
+                0,
+                40
+              ],
+              "ngram_len": 8,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-2",
+          "statement": "Plastic straws are commonly found during beach clean-ups, which is a good indicator of their presence in the ocean.",
+          "speaker": "Los Angeles Times Editorial Board",
+          "outlet": "Los Angeles Times",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Plastic straws are commonly found during beach clean-ups, which is a good indicator of their presence in the ocean.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-A-p001",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                983,
+                1098
+              ],
+              "claim_char_offset": [
+                0,
+                115
+              ],
+              "ngram_len": 19,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-3",
+          "statement": "Government-mandated bans and restrictions on consumer products ought to be a last resort, but they could and should be deployed when other conservation efforts have failed.",
+          "speaker": "Los Angeles Times Editorial Board",
+          "outlet": "Los Angeles Times",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Government-mandated bans and restrictions on consumer products ought to be a last resort, but they could and should be deployed when other conservation efforts have failed.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-A-p002",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                1314,
+                1486
+              ],
+              "claim_char_offset": [
+                0,
+                172
+              ],
+              "ngram_len": 26,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "A-proposal-1",
+          "statement": "A straws-on-request policy, which would be easy for restaurants to adopt, could make an immediate difference.",
+          "speaker": "Los Angeles Times Editorial Board",
+          "outlet": "Los Angeles Times",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "A straws-on-request policy, which would be easy for restaurants to adopt, could make an immediate difference.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-A-p002",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                541,
+                650
+              ],
+              "claim_char_offset": [
+                0,
+                109
+              ],
+              "ngram_len": 16,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    },
+    {
+      "front_id": "front-B",
+      "partition_id": "B",
+      "stance_label": "Bans harm disabled people who rely on plastic straws",
+      "reactions": [
+        {
+          "item_id": "B-reaction-1",
+          "statement": "I have used plastic straws my entire life because I cannot pick up a cup.",
+          "speaker": "Robyn Powell",
+          "outlet": "HuffPost",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "I have used plastic straws my entire life because I cannot pick up a cup.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-B-p000",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                1138,
+                1211
+              ],
+              "claim_char_offset": [
+                0,
+                73
+              ],
+              "ngram_len": 15,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-2",
+          "statement": "For example, metal and bamboo straws can be dangerous for people with Parkinson’s disease because they are too strong.",
+          "speaker": "Robyn Powell",
+          "outlet": "HuffPost",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "For example, metal and bamboo straws can be dangerous for people with Parkinson’s disease because they are too strong.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-B-p001",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                1116,
+                1234
+              ],
+              "claim_char_offset": [
+                0,
+                118
+              ],
+              "ngram_len": 19,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-3",
+          "statement": "Banning plastic straws entirely is not the answer.",
+          "speaker": "Robyn Powell",
+          "outlet": "HuffPost",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Banning plastic straws entirely is not the answer.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-B-p004",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                1326,
+                1376
+              ],
+              "claim_char_offset": [
+                0,
+                50
+              ],
+              "ngram_len": 8,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "B-proposal-1",
+          "statement": "That said, we should not and cannot give up on trying to reduce our plastic use, and I fully support cutting down on plastic straws by making them available only upon request.",
+          "speaker": "Robyn Powell",
+          "outlet": "HuffPost",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "That said, we should not and cannot give up on trying to reduce our plastic use, and I fully support cutting down on plastic straws by making them available only upon request.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-B-p002",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                926,
+                1101
+              ],
+              "claim_char_offset": [
+                0,
+                175
+              ],
+              "ngram_len": 32,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-proposal-2",
+          "statement": "It’s critical that straw manufacturers engage with the disability community to explore new, environmentally friendly straws that meet the needs of those who need them the most: people with disabilities.",
+          "speaker": "Robyn Powell",
+          "outlet": "HuffPost",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "It’s critical that straw manufacturers engage with the disability community to explore new, environmentally friendly straws that meet the needs of those who need them the most: people with disabilities.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0355-B-p004",
+              "source_title": "should plastic straws be banned?",
+              "char_offset": [
+                182,
+                384
+              ],
+              "claim_char_offset": [
+                0,
+                202
+              ],
+              "ngram_len": 30,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    }
+  ],
+  "coverage_status": "full",
+  "coverage_gaps": [],
+  "framing_balance": null
+}

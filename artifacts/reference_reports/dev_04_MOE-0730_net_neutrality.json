@@ -1,0 +1,278 @@
+{
+  "report_id": "REF-MOE-0730",
+  "query_topic": "how will the net neutrality repeal affect us?",
+  "neutral_framing": "The FCC moved to repeal its 2015 net neutrality rules, which classified broadband under Title II and required internet providers to treat traffic equally.",
+  "fronts": [
+    {
+      "front_id": "front-A",
+      "partition_id": "A",
+      "stance_label": "FCC internet regulation harms speech and competition",
+      "reactions": [
+        {
+          "item_id": "A-reaction-1",
+          "statement": "Don’t believe the arguments pushed by ‘net neutrality’ activists: The government does more harm than good by interfering in the World Wide Web.",
+          "speaker": "Brent Skorup",
+          "outlet": "National Review",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Don’t believe the arguments pushed by ‘net neutrality’ activists: The government does more harm than good by interfering in the World Wide Web.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0730-A-p000",
+              "source_title": "how will the net neutrality repeal affect us?",
+              "char_offset": [
+                29,
+                172
+              ],
+              "claim_char_offset": [
+                0,
+                143
+              ],
+              "ngram_len": 23,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-2",
+          "statement": "Congress learned long ago that the FCC interprets silence about a new technology as an invitation to regulate.",
+          "speaker": "Brent Skorup",
+          "outlet": "National Review",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Congress learned long ago that the FCC interprets silence about a new technology as an invitation to regulate.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0730-A-p002",
+              "source_title": "how will the net neutrality repeal affect us?",
+              "char_offset": [
+                949,
+                1059
+              ],
+              "claim_char_offset": [
+                0,
+                110
+              ],
+              "ngram_len": 18,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-3",
+          "statement": "No startup or broadband provider should spend precious time and capital navigating the Title II labyrinth.",
+          "speaker": "Brent Skorup",
+          "outlet": "National Review",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "No startup or broadband provider should spend precious time and capital navigating the Title II labyrinth.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0730-A-p006",
+              "source_title": "how will the net neutrality repeal affect us?",
+              "char_offset": [
+                729,
+                835
+              ],
+              "claim_char_offset": [
+                0,
+                106
+              ],
+              "ngram_len": 16,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "A-proposal-1",
+          "statement": "Hopefully, the FCC will ignore the noise and restore the Internet, free of federal regulation and special interests.",
+          "speaker": "Brent Skorup",
+          "outlet": "National Review",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Hopefully, the FCC will ignore the noise and restore the Internet, free of federal regulation and special interests.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0730-A-p006",
+              "source_title": "how will the net neutrality repeal affect us?",
+              "char_offset": [
+                836,
+                952
+              ],
+              "claim_char_offset": [
+                0,
+                116
+              ],
+              "ngram_len": 18,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    },
+    {
+      "front_id": "front-B",
+      "partition_id": "B",
+      "stance_label": "Repeal lets a few providers pick winners and raise prices",
+      "reactions": [
+        {
+          "item_id": "B-reaction-1",
+          "statement": "There are going to be fast lanes and slow lanes",
+          "speaker": "Gigi Sohn",
+          "outlet": "Rolling Stone",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "There are going to be fast lanes and slow lanes",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0730-B-p001",
+              "source_title": "how will the net neutrality repeal affect us?",
+              "char_offset": [
+                439,
+                486
+              ],
+              "claim_char_offset": [
+                0,
+                47
+              ],
+              "ngram_len": 10,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-2",
+          "statement": "Allowing those with the wherewithal to pay for faster access to the Internet gives big, incumbent companies a huge advantage over smaller startups.",
+          "speaker": "Andrew Leonard",
+          "outlet": "Rolling Stone",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Allowing those with the wherewithal to pay for faster access to the Internet gives big, incumbent companies a huge advantage over smaller startups.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0730-B-p002",
+              "source_title": "how will the net neutrality repeal affect us?",
+              "char_offset": [
+                1051,
+                1198
+              ],
+              "claim_char_offset": [
+                0,
+                147
+              ],
+              "ngram_len": 23,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-3",
+          "statement": "According to the FCC, almost 50 million US homes (out of 118 million total) have access to only one, (or none at all), high speed broadband provider.",
+          "speaker": "Andrew Leonard",
+          "outlet": "Rolling Stone",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "According to the FCC, almost 50 million US homes (out of 118 million total) have access to only one, (or none at all), high speed broadband provider.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0730-B-p003",
+              "source_title": "how will the net neutrality repeal affect us?",
+              "char_offset": [
+                1047,
+                1196
+              ],
+              "claim_char_offset": [
+                0,
+                149
+              ],
+              "ngram_len": 27,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "B-proposal-1",
+          "statement": "Congress has the power to pass legislation restoring net neutrality.",
+          "speaker": "Andrew Leonard",
+          "outlet": "Rolling Stone",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Congress has the power to pass legislation restoring net neutrality.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0730-B-p005",
+              "source_title": "how will the net neutrality repeal affect us?",
+              "char_offset": [
+                261,
+                329
+              ],
+              "claim_char_offset": [
+                0,
+                68
+              ],
+              "ngram_len": 10,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    }
+  ],
+  "coverage_status": "full",
+  "coverage_gaps": [],
+  "framing_balance": null
+}
