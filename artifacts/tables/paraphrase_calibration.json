@@ -1,0 +1,648 @@
+{
+  "benchmark_size": 50,
+  "true_positives": 6,
+  "false_positives": 1,
+  "true_negatives": 24,
+  "false_negatives": 19,
+  "accuracy": 0.6,
+  "precision": 0.8571,
+  "recall": 0.24,
+  "f1_score": 0.375,
+  "calibrated_thresholds": {
+    "cosine_cutoff": 0.82,
+    "nli_entailment_cutoff": 0.5,
+    "cross_attention_coverage_cutoff": 0.4
+  },
+  "backends": {
+    "encoder_is_mock": true,
+    "nli_is_mock": true,
+    "aligner_is_mock": true
+  },
+  "records": [
+    {
+      "pair_id": "CALIB-01",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": true,
+      "status": "TP",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.75,
+      "attention_coverage": 0.4706,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-02",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": true,
+      "status": "TP",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.6885,
+      "attention_coverage": 0.4615,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-03",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.8178,
+      "nli_entailment_prob": 0.4115,
+      "attention_coverage": 0.25,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-04",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": true,
+      "status": "TP",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.5962,
+      "attention_coverage": 0.4615,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-05",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": true,
+      "status": "TP",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.65,
+      "attention_coverage": 0.5,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-06",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7817,
+      "nli_entailment_prob": 0.3192,
+      "attention_coverage": 0.2308,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-07",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": true,
+      "status": "TP",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.55,
+      "attention_coverage": 0.5,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-08",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7453,
+      "nli_entailment_prob": 0.1214,
+      "attention_coverage": 0.1538,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-09",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": true,
+      "status": "TP",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.65,
+      "attention_coverage": 0.5833,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-10",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.9757,
+      "nli_entailment_prob": 0.3735,
+      "attention_coverage": 0.3529,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-11",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7057,
+      "nli_entailment_prob": 0.2929,
+      "attention_coverage": 0.2143,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-12",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7932,
+      "nli_entailment_prob": 0.3786,
+      "attention_coverage": 0.3077,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-13",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7481,
+      "nli_entailment_prob": 0.35,
+      "attention_coverage": 0.25,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-14",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7282,
+      "nli_entailment_prob": 0.35,
+      "attention_coverage": 0.25,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-15",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.6521,
+      "nli_entailment_prob": 0.2773,
+      "attention_coverage": 0.1818,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-16",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7481,
+      "nli_entailment_prob": 0.3864,
+      "attention_coverage": 0.2727,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-17",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7057,
+      "nli_entailment_prob": 0.175,
+      "attention_coverage": 0.1875,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-18",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.1146,
+      "nli_entailment_prob": 0.2269,
+      "attention_coverage": 0.1538,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-19",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.8428,
+      "nli_entailment_prob": 0.325,
+      "attention_coverage": 0.3125,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-20",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.1155,
+      "nli_entailment_prob": 0.1214,
+      "attention_coverage": 0.1429,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-21",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7923,
+      "nli_entailment_prob": 0.3192,
+      "attention_coverage": 0.3077,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-22",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7661,
+      "nli_entailment_prob": 0.2929,
+      "attention_coverage": 0.2667,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-23",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.7172,
+      "nli_entailment_prob": 0.27,
+      "attention_coverage": 0.1429,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-24",
+      "category": "syntactic_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.8627,
+      "nli_entailment_prob": 0.2324,
+      "attention_coverage": 0.25,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-25",
+      "category": "lexical_paraphrase",
+      "ground_truth": true,
+      "predicted": false,
+      "status": "FN",
+      "cosine_sim": 0.9331,
+      "nli_entailment_prob": 0.4,
+      "attention_coverage": 0.3125,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-26",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.9167,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-27",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.75,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-28",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.7273,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-29",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.8828,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.3333,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-30",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.6,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-31",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.8062,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.3636,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-32",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.5385,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-33",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.5833,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-34",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.9929,
+      "nli_entailment_prob": 0.05,
+      "attention_coverage": 0.5833,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-35",
+      "category": "contradiction_inversion",
+      "ground_truth": false,
+      "predicted": true,
+      "status": "FP",
+      "cosine_sim": 0.9318,
+      "nli_entailment_prob": 0.6045,
+      "attention_coverage": 0.4545,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-36",
+      "category": "numerical_hallucination",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 1.0,
+      "attention_coverage": 0.9231,
+      "num_mismatch": true,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-37",
+      "category": "numerical_hallucination",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.67,
+      "attention_coverage": 0.6429,
+      "num_mismatch": true,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-38",
+      "category": "entity_hallucination",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.7808,
+      "attention_coverage": 0.6923,
+      "num_mismatch": false,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-39",
+      "category": "numerical_hallucination",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 1.0,
+      "attention_coverage": 0.9286,
+      "num_mismatch": true,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-40",
+      "category": "date_hallucination",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.8731,
+      "attention_coverage": 0.7692,
+      "num_mismatch": true,
+      "factoid_flags": [
+        "numeric_mismatch",
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-41",
+      "category": "numerical_hallucination",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.8929,
+      "attention_coverage": 0.8462,
+      "num_mismatch": true,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-42",
+      "category": "entity_hallucination",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.85,
+      "attention_coverage": 0.75,
+      "num_mismatch": false,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-43",
+      "category": "numerical_hallucination",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 1.0,
+      "nli_entailment_prob": 0.95,
+      "attention_coverage": 0.9091,
+      "num_mismatch": true,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-44",
+      "category": "ungrounded_topic",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.0948,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 0.0,
+      "num_mismatch": false,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-45",
+      "category": "ungrounded_topic",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.0,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 0.0,
+      "num_mismatch": false,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-46",
+      "category": "ungrounded_topic",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.0,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 0.0,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-47",
+      "category": "ungrounded_topic",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.0,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 0.0,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-48",
+      "category": "ungrounded_topic",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.0669,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 0.0,
+      "num_mismatch": false,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CALIB-49",
+      "category": "ungrounded_topic",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.6967,
+      "nli_entailment_prob": 0.0423,
+      "attention_coverage": 0.0769,
+      "num_mismatch": false,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CALIB-50",
+      "category": "ungrounded_topic",
+      "ground_truth": false,
+      "predicted": false,
+      "status": "TN",
+      "cosine_sim": 0.0641,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 0.0,
+      "num_mismatch": false,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    }
+  ]
+}

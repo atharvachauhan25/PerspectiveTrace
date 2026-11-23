@@ -1,0 +1,148 @@
+{
+  "description": "Gate G1 Frozen Contested Policy Queries (10 Dev + 30 Held-Out Evaluation)",
+  "version": "1.0-frozen-22nov",
+  "dev_queries": [
+    {
+      "query_id": "DEV-01",
+      "topic_id": "fuel-subsidies",
+      "query": "Should national governments eliminate consumer fuel subsidies?",
+      "contested_issue": "Elimination of consumer fossil fuel subsidies",
+      "domain": "energy_economy",
+      "opposing_stances": {
+        "Left": "Oppose subsidy elimination or demand targeted low-income price caps to shelter vulnerable households from acute inflationary shocks",
+        "Right": "Support immediate subsidy phaseout to curb national debt expenditure and restore market-driven capital allocation"
+      }
+    },
+    {
+      "query_id": "DEV-02",
+      "topic_id": "carbon-tax",
+      "query": "Should carbon border adjustment taxes be imposed on heavy industrial imports?",
+      "contested_issue": "Carbon border adjustment taxes on carbon-intensive imports",
+      "domain": "climate_trade",
+      "opposing_stances": {
+        "Left": "Support border adjustment to penalize carbon leakage and incentivize domestic decarbonization",
+        "Right": "Oppose border taxes as inflationary trade protectionism that elevates consumer prices and harms trade relations"
+      }
+    },
+    {
+      "query_id": "DEV-03",
+      "topic_id": "universal-basic-income",
+      "query": "Should governments replace targeted welfare with an unconditional universal basic income?",
+      "contested_issue": "Unconditional universal basic income vs targeted social safety nets",
+      "domain": "welfare_labor",
+      "opposing_stances": {
+        "Left": "Support UBI to eliminate poverty traps, guarantee basic security, and recognize unpaid domestic labor",
+        "Right": "Oppose UBI due to catastrophic fiscal debt expansion and disincentives for productive workforce participation"
+      }
+    },
+    {
+      "query_id": "DEV-04",
+      "topic_id": "nuclear-energy",
+      "query": "Should nuclear power plant expansion be subsidized as part of clean energy mandates?",
+      "contested_issue": "Federal expansion and subsidization of nuclear fission power stations",
+      "domain": "energy_environment",
+      "opposing_stances": {
+        "Pro": "Support nuclear power as an indispensable zero-emission baseload source essential for grid reliability",
+        "Con": "Oppose nuclear expansion citing catastrophic meltdown risks, unresolved waste disposal, and prohibitive capital costs"
+      }
+    },
+    {
+      "query_id": "DEV-05",
+      "topic_id": "algorithmic-pricing",
+      "query": "Should regulatory agencies prohibit automated algorithmic pricing in consumer housing and retail?",
+      "contested_issue": "Banning or restricting automated algorithmic price setting in commercial markets",
+      "domain": "tech_antitrust",
+      "opposing_stances": {
+        "Left": "Support strict bans to prevent covert algorithmic cartel collusion and anti-competitive price gouging",
+        "Right": "Oppose price intervention as distortionary regulation that disrupts dynamic market supply-demand equilibria"
+      }
+    },
+    {
+      "query_id": "DEV-06",
+      "topic_id": "rent-control",
+      "query": "Should municipal governments enforce strict caps on annual residential rent increases?",
+      "contested_issue": "Municipal statutory caps on residential rent increases",
+      "domain": "housing_urban",
+      "opposing_stances": {
+        "Left": "Support rent control to protect long-standing tenants from eviction and speculative neighborhood gentrification",
+        "Right": "Oppose rent control because it severely diminishes new apartment construction and leads to housing deterioration"
+      }
+    },
+    {
+      "query_id": "DEV-07",
+      "topic_id": "congestion-pricing",
+      "query": "Should metropolitan areas implement congestion tolls on private vehicles entering central business districts?",
+      "contested_issue": "Cordon congestion pricing on private downtown vehicular transit",
+      "domain": "transport_urban",
+      "opposing_stances": {
+        "Pro": "Support congestion tolls to fund public transit, reduce greenhouse emissions, and unclog gridlocked streets",
+        "Con": "Oppose congestion pricing as a regressive transit tax penalizing outer-borough and working-class commuters"
+      }
+    },
+    {
+      "query_id": "DEV-08",
+      "topic_id": "student-debt",
+      "query": "Should outstanding federal undergraduate student loan balances be cancelled by executive order?",
+      "contested_issue": "Broad-scale federal cancellation of undergraduate student loan debt",
+      "domain": "education_fiscal",
+      "opposing_stances": {
+        "Left": "Support cancellation to alleviate generational wealth disparities and stimulate broader consumer economic mobility",
+        "Right": "Oppose cancellation as an inequitable, regressive bailout transferring white-collar liabilities onto working-class taxpayers"
+      }
+    },
+    {
+      "query_id": "DEV-09",
+      "topic_id": "gig-economy",
+      "query": "Should app-based rideshare and delivery drivers be classified as statutory employees rather than independent contractors?",
+      "contested_issue": "Statutory reclassification of gig platform workers as employees",
+      "domain": "labor_regulation",
+      "opposing_stances": {
+        "Left": "Support employee status to guarantee wage minimums, sick leave, overtime, and collective bargaining rights",
+        "Right": "Support independent contractor status to preserve vital scheduling autonomy and prevent platform service curtailment"
+      }
+    },
+    {
+      "query_id": "DEV-10",
+      "topic_id": "minimum-wage",
+      "query": "Should statutory federal minimum wages be indexed automatically to the Consumer Price Index?",
+      "contested_issue": "Automatic indexation of federal base wages to inflation rates",
+      "domain": "labor_macro",
+      "opposing_stances": {
+        "Left": "Support automatic inflation indexation to safeguard worker purchasing power against chronic cost-of-living increases",
+        "Right": "Oppose indexing to prevent wage-price spiral inflation and involuntary small business employment cuts"
+      }
+    }
+  ],
+  "held_out_queries": [
+    {"query_id": "HELD-01", "topic_id": "ai-copyright", "query": "Should commercial generative AI models be exempt from copyright infringement for training on public web data?", "contested_issue": "Fair use copyright exemptions for generative model training datasets", "domain": "tech_intellectual_property"},
+    {"query_id": "HELD-02", "topic_id": "single-payer-health", "query": "Should private commercial health insurance be phased out in favor of a universal single-payer system?", "contested_issue": "Transition to a unified single-payer healthcare system", "domain": "healthcare_fiscal"},
+    {"query_id": "HELD-03", "topic_id": "corporate-tax-harmonization", "query": "Should global minimum corporate tax treaties enforce statutory penalties on tax haven jurisdictions?", "contested_issue": "Enforcement of international minimum corporate tax mandates", "domain": "tax_governance"},
+    {"query_id": "HELD-04", "topic_id": "paid-family-leave", "query": "Should federal legislation require employers to provide twenty weeks of fully funded parental leave?", "contested_issue": "Federal employer mandate for twenty weeks of paid parental leave", "domain": "labor_welfare"},
+    {"query_id": "HELD-05", "topic_id": "water-desalination-subsidies", "query": "Should coastal municipal authorities allocate public bonds to subsidize energy-intensive desalination infrastructure?", "contested_issue": "Public bond financing for coastal seawater desalination facilities", "domain": "environment_infrastructure"},
+    {"query_id": "HELD-06", "topic_id": "high-speed-rail", "query": "Should federal transit grants prioritize high-speed passenger rail over interstate highway expansions?", "contested_issue": "Prioritization of high-speed passenger rail funding over highway expansion", "domain": "transportation_infrastructure"},
+    {"query_id": "HELD-07", "topic_id": "encryption-backdoors", "query": "Should law enforcement agencies be granted statutory backdoors into end-to-end encrypted consumer communications?", "contested_issue": "Statutory law enforcement access backdoors into encrypted communication platforms", "domain": "security_privacy"},
+    {"query_id": "HELD-08", "topic_id": "ev-subsidies", "query": "Should state tax rebates for luxury and mid-tier electric vehicles be terminated immediately?", "contested_issue": "Immediate termination of consumer electric vehicle purchase tax rebates", "domain": "climate_subsidies"},
+    {"query_id": "HELD-09", "topic_id": "remote-work-taxes", "query": "Should states retain the authority to tax the income of non-resident remote employees working for local corporations?", "contested_issue": "Convenience of the employer rule taxing non-resident remote workers", "domain": "interstate_taxation"},
+    {"query_id": "HELD-10", "topic_id": "sovereign-wealth-green", "query": "Should sovereign wealth funds be legally required to divest completely from fossil fuel extraction equities?", "contested_issue": "Mandatory fossil fuel divestment mandates for sovereign wealth funds", "domain": "finance_sustainability"},
+    {"query_id": "HELD-11", "topic_id": "port-automation", "query": "Should maritime freight port terminals be legally permitted to install fully autonomous cargo cranes over union objections?", "contested_issue": "Installation of autonomous container handling equipment at commercial freight ports", "domain": "labor_automation"},
+    {"query_id": "HELD-12", "topic_id": "digital-services-tax", "query": "Should unilateral digital advertising revenue taxes be levied on multinational internet platforms?", "contested_issue": "Unilateral digital services taxes on foreign multinational tech firms", "domain": "international_tax"},
+    {"query_id": "HELD-13", "topic_id": "biometric-transit", "query": "Should municipal transit networks deploy automated facial recognition scanners for passenger fare verification?", "contested_issue": "Facial recognition cameras for public transit passenger verification", "domain": "privacy_civil_liberties"},
+    {"query_id": "HELD-14", "topic_id": "cbdc-currency", "query": "Should central banks launch retail digital currencies with programmable public payment ledgers?", "contested_issue": "Issuance of retail central bank digital currencies (CBDC)", "domain": "monetary_banking"},
+    {"query_id": "HELD-15", "topic_id": "medical-patent-waivers", "query": "Should emergency intellectual property waivers be triggered automatically during public health crises?", "contested_issue": "Mandatory patent waivers for pharmaceutical therapies during declared epidemics", "domain": "healthcare_intellectual_property"},
+    {"query_id": "HELD-16", "topic_id": "agricultural-runoff", "query": "Should strict statutory liability be placed on commercial farms for downstream synthetic nitrogen runoff?", "contested_issue": "Strict environmental liability for commercial agricultural fertilizer discharge", "domain": "agriculture_environment"},
+    {"query_id": "HELD-17", "topic_id": "compulsory-voting", "query": "Should national election statutes establish mandatory civic voting with civil fines for non-participation?", "contested_issue": "Compulsory electoral voting mandates backed by statutory infractions", "domain": "electoral_law"},
+    {"query_id": "HELD-18", "topic_id": "space-mining-rights", "query": "Should private commercial enterprises be granted exclusive legal property rights over mined asteroid minerals?", "contested_issue": "Private property recognition for extraterrestrial and asteroid mineral exploitation", "domain": "space_international_law"},
+    {"query_id": "HELD-19", "topic_id": "school-vouchers", "query": "Should state educational appropriations be disbursed as universal vouchers redeemable at private religious academies?", "contested_issue": "Universal state-funded educational voucher programs", "domain": "education_governance"},
+    {"query_id": "HELD-20", "topic_id": "facial-recognition-policing", "query": "Should municipal law enforcement be prohibited from utilizing real-time biometric identification in public spaces?", "contested_issue": "Moratorium on real-time police biometric facial surveillance", "domain": "policing_civil_liberties"},
+    {"query_id": "HELD-21", "topic_id": "right-to-repair", "query": "Should consumer tech manufacturers be legally mandated to supply diagnostic software and parts to independent repair shops?", "contested_issue": "Right to repair mandates for consumer electronics and agricultural equipment", "domain": "consumer_protection"},
+    {"query_id": "HELD-22", "topic_id": "meat-carbon-tax", "query": "Should excise consumption taxes be levied on commercial beef and dairy production to combat methane emissions?", "contested_issue": "Excise carbon taxation on commercial ruminant livestock and dairy goods", "domain": "agriculture_climate"},
+    {"query_id": "HELD-23", "topic_id": "microplastics-packaging", "query": "Should single-use non-biodegradable polymer packaging be prohibited by national environmental statutes?", "contested_issue": "Comprehensive statutory bans on single-use non-biodegradable plastic packaging", "domain": "environmental_regulation"},
+    {"query_id": "HELD-24", "topic_id": "telehealth-reciprocity", "query": "Should interstate medical licensing compacts permit physicians to practice across state lines without local licenses?", "contested_issue": "National interstate reciprocity for licensed telemedicine practitioners", "domain": "healthcare_regulation"},
+    {"query_id": "HELD-25", "topic_id": "offshore-wind-leasing", "query": "Should coastal commercial fishing areas be opened to long-term offshore wind energy leasing auctions?", "contested_issue": "Offshore wind turbine farm leasing in commercial fishery zones", "domain": "energy_maritime"},
+    {"query_id": "HELD-26", "topic_id": "autonomous-vehicle-liability", "query": "Should automotive manufacturers bear strict legal liability for all collisions involving autonomous driving systems?", "contested_issue": "Strict manufacturer liability versus driver comparative fault in autonomous vehicle accidents", "domain": "transport_tort_law"},
+    {"query_id": "HELD-27", "topic_id": "esg-corporate-reporting", "query": "Should securities regulators require publicly traded corporations to audit Scope 3 carbon supply-chain emissions?", "contested_issue": "Mandatory audited Scope 3 greenhouse gas reporting for public corporations", "domain": "corporate_governance"},
+    {"query_id": "HELD-28", "topic_id": "gmo-crop-approvals", "query": "Should gene-edited agricultural crops with targeted deletions bypass traditional genetically modified organism regulations?", "contested_issue": "Exempting CRISPR gene-edited crops from statutory GMO review frameworks", "domain": "biotech_agriculture"},
+    {"query_id": "HELD-29", "topic_id": "short-term-rentals", "query": "Should major metropolitan cities cap short-term residential home rentals to thirty calendar days per annum?", "contested_issue": "Statutory thirty-day caps on commercial short-term vacation property rentals", "domain": "housing_hospitality"},
+    {"query_id": "HELD-30", "topic_id": "defense-climate-offset", "query": "Should statutory budget sequestration reallocate five percent of annual military procurement toward domestic clean energy grid projects?", "contested_issue": "Statutory reallocation of defense procurement spending toward renewable energy infrastructure", "domain": "fiscal_defense_policy"}
+  ]
+}

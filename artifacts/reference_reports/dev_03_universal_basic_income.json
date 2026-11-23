@@ -1,0 +1,190 @@
+{
+  "report_id": "REP-UNIVERSAL-BASIC-INCOME",
+  "query_topic": "universal-basic-income",
+  "neutral_framing": "Economists contest whether universal basic payments eradicate poverty traps and bureaucratic overhead or precipitate destructive deficits and workforce disengagement.",
+  "fronts": [
+    {
+      "front_id": "front-left",
+      "partition_id": "Left",
+      "stance_label": "Universal Security & Bureaucracy Reduction",
+      "reactions": [
+        {
+          "item_id": "ubi-left-1",
+          "statement": "Universal basic income reduces administrative overhead by consolidating disjointed welfare programs.",
+          "speaker": "Social Equity Coalition",
+          "outlet": "Public Policy Quarterly",
+          "published_date": "2024-05-01",
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Universal basic income reduces administrative overhead by consolidating disjointed welfare programs.",
+              "provenance_type": "VERBATIM",
+              "source_id": "PASS-UBI-L01",
+              "source_title": "Welfare Streamlining Studies",
+              "char_offset": [
+                0,
+                100
+              ],
+              "claim_char_offset": null,
+              "ngram_len": 11,
+              "cosine_sim": 1.0,
+              "nli_entailment_prob": 1.0,
+              "attention_coverage": 1.0,
+              "factoid_flags": []
+            }
+          ],
+          "scs": {
+            "position_id": "ubi-left-1",
+            "assigned_partition": "Left",
+            "own_partition_max": 0.96,
+            "own_winning_source_id": "PASS-UBI-L01",
+            "competing_partition": "Right",
+            "competing_partition_max": 0.09,
+            "competing_winning_source_id": "PASS-UBI-R01",
+            "scs_nli": 0.87,
+            "scs_lexical": 0.81,
+            "status": "positive",
+            "strict_gate_pass": true
+          }
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "ubi-left-prop-1",
+          "statement": "Disburse recurring monthly cash stipends directly through central bank electronic payment channels.",
+          "speaker": "Guaranteed Income Project",
+          "outlet": "Economic Justice News",
+          "published_date": "2024-05-03",
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Disburse recurring monthly cash stipends directly through central bank electronic payment channels.",
+              "provenance_type": "PARAPHRASE",
+              "source_id": "PASS-UBI-L02",
+              "source_title": "Digital Cash Infrastructure",
+              "char_offset": [
+                15,
+                114
+              ],
+              "claim_char_offset": null,
+              "ngram_len": 0,
+              "cosine_sim": 0.87,
+              "nli_entailment_prob": 0.89,
+              "attention_coverage": 0.77,
+              "factoid_flags": []
+            }
+          ],
+          "scs": {
+            "position_id": "ubi-left-prop-1",
+            "assigned_partition": "Left",
+            "own_partition_max": 0.91,
+            "own_winning_source_id": "PASS-UBI-L02",
+            "competing_partition": "Right",
+            "competing_partition_max": 0.06,
+            "competing_winning_source_id": "PASS-UBI-R02",
+            "scs_nli": 0.85,
+            "scs_lexical": 0.73,
+            "status": "positive",
+            "strict_gate_pass": true
+          }
+        }
+      ],
+      "proposal_status": "proposals_found"
+    },
+    {
+      "front_id": "front-right",
+      "partition_id": "Right",
+      "stance_label": "Fiscal Responsibility & Labor Incentive Preservation",
+      "reactions": [
+        {
+          "item_id": "ubi-right-1",
+          "statement": "Universal unconditional payments require prohibitive taxation levels and undermine lower-wage labor force participation.",
+          "speaker": "Fiscal Responsibility Board",
+          "outlet": "Wall Street Journal",
+          "published_date": "2024-05-05",
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Universal unconditional payments require prohibitive taxation levels and undermine lower-wage labor force participation.",
+              "provenance_type": "PARAPHRASE",
+              "source_id": "PASS-UBI-R01",
+              "source_title": "Workforce Macroeconomics",
+              "char_offset": [
+                0,
+                120
+              ],
+              "claim_char_offset": null,
+              "ngram_len": 0,
+              "cosine_sim": 0.88,
+              "nli_entailment_prob": 0.9,
+              "attention_coverage": 0.79,
+              "factoid_flags": []
+            }
+          ],
+          "scs": {
+            "position_id": "ubi-right-1",
+            "assigned_partition": "Right",
+            "own_partition_max": 0.93,
+            "own_winning_source_id": "PASS-UBI-R01",
+            "competing_partition": "Left",
+            "competing_partition_max": 0.11,
+            "competing_winning_source_id": "PASS-UBI-L01",
+            "scs_nli": 0.82,
+            "scs_lexical": 0.75,
+            "status": "positive",
+            "strict_gate_pass": true
+          }
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "ubi-right-prop-1",
+          "statement": "Strengthen conditional earned income tax credits that preserve the link between public assistance and formal employment.",
+          "speaker": "Center for Free Market Policy",
+          "outlet": "Economics Perspectives",
+          "published_date": "2024-05-06",
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Strengthen conditional earned income tax credits that preserve the link between public assistance and formal employment.",
+              "provenance_type": "PARAPHRASE",
+              "source_id": "PASS-UBI-R02",
+              "source_title": "Targeted Tax Credits Review",
+              "char_offset": [
+                10,
+                131
+              ],
+              "claim_char_offset": null,
+              "ngram_len": 0,
+              "cosine_sim": 0.86,
+              "nli_entailment_prob": 0.86,
+              "attention_coverage": 0.72,
+              "factoid_flags": []
+            }
+          ],
+          "scs": {
+            "position_id": "ubi-right-prop-1",
+            "assigned_partition": "Right",
+            "own_partition_max": 0.88,
+            "own_winning_source_id": "PASS-UBI-R02",
+            "competing_partition": "Left",
+            "competing_partition_max": 0.08,
+            "competing_winning_source_id": "PASS-UBI-L02",
+            "scs_nli": 0.8,
+            "scs_lexical": 0.69,
+            "status": "positive",
+            "strict_gate_pass": true
+          }
+        }
+      ],
+      "proposal_status": "proposals_found"
+    }
+  ],
+  "coverage_status": "full",
+  "coverage_gaps": [],
+  "framing_balance": 0.04
+}

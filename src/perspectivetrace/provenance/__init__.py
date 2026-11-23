@@ -11,7 +11,9 @@ Stage 3 & 4 implementations for PerspectiveTrace (Atharva Chauhan):
 from .suffix_array import SuffixArrayProvenanceIndex, ExactSpanMatch
 from .scs import compute_scs, compute_lexical_scs, check_neutral_framing, SCSResult, FramingBalanceResult
 from .nli import DeBERTaNLIScorer
-from .cross_attention import CrossAttentionAligner
+from .cross_attention import CrossAttentionAligner, ALIGNMENT_BOOST_FACTOR
+from .paraphrase import ParaphraseVerifier, MockDenseEncoder, split_sentences_with_offsets
+from .calibration import CALIBRATION_50_PAIRS, run_paraphrase_calibration
 
 __all__ = [
     "SuffixArrayProvenanceIndex",
@@ -23,4 +25,10 @@ __all__ = [
     "FramingBalanceResult",
     "DeBERTaNLIScorer",
     "CrossAttentionAligner",
+    "ALIGNMENT_BOOST_FACTOR",
+    "ParaphraseVerifier",
+    "MockDenseEncoder",
+    "split_sentences_with_offsets",
+    "CALIBRATION_50_PAIRS",
+    "run_paraphrase_calibration",
 ]

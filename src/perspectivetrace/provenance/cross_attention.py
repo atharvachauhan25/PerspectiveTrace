@@ -8,6 +8,8 @@ Adapts token-level cross-attention analysis from the proposal:
 """
 
 from __future__ import annotations
+import re
+import warnings
 from typing import Optional, List, Tuple, Dict, Any
 import numpy as np
 
@@ -49,7 +51,13 @@ class CrossAttentionAligner:
             self.model = AutoModelForSeq2SeqLM.from_pretrained(self.model_name)
             self.model.to(self.device)
             self.model.eval()
-        except Exception:
+        except Exception as exc:
+            warnings.warn(
+                f"Failed to load {self.model_name} ({type(exc).__name__}: {exc}). "
+                "Falling back to the MOCK lexical aligner - coverage is NOT cross-attention.",
+                RuntimeWarning,
+                stacklevel=2,
+            )
             self.use_mock = True
 
     def extract_cross_attentions(
@@ -63,11 +71,16 @@ class CrossAttentionAligner:
             ev_toks = evidence_text.split()
             matrix = np.zeros((len(claim_toks), len(ev_toks)), dtype=np.float32)
             for i, c_t in enumerate(claim_toks):
+                c_clean = re.sub(r"[^\w]", "", c_t.lower())
                 for j, e_t in enumerate(ev_toks):
-                    if c_t.lower() == e_t.lower():
+                    e_clean = re.sub(r"[^\w]", "", e_t.lower())
+                    if c_clean and e_clean and (
+                        c_clean == e_clean
+                        or (len(c_clean) >= 4 and len(e_clean) >= 4 and (c_clean[:4] == e_clean[:4]))
+                    ):
                         matrix[i, j] = 1.0
                     else:
-                        matrix[i, j] = 0.1
+                        matrix[i, j] = 0.05
             row_sums = matrix.sum(axis=-1, keepdims=True) + 1e-6
             matrix = matrix / row_sums
             return {
@@ -86,7 +99,10 @@ class CrossAttentionAligner:
             outputs = self.model(
                 input_ids=enc_inputs.input_ids,
                 attention_mask=enc_inputs.attention_mask,
-                decoder_input_ids=dec_inputs.input_ids,
+                # labels= makes HF build the right-shifted decoder inputs (start token + claim[:-1]),
+                # so attention row i is the query that *produces* claim token i. Passing the claim ids
+                # directly as decoder_input_ids would misalign every row by one position.
+                labels=dec_inputs.input_ids,
                 output_attentions=True
             )
 

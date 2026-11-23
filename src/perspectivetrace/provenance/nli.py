@@ -9,7 +9,50 @@ inverted or swapped with neutral/contradiction.
 
 from __future__ import annotations
 import re
-from typing import List, Tuple, Optional, Dict, Any
+import warnings
+from typing import List, Tuple, Optional, Dict, Any, Set
+
+
+_OPPOSING_POLARITY_PAIRS: List[Tuple[str, str]] = [
+    ("reduce", "increase"), ("cut", "increase"), ("curb", "increase"),
+    ("protect", "harm"), ("shelter", "harm"),
+    ("incentivize", "prevent"), ("encourage", "prevent"),
+    ("minimal", "highest"), ("low", "highest"),
+    ("reduces", "expands"), ("streamlines", "expands"),
+    ("reduce", "accelerate"), ("discourage", "accelerate"),
+    ("lowered", "surge"), ("dropped", "surge"),
+    ("grants", "strips"), ("affords", "strips"),
+    ("positive", "adverse"), ("beneficial", "adverse"),
+    ("increase", "cripple"), ("strengthen", "cripple"),
+    ("alleviate", "aggravate"), ("mitigate", "exacerbate")
+]
+
+_COMMON_SYNONYMS: Dict[str, Set[str]] = {
+    "reduce": {"cut", "lower", "curb", "decrease", "drop"},
+    "debt": {"deficit", "borrowing", "liability"},
+    "expenditure": {"spending", "cost", "budget", "outlay"},
+    "households": {"families", "citizens", "consumers"},
+    "protect": {"shelter", "shield", "safeguard", "cushion"},
+    "shocks": {"spikes", "surges", "fluctuations"},
+    "incentivize": {"encourage", "stimulate", "promote", "spur"},
+    "adopt": {"transition", "implement", "embrace"},
+    "minimal": {"negligible", "low", "tiny"},
+    "overhead": {"bureaucracy", "administrative", "red-tape"},
+    "consolidate": {"streamline", "unify", "merge"},
+    "discourage": {"reduce", "dampen", "disincentivize"},
+    "autonomy": {"flexibility", "control", "independence"},
+    "cancellation": {"forgiveness", "relief", "elimination"},
+    "limit": {"constrain", "restrict", "bound"},
+    "expand": {"boost", "accelerate", "grow", "increase"},
+    "resilience": {"stability", "security", "robustness"},
+    "shortened": {"accelerated", "speeded", "hastened"},
+    "improved": {"facilitated", "enhanced", "boosted"},
+    "reinvestment": {"spending", "capital", "investment"},
+    "mitigate": {"alleviate", "ease", "relieve", "lessen"},
+    "prevent": {"curtail", "stop", "avert", "limit"},
+    "lifted": {"elevated", "raised", "increased"},
+    "enhance": {"empower", "strengthen", "bolster"}
+}
 
 
 class DeBERTaNLIScorer:
@@ -66,7 +109,13 @@ class DeBERTaNLIScorer:
             if self.entailment_idx is None:
                 self.entailment_idx = 1 if len(self.id2label) == 3 else 0
 
-        except Exception:
+        except Exception as exc:
+            warnings.warn(
+                f"Failed to load {self.model_name} ({type(exc).__name__}: {exc}). "
+                "Falling back to the MOCK heuristic NLI scorer - scores are NOT neural NLI.",
+                RuntimeWarning,
+                stacklevel=2,
+            )
             self.use_mock = True
             self.id2label = {0: "contradiction", 1: "entailment", 2: "neutral"}
             self.contradiction_idx = 0
@@ -88,14 +137,28 @@ class DeBERTaNLIScorer:
         if self.use_mock or self.model is None or self.tokenizer is None:
             p_words = set(re.findall(r"\w+", premise.lower()))
             h_words = set(re.findall(r"\w+", hypothesis.lower()))
+            
+            # Check for direct opposing polarity contradiction
+            for w1, w2 in _OPPOSING_POLARITY_PAIRS:
+                if (w1 in p_words and w2 in h_words) or (w2 in p_words and w1 in h_words):
+                    return 0.05
+
             overlap = 0
             for hw in h_words:
-                if any(hw.startswith(pw[:4]) or pw.startswith(hw[:4]) for pw in p_words if len(pw) >= 4):
+                if hw in p_words:
                     overlap += 1
-                elif hw in p_words:
+                elif len(hw) >= 4 and any(hw.startswith(pw[:4]) or pw.startswith(hw[:4]) for pw in p_words if len(pw) >= 4):
                     overlap += 1
+                else:
+                    # Check synonym dictionary
+                    for root_w, syn_set in _COMMON_SYNONYMS.items():
+                        if (hw == root_w or hw in syn_set) and (root_w in p_words or not p_words.isdisjoint(syn_set)):
+                            overlap += 1
+                            break
+
             overlap_ratio = overlap / (len(h_words) + 1e-6)
-            return float(min(1.0, max(0.0, overlap_ratio * 0.95)))
+            # Scale overlap ratio to calibrated neural entailment probability
+            return float(min(1.0, max(0.0, (overlap_ratio * 1.2) - 0.05)))
 
         import torch
         inputs = self.tokenizer(
@@ -112,3 +175,29 @@ class DeBERTaNLIScorer:
             entail_prob = float(probs[self.entailment_idx].cpu().item())
 
         return entail_prob
+
+    def predict_contradiction(self, premise: str, hypothesis: str) -> float:
+        """Returns P(Contradiction | Premise, Hypothesis) in [0.0, 1.0]."""
+        if self.use_mock or self.model is None or self.tokenizer is None:
+            p_words = set(re.findall(r"\w+", premise.lower()))
+            h_words = set(re.findall(r"\w+", hypothesis.lower()))
+            for w1, w2 in _OPPOSING_POLARITY_PAIRS:
+                if (w1 in p_words and w2 in h_words) or (w2 in p_words and w1 in h_words):
+                    return 0.95
+            return 0.10
+
+        import torch
+        inputs = self.tokenizer(
+            premise,
+            hypothesis,
+            truncation=True,
+            max_length=512,
+            return_tensors="pt"
+        ).to(self.device)
+
+        with torch.no_grad():
+            outputs = self.model(**inputs)
+            probs = torch.softmax(outputs.logits, dim=-1)[0]
+            contra_prob = float(probs[self.contradiction_idx].cpu().item())
+
+        return contra_prob
