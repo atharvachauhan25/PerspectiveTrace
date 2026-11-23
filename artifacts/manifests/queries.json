@@ -1,148 +1,509 @@
 {
-  "description": "Gate G1 Frozen Contested Policy Queries (10 Dev + 30 Held-Out Evaluation)",
-  "version": "1.0-frozen-22nov",
+  "description": "Frozen evaluation questions: 30 held-out (official MultiOpEd test split) + 10 dev (official dev split). Partitions are issue-relative: A = argues yes to the question, B = argues no. Groups drafted by an LLM, checked by two team members.",
+  "version": "2.0-multioped",
+  "source": "CogComp/MultiOpEd data/MultiOpEd.csv (SHA-1 154970e842cf257390d26fd9f86a84efde9be089), official split seed 4 (artifacts/manifests/official_split_multioped.json)",
+  "selection_rules": [
+    "contested public-policy questions only (no entertainment, sports or celebrity questions)",
+    "both editorials present: no 'N/A' articles, no duplicates",
+    "at most one question per news story, and no dev question shares a story with a held-out question",
+    "education merged into society: the official test split has only one education question"
+  ],
+  "review": {
+    "groups_checked_by": [],
+    "frozen_on": null
+  },
   "dev_queries": [
     {
-      "query_id": "DEV-01",
-      "topic_id": "fuel-subsidies",
-      "query": "Should national governments eliminate consumer fuel subsidies?",
-      "contested_issue": "Elimination of consumer fossil fuel subsidies",
-      "domain": "energy_economy",
+      "query_id": "MOE-0355",
+      "topic_id": "MOE-0355",
+      "query": "should plastic straws be banned?",
+      "split": "dev",
+      "group": "environment",
+      "gold_doc_ids": {
+        "A": "MOE-0355-A",
+        "B": "MOE-0355-B"
+      },
       "opposing_stances": {
-        "Left": "Oppose subsidy elimination or demand targeted low-income price caps to shelter vulnerable households from acute inflationary shocks",
-        "Right": "Support immediate subsidy phaseout to curb national debt expenditure and restore market-driven capital allocation"
-      }
+        "A": "Straws are terrible for the environment",
+        "B": "Disabled people rely on plastic straws"
+      },
+      "has_reference_report": true
     },
     {
-      "query_id": "DEV-02",
-      "topic_id": "carbon-tax",
-      "query": "Should carbon border adjustment taxes be imposed on heavy industrial imports?",
-      "contested_issue": "Carbon border adjustment taxes on carbon-intensive imports",
-      "domain": "climate_trade",
+      "query_id": "MOE-0272",
+      "topic_id": "MOE-0272",
+      "query": "do \"sin taxes\" on unhealthy foods work?",
+      "split": "dev",
+      "group": "health",
+      "gold_doc_ids": {
+        "A": "MOE-0272-A",
+        "B": "MOE-0272-B"
+      },
       "opposing_stances": {
-        "Left": "Support border adjustment to penalize carbon leakage and incentivize domestic decarbonization",
-        "Right": "Oppose border taxes as inflationary trade protectionism that elevates consumer prices and harms trade relations"
-      }
+        "A": "'Sin taxes' make people healthier",
+        "B": "They do more harm than good"
+      },
+      "has_reference_report": true
     },
     {
-      "query_id": "DEV-03",
-      "topic_id": "universal-basic-income",
-      "query": "Should governments replace targeted welfare with an unconditional universal basic income?",
-      "contested_issue": "Unconditional universal basic income vs targeted social safety nets",
-      "domain": "welfare_labor",
+      "query_id": "MOE-0011",
+      "topic_id": "MOE-0011",
+      "query": "should we free certain prisoners to stem covid-19's spread?",
+      "split": "dev",
+      "group": "health",
+      "gold_doc_ids": {
+        "A": "MOE-0011-A",
+        "B": "MOE-0011-B"
+      },
       "opposing_stances": {
-        "Left": "Support UBI to eliminate poverty traps, guarantee basic security, and recognize unpaid domestic labor",
-        "Right": "Oppose UBI due to catastrophic fiscal debt expansion and disincentives for productive workforce participation"
-      }
+        "A": "It is in all of our best interests",
+        "B": "There are safer and better ways"
+      },
+      "has_reference_report": false
     },
     {
-      "query_id": "DEV-04",
-      "topic_id": "nuclear-energy",
-      "query": "Should nuclear power plant expansion be subsidized as part of clean energy mandates?",
-      "contested_issue": "Federal expansion and subsidization of nuclear fission power stations",
-      "domain": "energy_environment",
+      "query_id": "MOE-0247",
+      "topic_id": "MOE-0247",
+      "query": "is privatizing the us postal service a solid solution?",
+      "split": "dev",
+      "group": "economy",
+      "gold_doc_ids": {
+        "A": "MOE-0247-A",
+        "B": "MOE-0247-B"
+      },
       "opposing_stances": {
-        "Pro": "Support nuclear power as an indispensable zero-emission baseload source essential for grid reliability",
-        "Con": "Oppose nuclear expansion citing catastrophic meltdown risks, unresolved waste disposal, and prohibitive capital costs"
-      }
+        "A": "It would make it more efficient",
+        "B": "Privatization is not necessary"
+      },
+      "has_reference_report": true
     },
     {
-      "query_id": "DEV-05",
-      "topic_id": "algorithmic-pricing",
-      "query": "Should regulatory agencies prohibit automated algorithmic pricing in consumer housing and retail?",
-      "contested_issue": "Banning or restricting automated algorithmic price setting in commercial markets",
-      "domain": "tech_antitrust",
+      "query_id": "MOE-0352",
+      "topic_id": "MOE-0352",
+      "query": "is the supreme court's new online shopping tax needed?",
+      "split": "dev",
+      "group": "economy",
+      "gold_doc_ids": {
+        "A": "MOE-0352-A",
+        "B": "MOE-0352-B"
+      },
       "opposing_stances": {
-        "Left": "Support strict bans to prevent covert algorithmic cartel collusion and anti-competitive price gouging",
-        "Right": "Oppose price intervention as distortionary regulation that disrupts dynamic market supply-demand equilibria"
-      }
+        "A": "Physical stores can compete again",
+        "B": "This will hurt business competition"
+      },
+      "has_reference_report": false
     },
     {
-      "query_id": "DEV-06",
-      "topic_id": "rent-control",
-      "query": "Should municipal governments enforce strict caps on annual residential rent increases?",
-      "contested_issue": "Municipal statutory caps on residential rent increases",
-      "domain": "housing_urban",
+      "query_id": "MOE-0999",
+      "topic_id": "MOE-0999",
+      "query": "is going to college worth it?",
+      "split": "dev",
+      "group": "society",
+      "gold_doc_ids": {
+        "A": "MOE-0999-A",
+        "B": "MOE-0999-B"
+      },
       "opposing_stances": {
-        "Left": "Support rent control to protect long-standing tenants from eviction and speculative neighborhood gentrification",
-        "Right": "Oppose rent control because it severely diminishes new apartment construction and leads to housing deterioration"
-      }
+        "A": "It has a huge effect on earning potential",
+        "B": "College doesn't always mean you're more marketable"
+      },
+      "has_reference_report": true
     },
     {
-      "query_id": "DEV-07",
-      "topic_id": "congestion-pricing",
-      "query": "Should metropolitan areas implement congestion tolls on private vehicles entering central business districts?",
-      "contested_issue": "Cordon congestion pricing on private downtown vehicular transit",
-      "domain": "transport_urban",
+      "query_id": "MOE-0319",
+      "topic_id": "MOE-0319",
+      "query": "should roe v. wade be overturned?",
+      "split": "dev",
+      "group": "society",
+      "gold_doc_ids": {
+        "A": "MOE-0319-A",
+        "B": "MOE-0319-B"
+      },
       "opposing_stances": {
-        "Pro": "Support congestion tolls to fund public transit, reduce greenhouse emissions, and unclog gridlocked streets",
-        "Con": "Oppose congestion pricing as a regressive transit tax penalizing outer-borough and working-class commuters"
-      }
+        "A": "States should decide themselves",
+        "B": "It upholds key personal freedoms"
+      },
+      "has_reference_report": false
     },
     {
-      "query_id": "DEV-08",
-      "topic_id": "student-debt",
-      "query": "Should outstanding federal undergraduate student loan balances be cancelled by executive order?",
-      "contested_issue": "Broad-scale federal cancellation of undergraduate student loan debt",
-      "domain": "education_fiscal",
+      "query_id": "MOE-0730",
+      "topic_id": "MOE-0730",
+      "query": "how will the net neutrality repeal affect us?",
+      "split": "dev",
+      "group": "technology",
+      "gold_doc_ids": {
+        "A": "MOE-0730-A",
+        "B": "MOE-0730-B"
+      },
       "opposing_stances": {
-        "Left": "Support cancellation to alleviate generational wealth disparities and stimulate broader consumer economic mobility",
-        "Right": "Oppose cancellation as an inequitable, regressive bailout transferring white-collar liabilities onto working-class taxpayers"
-      }
+        "A": "Actually, it's good for competition",
+        "B": "This will hurt American consumers"
+      },
+      "has_reference_report": true
     },
     {
-      "query_id": "DEV-09",
-      "topic_id": "gig-economy",
-      "query": "Should app-based rideshare and delivery drivers be classified as statutory employees rather than independent contractors?",
-      "contested_issue": "Statutory reclassification of gig platform workers as employees",
-      "domain": "labor_regulation",
+      "query_id": "MOE-0361",
+      "topic_id": "MOE-0361",
+      "query": "are video games addictive?",
+      "split": "dev",
+      "group": "technology",
+      "gold_doc_ids": {
+        "A": "MOE-0361-A",
+        "B": "MOE-0361-B"
+      },
       "opposing_stances": {
-        "Left": "Support employee status to guarantee wage minimums, sick leave, overtime, and collective bargaining rights",
-        "Right": "Support independent contractor status to preserve vital scheduling autonomy and prevent platform service curtailment"
-      }
+        "A": "Video games are highly addictive",
+        "B": "They don't fit that description"
+      },
+      "has_reference_report": false
     },
     {
-      "query_id": "DEV-10",
-      "topic_id": "minimum-wage",
-      "query": "Should statutory federal minimum wages be indexed automatically to the Consumer Price Index?",
-      "contested_issue": "Automatic indexation of federal base wages to inflation rates",
-      "domain": "labor_macro",
+      "query_id": "MOE-0244",
+      "topic_id": "MOE-0244",
+      "query": "does america need a space force?",
+      "split": "dev",
+      "group": "politics",
+      "gold_doc_ids": {
+        "A": "MOE-0244-A",
+        "B": "MOE-0244-B"
+      },
       "opposing_stances": {
-        "Left": "Support automatic inflation indexation to safeguard worker purchasing power against chronic cost-of-living increases",
-        "Right": "Oppose indexing to prevent wage-price spiral inflation and involuntary small business employment cuts"
-      }
+        "A": "It's necessary for U.S. national security",
+        "B": "It's a complete waste of taxpayer money"
+      },
+      "has_reference_report": false
     }
   ],
   "held_out_queries": [
-    {"query_id": "HELD-01", "topic_id": "ai-copyright", "query": "Should commercial generative AI models be exempt from copyright infringement for training on public web data?", "contested_issue": "Fair use copyright exemptions for generative model training datasets", "domain": "tech_intellectual_property"},
-    {"query_id": "HELD-02", "topic_id": "single-payer-health", "query": "Should private commercial health insurance be phased out in favor of a universal single-payer system?", "contested_issue": "Transition to a unified single-payer healthcare system", "domain": "healthcare_fiscal"},
-    {"query_id": "HELD-03", "topic_id": "corporate-tax-harmonization", "query": "Should global minimum corporate tax treaties enforce statutory penalties on tax haven jurisdictions?", "contested_issue": "Enforcement of international minimum corporate tax mandates", "domain": "tax_governance"},
-    {"query_id": "HELD-04", "topic_id": "paid-family-leave", "query": "Should federal legislation require employers to provide twenty weeks of fully funded parental leave?", "contested_issue": "Federal employer mandate for twenty weeks of paid parental leave", "domain": "labor_welfare"},
-    {"query_id": "HELD-05", "topic_id": "water-desalination-subsidies", "query": "Should coastal municipal authorities allocate public bonds to subsidize energy-intensive desalination infrastructure?", "contested_issue": "Public bond financing for coastal seawater desalination facilities", "domain": "environment_infrastructure"},
-    {"query_id": "HELD-06", "topic_id": "high-speed-rail", "query": "Should federal transit grants prioritize high-speed passenger rail over interstate highway expansions?", "contested_issue": "Prioritization of high-speed passenger rail funding over highway expansion", "domain": "transportation_infrastructure"},
-    {"query_id": "HELD-07", "topic_id": "encryption-backdoors", "query": "Should law enforcement agencies be granted statutory backdoors into end-to-end encrypted consumer communications?", "contested_issue": "Statutory law enforcement access backdoors into encrypted communication platforms", "domain": "security_privacy"},
-    {"query_id": "HELD-08", "topic_id": "ev-subsidies", "query": "Should state tax rebates for luxury and mid-tier electric vehicles be terminated immediately?", "contested_issue": "Immediate termination of consumer electric vehicle purchase tax rebates", "domain": "climate_subsidies"},
-    {"query_id": "HELD-09", "topic_id": "remote-work-taxes", "query": "Should states retain the authority to tax the income of non-resident remote employees working for local corporations?", "contested_issue": "Convenience of the employer rule taxing non-resident remote workers", "domain": "interstate_taxation"},
-    {"query_id": "HELD-10", "topic_id": "sovereign-wealth-green", "query": "Should sovereign wealth funds be legally required to divest completely from fossil fuel extraction equities?", "contested_issue": "Mandatory fossil fuel divestment mandates for sovereign wealth funds", "domain": "finance_sustainability"},
-    {"query_id": "HELD-11", "topic_id": "port-automation", "query": "Should maritime freight port terminals be legally permitted to install fully autonomous cargo cranes over union objections?", "contested_issue": "Installation of autonomous container handling equipment at commercial freight ports", "domain": "labor_automation"},
-    {"query_id": "HELD-12", "topic_id": "digital-services-tax", "query": "Should unilateral digital advertising revenue taxes be levied on multinational internet platforms?", "contested_issue": "Unilateral digital services taxes on foreign multinational tech firms", "domain": "international_tax"},
-    {"query_id": "HELD-13", "topic_id": "biometric-transit", "query": "Should municipal transit networks deploy automated facial recognition scanners for passenger fare verification?", "contested_issue": "Facial recognition cameras for public transit passenger verification", "domain": "privacy_civil_liberties"},
-    {"query_id": "HELD-14", "topic_id": "cbdc-currency", "query": "Should central banks launch retail digital currencies with programmable public payment ledgers?", "contested_issue": "Issuance of retail central bank digital currencies (CBDC)", "domain": "monetary_banking"},
-    {"query_id": "HELD-15", "topic_id": "medical-patent-waivers", "query": "Should emergency intellectual property waivers be triggered automatically during public health crises?", "contested_issue": "Mandatory patent waivers for pharmaceutical therapies during declared epidemics", "domain": "healthcare_intellectual_property"},
-    {"query_id": "HELD-16", "topic_id": "agricultural-runoff", "query": "Should strict statutory liability be placed on commercial farms for downstream synthetic nitrogen runoff?", "contested_issue": "Strict environmental liability for commercial agricultural fertilizer discharge", "domain": "agriculture_environment"},
-    {"query_id": "HELD-17", "topic_id": "compulsory-voting", "query": "Should national election statutes establish mandatory civic voting with civil fines for non-participation?", "contested_issue": "Compulsory electoral voting mandates backed by statutory infractions", "domain": "electoral_law"},
-    {"query_id": "HELD-18", "topic_id": "space-mining-rights", "query": "Should private commercial enterprises be granted exclusive legal property rights over mined asteroid minerals?", "contested_issue": "Private property recognition for extraterrestrial and asteroid mineral exploitation", "domain": "space_international_law"},
-    {"query_id": "HELD-19", "topic_id": "school-vouchers", "query": "Should state educational appropriations be disbursed as universal vouchers redeemable at private religious academies?", "contested_issue": "Universal state-funded educational voucher programs", "domain": "education_governance"},
-    {"query_id": "HELD-20", "topic_id": "facial-recognition-policing", "query": "Should municipal law enforcement be prohibited from utilizing real-time biometric identification in public spaces?", "contested_issue": "Moratorium on real-time police biometric facial surveillance", "domain": "policing_civil_liberties"},
-    {"query_id": "HELD-21", "topic_id": "right-to-repair", "query": "Should consumer tech manufacturers be legally mandated to supply diagnostic software and parts to independent repair shops?", "contested_issue": "Right to repair mandates for consumer electronics and agricultural equipment", "domain": "consumer_protection"},
-    {"query_id": "HELD-22", "topic_id": "meat-carbon-tax", "query": "Should excise consumption taxes be levied on commercial beef and dairy production to combat methane emissions?", "contested_issue": "Excise carbon taxation on commercial ruminant livestock and dairy goods", "domain": "agriculture_climate"},
-    {"query_id": "HELD-23", "topic_id": "microplastics-packaging", "query": "Should single-use non-biodegradable polymer packaging be prohibited by national environmental statutes?", "contested_issue": "Comprehensive statutory bans on single-use non-biodegradable plastic packaging", "domain": "environmental_regulation"},
-    {"query_id": "HELD-24", "topic_id": "telehealth-reciprocity", "query": "Should interstate medical licensing compacts permit physicians to practice across state lines without local licenses?", "contested_issue": "National interstate reciprocity for licensed telemedicine practitioners", "domain": "healthcare_regulation"},
-    {"query_id": "HELD-25", "topic_id": "offshore-wind-leasing", "query": "Should coastal commercial fishing areas be opened to long-term offshore wind energy leasing auctions?", "contested_issue": "Offshore wind turbine farm leasing in commercial fishery zones", "domain": "energy_maritime"},
-    {"query_id": "HELD-26", "topic_id": "autonomous-vehicle-liability", "query": "Should automotive manufacturers bear strict legal liability for all collisions involving autonomous driving systems?", "contested_issue": "Strict manufacturer liability versus driver comparative fault in autonomous vehicle accidents", "domain": "transport_tort_law"},
-    {"query_id": "HELD-27", "topic_id": "esg-corporate-reporting", "query": "Should securities regulators require publicly traded corporations to audit Scope 3 carbon supply-chain emissions?", "contested_issue": "Mandatory audited Scope 3 greenhouse gas reporting for public corporations", "domain": "corporate_governance"},
-    {"query_id": "HELD-28", "topic_id": "gmo-crop-approvals", "query": "Should gene-edited agricultural crops with targeted deletions bypass traditional genetically modified organism regulations?", "contested_issue": "Exempting CRISPR gene-edited crops from statutory GMO review frameworks", "domain": "biotech_agriculture"},
-    {"query_id": "HELD-29", "topic_id": "short-term-rentals", "query": "Should major metropolitan cities cap short-term residential home rentals to thirty calendar days per annum?", "contested_issue": "Statutory thirty-day caps on commercial short-term vacation property rentals", "domain": "housing_hospitality"},
-    {"query_id": "HELD-30", "topic_id": "defense-climate-offset", "query": "Should statutory budget sequestration reallocate five percent of annual military procurement toward domestic clean energy grid projects?", "contested_issue": "Statutory reallocation of defense procurement spending toward renewable energy infrastructure", "domain": "fiscal_defense_policy"}
+    {
+      "query_id": "MOE-0021",
+      "topic_id": "MOE-0021",
+      "query": "is the democrats' push for impeachment justified?",
+      "split": "test",
+      "group": "politics",
+      "gold_doc_ids": {
+        "A": "MOE-0021-A",
+        "B": "MOE-0021-B"
+      }
+    },
+    {
+      "query_id": "MOE-0536",
+      "topic_id": "MOE-0536",
+      "query": "should the national census ask about citizenship?",
+      "split": "test",
+      "group": "politics",
+      "gold_doc_ids": {
+        "A": "MOE-0536-A",
+        "B": "MOE-0536-B"
+      }
+    },
+    {
+      "query_id": "MOE-0345",
+      "topic_id": "MOE-0345",
+      "query": "should the supreme court end civil asset forfeiture?",
+      "split": "test",
+      "group": "politics",
+      "gold_doc_ids": {
+        "A": "MOE-0345-A",
+        "B": "MOE-0345-B"
+      }
+    },
+    {
+      "query_id": "MOE-0868",
+      "topic_id": "MOE-0868",
+      "query": "should trump decertify the iran nuclear deal?",
+      "split": "test",
+      "group": "politics",
+      "gold_doc_ids": {
+        "A": "MOE-0868-A",
+        "B": "MOE-0868-B"
+      }
+    },
+    {
+      "query_id": "MOE-0710",
+      "topic_id": "MOE-0710",
+      "query": "was america right to cut its un funding?",
+      "split": "test",
+      "group": "politics",
+      "gold_doc_ids": {
+        "A": "MOE-0710-A",
+        "B": "MOE-0710-B"
+      }
+    },
+    {
+      "query_id": "MOE-0568",
+      "topic_id": "MOE-0568",
+      "query": "are trump's tariffs a good idea?",
+      "split": "test",
+      "group": "economy",
+      "gold_doc_ids": {
+        "A": "MOE-0568-A",
+        "B": "MOE-0568-B"
+      }
+    },
+    {
+      "query_id": "MOE-0747",
+      "topic_id": "MOE-0747",
+      "query": "will the gop's tax plan have a positive impact?",
+      "split": "test",
+      "group": "economy",
+      "gold_doc_ids": {
+        "A": "MOE-0747-A",
+        "B": "MOE-0747-B"
+      }
+    },
+    {
+      "query_id": "MOE-0854",
+      "topic_id": "MOE-0854",
+      "query": "is nafta good or bad for the us?",
+      "split": "test",
+      "group": "economy",
+      "gold_doc_ids": {
+        "A": "MOE-0854-A",
+        "B": "MOE-0854-B"
+      }
+    },
+    {
+      "query_id": "MOE-0415",
+      "topic_id": "MOE-0415",
+      "query": "is rolling back dodd-frank bank regulations smart?",
+      "split": "test",
+      "group": "economy",
+      "gold_doc_ids": {
+        "A": "MOE-0415-A",
+        "B": "MOE-0415-B"
+      }
+    },
+    {
+      "query_id": "MOE-0592",
+      "topic_id": "MOE-0592",
+      "query": "are harvest boxes better than welfare checks?",
+      "split": "test",
+      "group": "economy",
+      "gold_doc_ids": {
+        "A": "MOE-0592-A",
+        "B": "MOE-0592-B"
+      }
+    },
+    {
+      "query_id": "MOE-0693",
+      "topic_id": "MOE-0693",
+      "query": "should the us legalize weed?",
+      "split": "test",
+      "group": "health",
+      "gold_doc_ids": {
+        "A": "MOE-0693-A",
+        "B": "MOE-0693-B"
+      }
+    },
+    {
+      "query_id": "MOE-0250",
+      "topic_id": "MOE-0250",
+      "query": "are republicans right to dismantle obamacare?",
+      "split": "test",
+      "group": "health",
+      "gold_doc_ids": {
+        "A": "MOE-0250-A",
+        "B": "MOE-0250-B"
+      }
+    },
+    {
+      "query_id": "MOE-0838",
+      "topic_id": "MOE-0838",
+      "query": "are e-cigarettes healthier than regular cigarettes?",
+      "split": "test",
+      "group": "health",
+      "gold_doc_ids": {
+        "A": "MOE-0838-A",
+        "B": "MOE-0838-B"
+      }
+    },
+    {
+      "query_id": "MOE-0424",
+      "topic_id": "MOE-0424",
+      "query": "should planned parenthood lose its government subsidies?",
+      "split": "test",
+      "group": "health",
+      "gold_doc_ids": {
+        "A": "MOE-0424-A",
+        "B": "MOE-0424-B"
+      }
+    },
+    {
+      "query_id": "MOE-0399",
+      "topic_id": "MOE-0399",
+      "query": "are republicans fighting the opioid crisis effectively?",
+      "split": "test",
+      "group": "health",
+      "gold_doc_ids": {
+        "A": "MOE-0399-A",
+        "B": "MOE-0399-B"
+      }
+    },
+    {
+      "query_id": "MOE-0440",
+      "topic_id": "MOE-0440",
+      "query": "should trump roll back fuel efficiency rules?",
+      "split": "test",
+      "group": "environment",
+      "gold_doc_ids": {
+        "A": "MOE-0440-A",
+        "B": "MOE-0440-B"
+      }
+    },
+    {
+      "query_id": "MOE-1359",
+      "topic_id": "MOE-1359",
+      "query": "should the epa be abolished?",
+      "split": "test",
+      "group": "environment",
+      "gold_doc_ids": {
+        "A": "MOE-1359-A",
+        "B": "MOE-1359-B"
+      }
+    },
+    {
+      "query_id": "MOE-0158",
+      "topic_id": "MOE-0158",
+      "query": "should we worry about the latest un climate change report?",
+      "split": "test",
+      "group": "environment",
+      "gold_doc_ids": {
+        "A": "MOE-0158-A",
+        "B": "MOE-0158-B"
+      }
+    },
+    {
+      "query_id": "MOE-1049",
+      "topic_id": "MOE-1049",
+      "query": "is protecting the environment incompatible with capitalism's values?",
+      "split": "test",
+      "group": "environment",
+      "gold_doc_ids": {
+        "A": "MOE-1049-A",
+        "B": "MOE-1049-B"
+      }
+    },
+    {
+      "query_id": "MOE-1001",
+      "topic_id": "MOE-1001",
+      "query": "will trump suppress the new climate change report?",
+      "split": "test",
+      "group": "environment",
+      "gold_doc_ids": {
+        "A": "MOE-1001-A",
+        "B": "MOE-1001-B"
+      }
+    },
+    {
+      "query_id": "MOE-0822",
+      "topic_id": "MOE-0822",
+      "query": "should we break up the giants of tech?",
+      "split": "test",
+      "group": "technology",
+      "gold_doc_ids": {
+        "A": "MOE-0822-A",
+        "B": "MOE-0822-B"
+      }
+    },
+    {
+      "query_id": "MOE-1277",
+      "topic_id": "MOE-1277",
+      "query": "how dramatic are trump’s changes to internet privacy laws?",
+      "split": "test",
+      "group": "technology",
+      "gold_doc_ids": {
+        "A": "MOE-1277-A",
+        "B": "MOE-1277-B"
+      }
+    },
+    {
+      "query_id": "MOE-0808",
+      "topic_id": "MOE-0808",
+      "query": "is social media good or bad for democracy?",
+      "split": "test",
+      "group": "technology",
+      "gold_doc_ids": {
+        "A": "MOE-0808-A",
+        "B": "MOE-0808-B"
+      }
+    },
+    {
+      "query_id": "MOE-1240",
+      "topic_id": "MOE-1240",
+      "query": "how responsible is facebook for inappropriate content on its live feature?",
+      "split": "test",
+      "group": "technology",
+      "gold_doc_ids": {
+        "A": "MOE-1240-A",
+        "B": "MOE-1240-B"
+      }
+    },
+    {
+      "query_id": "MOE-1298",
+      "topic_id": "MOE-1298",
+      "query": "is the cabin laptop ban necessary?",
+      "split": "test",
+      "group": "technology",
+      "gold_doc_ids": {
+        "A": "MOE-1298-A",
+        "B": "MOE-1298-B"
+      }
+    },
+    {
+      "query_id": "MOE-0882",
+      "topic_id": "MOE-0882",
+      "query": "would more gun control make us safer?",
+      "split": "test",
+      "group": "society",
+      "gold_doc_ids": {
+        "A": "MOE-0882-A",
+        "B": "MOE-0882-B"
+      }
+    },
+    {
+      "query_id": "MOE-0338",
+      "topic_id": "MOE-0338",
+      "query": "should ice be abolished?",
+      "split": "test",
+      "group": "society",
+      "gold_doc_ids": {
+        "A": "MOE-0338-A",
+        "B": "MOE-0338-B"
+      }
+    },
+    {
+      "query_id": "MOE-1012",
+      "topic_id": "MOE-1012",
+      "query": "is trump right to review affirmative action policies?",
+      "split": "test",
+      "group": "society",
+      "gold_doc_ids": {
+        "A": "MOE-1012-A",
+        "B": "MOE-1012-B"
+      }
+    },
+    {
+      "query_id": "MOE-0392",
+      "topic_id": "MOE-0392",
+      "query": "was the supreme court right in its cake shop verdict?",
+      "split": "test",
+      "group": "society",
+      "gold_doc_ids": {
+        "A": "MOE-0392-A",
+        "B": "MOE-0392-B"
+      }
+    },
+    {
+      "query_id": "MOE-0940",
+      "topic_id": "MOE-0940",
+      "query": "do dreamers deserve to stay in the us?",
+      "split": "test",
+      "group": "society",
+      "gold_doc_ids": {
+        "A": "MOE-0940-A",
+        "B": "MOE-0940-B"
+      }
+    }
   ]
 }

@@ -1,0 +1,278 @@
+{
+  "report_id": "REF-MOE-0999",
+  "query_topic": "is going to college worth it?",
+  "neutral_framing": "College costs have risen, and students, parents and taxpayers are asking whether a degree still pays off.",
+  "fronts": [
+    {
+      "front_id": "front-A",
+      "partition_id": "A",
+      "stance_label": "College raises lifetime earnings despite rising costs",
+      "reactions": [
+        {
+          "item_id": "A-reaction-1",
+          "statement": "In short, the cost of college is growing, but the benefits of college—and, by extension, the cost of not going to college—are growing even faster.",
+          "speaker": "The Hamilton Project",
+          "outlet": "Brookings Institution",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "In short, the cost of college is growing, but the benefits of college—and, by extension, the cost of not going to college—are growing even faster.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0999-A-p000",
+              "source_title": "is going to college worth it?",
+              "char_offset": [
+                1196,
+                1342
+              ],
+              "claim_char_offset": [
+                0,
+                146
+              ],
+              "ngram_len": 25,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-2",
+          "statement": "each additional year of school means, on average, an extra 10% return in annual income",
+          "speaker": "Richard Reeves and Kerry Searle Grannis",
+          "outlet": "Brookings Institution",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "each additional year of school means, on average, an extra 10% return in annual income",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0999-A-p002",
+              "source_title": "is going to college worth it?",
+              "char_offset": [
+                397,
+                483
+              ],
+              "claim_char_offset": [
+                0,
+                86
+              ],
+              "ngram_len": 15,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-3",
+          "statement": "The total wage premium over a lifetime for a bachelor’s degree is $570,000, they found.",
+          "speaker": "Isabel Sawhill and Stephanie Owen",
+          "outlet": "Brookings Institution",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "The total wage premium over a lifetime for a bachelor’s degree is $570,000, they found.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0999-A-p006",
+              "source_title": "is going to college worth it?",
+              "char_offset": [
+                174,
+                261
+              ],
+              "claim_char_offset": [
+                0,
+                87
+              ],
+              "ngram_len": 15,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "A-proposal-1",
+          "statement": "These include: reforming federal lending and financial aid programs, such as the Pell Grant; expanding the use of “net-price calculators” to provide prospective students with a better estimate of the real cost of attending college; and a new system for federal lending that allows repayment schedules to rise and fall with a borrower’s income.",
+          "speaker": "The Hamilton Project",
+          "outlet": "Brookings Institution",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "These include: reforming federal lending and financial aid programs, such as the Pell Grant; expanding the use of “net-price calculators” to provide prospective students with a better estimate of the real cost of attending college; and a new system for federal lending that allows repayment schedules to rise and fall with a borrower’s income.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0999-A-p003",
+              "source_title": "is going to college worth it?",
+              "char_offset": [
+                707,
+                1050
+              ],
+              "claim_char_offset": [
+                0,
+                343
+              ],
+              "ngram_len": 54,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    },
+    {
+      "front_id": "front-B",
+      "partition_id": "B",
+      "stance_label": "Many graduates gain little in skills or job readiness",
+      "reactions": [
+        {
+          "item_id": "B-reaction-1",
+          "statement": "New York University professor Richard Arum, co-author of “Academically Adrift: Limited Learning on College Campuses,” says his study shows that more than a third of students showed no improvement in critical thinking skills after four years at a university.",
+          "speaker": "Walter E. Williams",
+          "outlet": "The Daily Signal",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "New York University professor Richard Arum, co-author of “Academically Adrift: Limited Learning on College Campuses,” says his study shows that more than a third of students showed no improvement in critical thinking skills after four years at a university.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0999-B-p001",
+              "source_title": "is going to college worth it?",
+              "char_offset": [
+                1153,
+                1410
+              ],
+              "claim_char_offset": [
+                0,
+                257
+              ],
+              "ngram_len": 39,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-2",
+          "statement": "One estimate is that 1 in 3 college graduates have a job historically performed by those with a high school diploma or the equivalent.",
+          "speaker": "Walter E. Williams",
+          "outlet": "The Daily Signal",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "One estimate is that 1 in 3 college graduates have a job historically performed by those with a high school diploma or the equivalent.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0999-B-p002",
+              "source_title": "is going to college worth it?",
+              "char_offset": [
+                1031,
+                1165
+              ],
+              "claim_char_offset": [
+                0,
+                134
+              ],
+              "ngram_len": 24,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-3",
+          "statement": "The bottom line is that college is not for everyone.",
+          "speaker": "Walter E. Williams",
+          "outlet": "The Daily Signal",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "The bottom line is that college is not for everyone.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0999-B-p002",
+              "source_title": "is going to college worth it?",
+              "char_offset": [
+                1461,
+                1513
+              ],
+              "claim_char_offset": [
+                0,
+                52
+              ],
+              "ngram_len": 10,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "B-proposal-1",
+          "statement": "There is absolutely no shame in a youngster’s graduating from high school and learning a trade.",
+          "speaker": "Walter E. Williams",
+          "outlet": "The Daily Signal",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "There is absolutely no shame in a youngster’s graduating from high school and learning a trade.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0999-B-p003",
+              "source_title": "is going to college worth it?",
+              "char_offset": [
+                53,
+                148
+              ],
+              "claim_char_offset": [
+                0,
+                95
+              ],
+              "ngram_len": 16,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    }
+  ],
+  "coverage_status": "full",
+  "coverage_gaps": [],
+  "framing_balance": null
+}

@@ -1,0 +1,309 @@
+{
+  "report_id": "REF-MOE-0247",
+  "query_topic": "is privatizing the us postal service a solid solution?",
+  "neutral_framing": "The administration has proposed privatizing the US Postal Service, which has reported years of losses; the debate is over the causes of those losses and who would bear the costs of privatization.",
+  "fronts": [
+    {
+      "front_id": "front-A",
+      "partition_id": "A",
+      "stance_label": "Privatization would fix an inefficient government monopoly",
+      "reactions": [
+        {
+          "item_id": "A-reaction-1",
+          "statement": "For the last 11 years in a row, the post office has experienced financial losses.",
+          "speaker": "Brittany Hunter",
+          "outlet": "Foundation for Economic Education",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "For the last 11 years in a row, the post office has experienced financial losses.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-A-p003",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                115,
+                196
+              ],
+              "claim_char_offset": [
+                0,
+                81
+              ],
+              "ngram_len": 15,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-2",
+          "statement": "As the USPS is a government protected monopoly, it does not have to respond to market demand.",
+          "speaker": "Brittany Hunter",
+          "outlet": "Foundation for Economic Education",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "As the USPS is a government protected monopoly, it does not have to respond to market demand.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-A-p003",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                697,
+                790
+              ],
+              "claim_char_offset": [
+                0,
+                93
+              ],
+              "ngram_len": 17,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "A-reaction-3",
+          "statement": "As it stands today, much of the financial mess the USPS has found itself in is because of the exorbitant benefits programs that come with collective bargaining.",
+          "speaker": "Brittany Hunter",
+          "outlet": "Foundation for Economic Education",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "As it stands today, much of the financial mess the USPS has found itself in is because of the exorbitant benefits programs that come with collective bargaining.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-A-p001",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                278,
+                438
+              ],
+              "claim_char_offset": [
+                0,
+                160
+              ],
+              "ngram_len": 27,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "A-proposal-1",
+          "statement": "If we are truly seeking prosperity, rather than financial insolvency, then the country would be wise to let the market take a shot at cleaning up government waste.",
+          "speaker": "Brittany Hunter",
+          "outlet": "Foundation for Economic Education",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "If we are truly seeking prosperity, rather than financial insolvency, then the country would be wise to let the market take a shot at cleaning up government waste.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-A-p008",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                1078,
+                1241
+              ],
+              "claim_char_offset": [
+                0,
+                163
+              ],
+              "ngram_len": 28,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    },
+    {
+      "front_id": "front-B",
+      "partition_id": "B",
+      "stance_label": "Losses come from bad policy; privatization would hurt rural and low-income users",
+      "reactions": [
+        {
+          "item_id": "B-reaction-1",
+          "statement": "Nearly all the agency’s losses over the past decade are attributable to a 2006 law requiring it to pre-fund retiree health benefits for 75 years, an onerous mandate that doesn’t apply to any other agency.",
+          "speaker": "Katrina vanden Heuvel",
+          "outlet": "The Washington Post",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Nearly all the agency’s losses over the past decade are attributable to a 2006 law requiring it to pre-fund retiree health benefits for 75 years, an onerous mandate that doesn’t apply to any other agency.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-B-p000",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                617,
+                821
+              ],
+              "claim_char_offset": [
+                0,
+                204
+              ],
+              "ngram_len": 35,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-2",
+          "statement": "Rather than solving the problem, privatization would create a host of new ones.",
+          "speaker": "Katrina vanden Heuvel",
+          "outlet": "The Washington Post",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Rather than solving the problem, privatization would create a host of new ones.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-B-p000",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                1114,
+                1193
+              ],
+              "claim_char_offset": [
+                0,
+                79
+              ],
+              "ngram_len": 13,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-reaction-3",
+          "statement": "Indeed, under a U.S. privatization scheme, it is rural communities that would suffer the most.",
+          "speaker": "Katrina vanden Heuvel",
+          "outlet": "The Washington Post",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Indeed, under a U.S. privatization scheme, it is rural communities that would suffer the most.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-B-p001",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                672,
+                766
+              ],
+              "claim_char_offset": [
+                0,
+                94
+              ],
+              "ngram_len": 15,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposals": [
+        {
+          "item_id": "B-proposal-1",
+          "statement": "Beyond eliminating the burdensome pre-funding requirement, one promising idea that is gaining momentum among progressive leaders is postal banking.",
+          "speaker": "Katrina vanden Heuvel",
+          "outlet": "The Washington Post",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Beyond eliminating the burdensome pre-funding requirement, one promising idea that is gaining momentum among progressive leaders is postal banking.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-B-p002",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                350,
+                497
+              ],
+              "claim_char_offset": [
+                0,
+                147
+              ],
+              "ngram_len": 19,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        },
+        {
+          "item_id": "B-proposal-2",
+          "statement": "Allowing the Postal Service to offer new products, such as gift-wrapping and notarization, would also increase revenue.",
+          "speaker": "Katrina vanden Heuvel",
+          "outlet": "The Washington Post",
+          "published_date": null,
+          "projected_consequence": null,
+          "consequence_source_id": null,
+          "provenance_trace": [
+            {
+              "claim_span": "Allowing the Postal Service to offer new products, such as gift-wrapping and notarization, would also increase revenue.",
+              "provenance_type": "VERBATIM",
+              "source_id": "MOE-0247-B-p002",
+              "source_title": "is privatizing the us postal service a solid solution?",
+              "char_offset": [
+                957,
+                1076
+              ],
+              "claim_char_offset": [
+                0,
+                119
+              ],
+              "ngram_len": 17,
+              "cosine_sim": null,
+              "nli_entailment_prob": null,
+              "attention_coverage": null,
+              "factoid_flags": []
+            }
+          ],
+          "scs": null
+        }
+      ],
+      "proposal_status": "proposals_found"
+    }
+  ],
+  "coverage_status": "full",
+  "coverage_gaps": [],
+  "framing_balance": null
+}
