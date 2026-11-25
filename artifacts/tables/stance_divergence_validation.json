@@ -1,55 +1,55 @@
 {
   "nli_backend": "mock",
   "num_reports_evaluated": 5,
-  "mean_gold_divergence": 0.8883,
+  "mean_gold_divergence": 0.7255,
   "mean_merged_divergence": 0.0,
-  "divergence_margin": 0.8883,
+  "divergence_margin": 0.7255,
   "threshold": 0.5,
   "reports": [
     {
-      "report_id": "REP-FUEL-SUBSIDIES",
-      "topic": "fuel-subsidies",
-      "gold_mean_divergence": 0.8805,
+      "report_id": "REF-MOE-0355",
+      "topic": "should plastic straws be banned?",
+      "gold_mean_divergence": 0.6903,
+      "gold_is_distinct": true,
+      "merged_mean_divergence": 0.0001,
+      "merged_is_distinct": false,
+      "framing_balance_delta": 0.1636
+    },
+    {
+      "report_id": "REF-MOE-0272",
+      "topic": "do \"sin taxes\" on unhealthy foods work?",
+      "gold_mean_divergence": 0.6039,
       "gold_is_distinct": true,
       "merged_mean_divergence": 0.0,
       "merged_is_distinct": false,
-      "framing_balance_delta": 0.0543
+      "framing_balance_delta": 0.2609
     },
     {
-      "report_id": "REP-CARBON-TAX",
-      "topic": "carbon-tax",
-      "gold_mean_divergence": 0.6697,
+      "report_id": "REF-MOE-0247",
+      "topic": "is privatizing the us postal service a solid solution?",
+      "gold_mean_divergence": 0.83,
       "gold_is_distinct": true,
       "merged_mean_divergence": 0.0,
       "merged_is_distinct": false,
-      "framing_balance_delta": 0.12
+      "framing_balance_delta": 0.15
     },
     {
-      "report_id": "REP-UNIVERSAL-BASIC-INCOME",
-      "topic": "universal-basic-income",
-      "gold_mean_divergence": 1.0,
+      "report_id": "REF-MOE-0730",
+      "topic": "how will the net neutrality repeal affect us?",
+      "gold_mean_divergence": 0.707,
       "gold_is_distinct": true,
       "merged_mean_divergence": 0.0,
       "merged_is_distinct": false,
       "framing_balance_delta": 0.0
     },
     {
-      "report_id": "REP-NUCLEAR-ENERGY",
-      "topic": "nuclear-energy",
-      "gold_mean_divergence": 1.0,
+      "report_id": "REF-MOE-0999",
+      "topic": "is going to college worth it?",
+      "gold_mean_divergence": 0.7964,
       "gold_is_distinct": true,
-      "merged_mean_divergence": 0.0,
+      "merged_mean_divergence": 0.0001,
       "merged_is_distinct": false,
-      "framing_balance_delta": 0.0591
-    },
-    {
-      "report_id": "REP-ALGORITHMIC-PRICING",
-      "topic": "algorithmic-pricing",
-      "gold_mean_divergence": 0.8913,
-      "gold_is_distinct": true,
-      "merged_mean_divergence": 0.0,
-      "merged_is_distinct": false,
-      "framing_balance_delta": 0.1263
+      "framing_balance_delta": 0.3
     }
   ]
 }
