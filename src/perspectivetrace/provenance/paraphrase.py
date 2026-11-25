@@ -4,8 +4,8 @@ Adapts Stage 3 of PerspectiveTrace (Proposal §4.3 & Completeness Matrix Row 8):
 1. Evaluates candidate claims against retrieved same-partition passages.
 2. Checks exact span match (n >= 6) via SuffixArrayProvenanceIndex -> VERBATIM.
 3. If not verbatim, evaluates candidate sentence-level paraphrases:
-   a. Dense / semantic cosine similarity against candidate source sentences (> 0.82).
-   b. DeBERTa-v3-large NLI entailment probability P(Entailment | source -> claim) (> 0.50).
+   a. Dense / semantic cosine similarity against candidate source sentences (>= 0.82).
+   b. DeBERTa-v3-large NLI entailment probability P(Entailment | source -> claim) (>= 0.50).
    c. FLAN-T5 teacher-forced cross-attention token alignment coverage (>= 0.40).
 4. If all calibration criteria pass -> PARAPHRASE with recovered source_id and offsets.
 5. Otherwise -> UNGROUNDED.
@@ -22,9 +22,6 @@ from perspectivetrace.schemas import Passage, ProvenanceTrace
 from perspectivetrace.provenance.cross_attention import CrossAttentionAligner, ALIGNMENT_BOOST_FACTOR
 from perspectivetrace.provenance.nli import DeBERTaNLIScorer
 from perspectivetrace.provenance.suffix_array import SuffixArrayProvenanceIndex
-
-
-_SENTENCE_BOUNDARY_RE = re.compile(r"(?<=[.!?])\s+")
 
 
 def split_sentences_with_offsets(text: str) -> List[Tuple[str, int, int]]:
@@ -48,7 +45,7 @@ def split_sentences_with_offsets(text: str) -> List[Tuple[str, int, int]]:
 
 
 def compute_dense_cosine(vec_a: np.ndarray, vec_b: np.ndarray) -> float:
-    """Computes cosine similarity between two 1D or 2D embedding vectors."""
+    """Computes cosine similarity between two 1D embedding vectors."""
     norm_a = np.linalg.norm(vec_a) + 1e-12
     norm_b = np.linalg.norm(vec_b) + 1e-12
     return float(np.dot(vec_a, vec_b) / (norm_a * norm_b))
@@ -279,3 +276,15 @@ class ParaphraseVerifier:
             attention_coverage=0.0,
             factoid_flags=rejected_flags
         )
+
+    def as_auditor_verifier(self) -> Callable[[str, List[Passage]], Optional[ProvenanceTrace]]:
+        """Returns a callable matching the Auditor paraphrase_fn contract:
+        (claim, own_passages) -> ProvenanceTrace | None.
+        Returns ProvenanceTrace when proven as PARAPHRASE or VERBATIM, otherwise None.
+        """
+        def _verify(claim: str, own_passages: List[Passage]) -> Optional[ProvenanceTrace]:
+            trace = self.verify_claim(claim, own_passages)
+            if trace.provenance_type in ("PARAPHRASE", "VERBATIM"):
+                return trace
+            return None
+        return _verify
