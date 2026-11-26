@@ -1,0 +1,659 @@
+{
+  "data": "artifacts\\manifests\\calibration_multioped.json",
+  "pairs": 50,
+  "tune_pairs": 30,
+  "check_pairs": 20,
+  "backends": {
+    "encoder": "BAAI/bge-large-en-v1.5@d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+    "nli": "cross-encoder/nli-deberta-v3-large",
+    "aligner": "google/flan-t5-base",
+    "aligner_layers": [
+      -3,
+      -2,
+      -1
+    ],
+    "any_mock": false
+  },
+  "scoring_seconds": 22.1,
+  "chosen_on_tune": {
+    "cosine_cutoff": 0.5,
+    "nli_cutoff": 0.3,
+    "coverage_cutoff": 0.1
+  },
+  "top5_on_tune": [
+    {
+      "cosine_cutoff": 0.5,
+      "nli_cutoff": 0.3,
+      "coverage_cutoff": 0.1,
+      "tp": 9,
+      "fp": 0,
+      "tn": 18,
+      "fn": 3,
+      "accuracy": 0.9,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571
+    },
+    {
+      "cosine_cutoff": 0.5,
+      "nli_cutoff": 0.3,
+      "coverage_cutoff": 0.15,
+      "tp": 9,
+      "fp": 0,
+      "tn": 18,
+      "fn": 3,
+      "accuracy": 0.9,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571
+    },
+    {
+      "cosine_cutoff": 0.5,
+      "nli_cutoff": 0.3,
+      "coverage_cutoff": 0.2,
+      "tp": 9,
+      "fp": 0,
+      "tn": 18,
+      "fn": 3,
+      "accuracy": 0.9,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571
+    },
+    {
+      "cosine_cutoff": 0.5,
+      "nli_cutoff": 0.3,
+      "coverage_cutoff": 0.25,
+      "tp": 9,
+      "fp": 0,
+      "tn": 18,
+      "fn": 3,
+      "accuracy": 0.9,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571
+    },
+    {
+      "cosine_cutoff": 0.5,
+      "nli_cutoff": 0.3,
+      "coverage_cutoff": 0.3,
+      "tp": 9,
+      "fp": 0,
+      "tn": 18,
+      "fn": 3,
+      "accuracy": 0.9,
+      "precision": 1.0,
+      "recall": 0.75,
+      "f1": 0.8571428571428571
+    }
+  ],
+  "chosen_on_check": {
+    "tp": 6,
+    "fp": 2,
+    "tn": 12,
+    "fn": 0,
+    "accuracy": 0.9,
+    "precision": 0.75,
+    "recall": 1.0,
+    "f1": 0.8571
+  },
+  "current_config_on_all": {
+    "thresholds": [
+      0.82,
+      0.5,
+      0.4
+    ],
+    "tp": 15,
+    "fp": 2,
+    "tn": 30,
+    "fn": 3,
+    "accuracy": 0.9,
+    "precision": 0.8824,
+    "recall": 0.8333,
+    "f1": 0.8571
+  },
+  "records": [
+    {
+      "pair_id": "CAL-01",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9633,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-02",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9712,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-03",
+      "category": "contradiction",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.9028,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-04",
+      "category": "factual_change",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.9355,
+      "nli_entailment_prob": 0.0018,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-05",
+      "category": "other_side",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.4396,
+      "nli_entailment_prob": 0.0007,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "numeric_mismatch",
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-06",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9479,
+      "nli_entailment_prob": 0.9985,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-07",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9499,
+      "nli_entailment_prob": 0.9979,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-08",
+      "category": "contradiction",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.7235,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-09",
+      "category": "factual_change",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.8382,
+      "nli_entailment_prob": 0.0001,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-10",
+      "category": "other_side",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.3865,
+      "nli_entailment_prob": 0.0001,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-11",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9156,
+      "nli_entailment_prob": 0.9989,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-12",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.8967,
+      "nli_entailment_prob": 0.9986,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-13",
+      "category": "contradiction",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.6805,
+      "nli_entailment_prob": 0.0001,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-14",
+      "category": "factual_change",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.9807,
+      "nli_entailment_prob": 0.0017,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-15",
+      "category": "other_side",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.2814,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-16",
+      "category": "lexical_paraphrase",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.9473,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-17",
+      "category": "syntactic_paraphrase",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.9321,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-18",
+      "category": "contradiction",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.7675,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-19",
+      "category": "factual_change",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.8474,
+      "nli_entailment_prob": 0.025,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-20",
+      "category": "other_side",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.3954,
+      "nli_entailment_prob": 0.0003,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-21",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "check",
+      "cosine_sim": 0.9737,
+      "nli_entailment_prob": 0.9989,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-22",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "check",
+      "cosine_sim": 0.9648,
+      "nli_entailment_prob": 0.9989,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-23",
+      "category": "contradiction",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.8656,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-24",
+      "category": "factual_change",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.8832,
+      "nli_entailment_prob": 0.0001,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-25",
+      "category": "other_side",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.4423,
+      "nli_entailment_prob": 0.0002,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-26",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.8996,
+      "nli_entailment_prob": 0.9987,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-27",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9149,
+      "nli_entailment_prob": 0.9989,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-28",
+      "category": "contradiction",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.5969,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-29",
+      "category": "factual_change",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.9514,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-30",
+      "category": "other_side",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.5208,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-31",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "check",
+      "cosine_sim": 0.9819,
+      "nli_entailment_prob": 0.9992,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-32",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "check",
+      "cosine_sim": 0.9849,
+      "nli_entailment_prob": 0.9992,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-33",
+      "category": "contradiction",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.7566,
+      "nli_entailment_prob": 0.0001,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-34",
+      "category": "factual_change",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.8862,
+      "nli_entailment_prob": 0.0002,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-35",
+      "category": "other_side",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.4065,
+      "nli_entailment_prob": 0.0001,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-36",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9468,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-37",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9659,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-38",
+      "category": "contradiction",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.7832,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-39",
+      "category": "factual_change",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.9283,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-40",
+      "category": "unsupported_addition",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.7058,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-41",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9423,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-42",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "tune",
+      "cosine_sim": 0.9775,
+      "nli_entailment_prob": 0.9989,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-43",
+      "category": "contradiction",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.8583,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-44",
+      "category": "factual_change",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.912,
+      "nli_entailment_prob": 0.0006,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "numeric_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-45",
+      "category": "other_side",
+      "gold": false,
+      "part": "tune",
+      "cosine_sim": 0.3732,
+      "nli_entailment_prob": 0.0009,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "entity_mismatch"
+      ]
+    },
+    {
+      "pair_id": "CAL-46",
+      "category": "lexical_paraphrase",
+      "gold": true,
+      "part": "check",
+      "cosine_sim": 0.9111,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-47",
+      "category": "syntactic_paraphrase",
+      "gold": true,
+      "part": "check",
+      "cosine_sim": 0.9527,
+      "nli_entailment_prob": 0.9991,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-48",
+      "category": "contradiction",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.839,
+      "nli_entailment_prob": 0.0,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-49",
+      "category": "factual_change",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.9633,
+      "nli_entailment_prob": 0.0029,
+      "attention_coverage": 1.0,
+      "factoid_flags": []
+    },
+    {
+      "pair_id": "CAL-50",
+      "category": "other_side",
+      "gold": false,
+      "part": "check",
+      "cosine_sim": 0.6373,
+      "nli_entailment_prob": 0.0001,
+      "attention_coverage": 1.0,
+      "factoid_flags": [
+        "numeric_mismatch",
+        "entity_mismatch"
+      ]
+    }
+  ]
+}

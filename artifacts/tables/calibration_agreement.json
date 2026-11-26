@@ -1,0 +1,38 @@
+{
+  "pairs": 50,
+  "raw_agreement": 0.86,
+  "cohen_kappa": 0.72,
+  "disagreements_adjudicated": 7,
+  "guideline_corrections": [
+    {
+      "pair_id": "CAL-04",
+      "from": true,
+      "to": false,
+      "rule": "changes a number -> no",
+      "reason": "claim says 50,000 residents; source says 500,000",
+      "approved_by": "Aaditya Singh"
+    },
+    {
+      "pair_id": "CAL-14",
+      "from": true,
+      "to": false,
+      "rule": "changes a date -> no",
+      "reason": "claim says since 1965; source says since 1945",
+      "approved_by": "Aaditya Singh"
+    },
+    {
+      "pair_id": "CAL-19",
+      "from": true,
+      "to": false,
+      "rule": "changes a number -> no",
+      "reason": "claim says 38.3 percent; source says 33.8 percent (annotator 1's note also says the statistics are not accurate)",
+      "approved_by": "Aaditya Singh"
+    }
+  ],
+  "gold_supported": 18,
+  "gold_matches_intended_label": 48,
+  "changed_from_intended": [
+    "CAL-16",
+    "CAL-17"
+  ]
+}

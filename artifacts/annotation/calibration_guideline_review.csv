@@ -1,0 +1,4 @@
+pair_id,both_annotators_said,corrected_to,guideline_rule,reason,approved_by,date
+CAL-04,yes,no,"changes a number -> no","claim says 50,000 residents; source says 500,000",Aaditya Singh,2026-11-27
+CAL-14,yes,no,"changes a date -> no","claim says since 1965; source says since 1945",Aaditya Singh,2026-11-27
+CAL-19,yes,no,"changes a number -> no","claim says 38.3 percent; source says 33.8 percent (annotator 1's note also says the statistics are not accurate)",Aaditya Singh,2026-11-27

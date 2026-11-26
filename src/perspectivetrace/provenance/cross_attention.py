@@ -48,7 +48,9 @@ class CrossAttentionAligner:
                 self.device = "cuda" if torch.cuda.is_available() else "cpu"
 
             self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
-            self.model = AutoModelForSeq2SeqLM.from_pretrained(self.model_name)
+            # "eager" attention is required: the default "sdpa" kernels in recent transformers versions
+            # do not return attention weights, so cross_attentions would come back empty.
+            self.model = AutoModelForSeq2SeqLM.from_pretrained(self.model_name, attn_implementation="eager")
             self.model.to(self.device)
             self.model.eval()
         except Exception as exc:
@@ -107,6 +109,10 @@ class CrossAttentionAligner:
             )
 
         cross_atts = outputs.cross_attentions
+        if not cross_atts or any(a is None for a in cross_atts):
+            raise RuntimeError(
+                f"{self.model_name} returned no cross-attention weights; load it with attn_implementation='eager'."
+            )
         selected_layers = [cross_atts[idx] for idx in self.layers if -len(cross_atts) <= idx < len(cross_atts)]
         if not selected_layers:
             selected_layers = cross_atts[-3:]
