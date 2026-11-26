@@ -1,0 +1,852 @@
+[
+  {
+    "pair_id": "CAL-01",
+    "category": "lexical_paraphrase",
+    "source": "El Paso since then has consistently topped rankings for cities of 500,000 residents or more with low crime rates, based on FBI-collected statistics.",
+    "claim": "Since then, El Paso has repeatedly come out on top in low-crime rankings for cities of at least 500,000 people, according to FBI statistics.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0668-A",
+      "passage_id": "MOE-0668-A-p001",
+      "char_offset": [
+        454,
+        602
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-02",
+    "category": "syntactic_paraphrase",
+    "source": "El Paso since then has consistently topped rankings for cities of 500,000 residents or more with low crime rates, based on FBI-collected statistics.",
+    "claim": "FBI statistics show that, among cities of 500,000 residents or more, El Paso has consistently ranked at the top for low crime rates since then.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0668-A",
+      "passage_id": "MOE-0668-A-p001",
+      "char_offset": [
+        454,
+        602
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-03",
+    "category": "contradiction",
+    "source": "El Paso since then has consistently topped rankings for cities of 500,000 residents or more with low crime rates, based on FBI-collected statistics.",
+    "claim": "Since then, El Paso has consistently ranked among the cities of 500,000 or more residents with the highest crime rates, based on FBI statistics.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0668-A",
+      "passage_id": "MOE-0668-A-p001",
+      "char_offset": [
+        454,
+        602
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-04",
+    "category": "factual_change",
+    "source": "El Paso since then has consistently topped rankings for cities of 500,000 residents or more with low crime rates, based on FBI-collected statistics.",
+    "claim": "El Paso since then has consistently topped rankings for cities of 50,000 residents or more with low crime rates, based on FBI-collected statistics.",
+    "ground_truth_paraphrase": false,
+    "label_source": "guideline_correction",
+    "source_provenance": {
+      "doc_id": "MOE-0668-A",
+      "passage_id": "MOE-0668-A-p001",
+      "char_offset": [
+        454,
+        602
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-05",
+    "category": "other_side",
+    "source": "El Paso since then has consistently topped rankings for cities of 500,000 residents or more with low crime rates, based on FBI-collected statistics.",
+    "claim": "The majority of illicit narcotics enter the United States via our land ports of entry, according to the Drug Enforcement Administration's 2016 National Drug Threat Assessment Summary.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0668-A",
+      "passage_id": "MOE-0668-A-p001",
+      "char_offset": [
+        454,
+        602
+      ]
+    },
+    "claim_origin": "corpus:MOE-0668-B-p001"
+  },
+  {
+    "pair_id": "CAL-06",
+    "category": "lexical_paraphrase",
+    "source": "Through the visa lottery, we award 50,000 green cards each year based on country of origin.",
+    "claim": "The visa lottery hands out 50,000 green cards annually on the basis of applicants' country of origin.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0618-A",
+      "passage_id": "MOE-0618-A-p000",
+      "char_offset": [
+        1418,
+        1509
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-07",
+    "category": "syntactic_paraphrase",
+    "source": "Through the visa lottery, we award 50,000 green cards each year based on country of origin.",
+    "claim": "Each year, 50,000 green cards are given out through the visa lottery according to the applicant's country of origin.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0618-A",
+      "passage_id": "MOE-0618-A-p000",
+      "char_offset": [
+        1418,
+        1509
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-08",
+    "category": "contradiction",
+    "source": "Through the visa lottery, we award 50,000 green cards each year based on country of origin.",
+    "claim": "The visa lottery awards green cards each year without regard to the applicant's country of origin.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0618-A",
+      "passage_id": "MOE-0618-A-p000",
+      "char_offset": [
+        1418,
+        1509
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-09",
+    "category": "factual_change",
+    "source": "Through the visa lottery, we award 50,000 green cards each year based on country of origin.",
+    "claim": "Through the visa lottery, we award 15,000 green cards each year based on country of origin.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0618-A",
+      "passage_id": "MOE-0618-A-p000",
+      "char_offset": [
+        1418,
+        1509
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-10",
+    "category": "other_side",
+    "source": "Through the visa lottery, we award 50,000 green cards each year based on country of origin.",
+    "claim": "Over time, Canada began shifting toward an approach that specifically caters to particular industries’ needs, Jacoby added.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0618-A",
+      "passage_id": "MOE-0618-A-p000",
+      "char_offset": [
+        1418,
+        1509
+      ]
+    },
+    "claim_origin": "corpus:MOE-0618-B-p000"
+  },
+  {
+    "pair_id": "CAL-11",
+    "category": "lexical_paraphrase",
+    "source": "The scores of historians who have studied the Holocaust since 1945 would either have to be part of a massive conspiracy or have been completely duped.",
+    "claim": "The many historians who have researched the Holocaust since 1945 would all have to be either in on an enormous conspiracy or entirely fooled.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0294-B",
+      "passage_id": "MOE-0294-B-p001",
+      "char_offset": [
+        476,
+        626
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-12",
+    "category": "syntactic_paraphrase",
+    "source": "The scores of historians who have studied the Holocaust since 1945 would either have to be part of a massive conspiracy or have been completely duped.",
+    "claim": "Either a massive conspiracy or complete deception would have to explain the work of the many historians studying the Holocaust since 1945.",
+    "ground_truth_paraphrase": true,
+    "label_source": "adjudicated",
+    "source_provenance": {
+      "doc_id": "MOE-0294-B",
+      "passage_id": "MOE-0294-B-p001",
+      "char_offset": [
+        476,
+        626
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-13",
+    "category": "contradiction",
+    "source": "The scores of historians who have studied the Holocaust since 1945 would either have to be part of a massive conspiracy or have been completely duped.",
+    "claim": "Holocaust denial requires no assumption that the historians who studied the Holocaust since 1945 were part of a conspiracy or were duped.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0294-B",
+      "passage_id": "MOE-0294-B-p001",
+      "char_offset": [
+        476,
+        626
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-14",
+    "category": "factual_change",
+    "source": "The scores of historians who have studied the Holocaust since 1945 would either have to be part of a massive conspiracy or have been completely duped.",
+    "claim": "The scores of historians who have studied the Holocaust since 1965 would either have to be part of a massive conspiracy or have been completely duped.",
+    "ground_truth_paraphrase": false,
+    "label_source": "guideline_correction",
+    "source_provenance": {
+      "doc_id": "MOE-0294-B",
+      "passage_id": "MOE-0294-B-p001",
+      "char_offset": [
+        476,
+        626
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-15",
+    "category": "other_side",
+    "source": "The scores of historians who have studied the Holocaust since 1945 would either have to be part of a massive conspiracy or have been completely duped.",
+    "claim": "This policy strikes me as perfectly reasonable, even if Zuckerberg tripped over his words a bit when he articulated it.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0294-B",
+      "passage_id": "MOE-0294-B-p001",
+      "char_offset": [
+        476,
+        626
+      ]
+    },
+    "claim_origin": "corpus:MOE-0294-A-p000"
+  },
+  {
+    "pair_id": "CAL-16",
+    "category": "lexical_paraphrase",
+    "source": "The students most likely to major in the humanities or social sciences—33.8 percent of them—were those who were the first generation in their family ever to have earned college degrees.",
+    "claim": "First-generation college students were the most likely to major in the humanities or social sciences, at 33.8 percent.",
+    "ground_truth_paraphrase": false,
+    "label_source": "adjudicated",
+    "source_provenance": {
+      "doc_id": "MOE-0373-A",
+      "passage_id": "MOE-0373-A-p000",
+      "char_offset": [
+        1356,
+        1541
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-17",
+    "category": "syntactic_paraphrase",
+    "source": "The students most likely to major in the humanities or social sciences—33.8 percent of them—were those who were the first generation in their family ever to have earned college degrees.",
+    "claim": "At 33.8 percent, the group most inclined to choose humanities or social-science majors was students who were the first in their families to earn a college degree.",
+    "ground_truth_paraphrase": false,
+    "label_source": "adjudicated",
+    "source_provenance": {
+      "doc_id": "MOE-0373-A",
+      "passage_id": "MOE-0373-A-p000",
+      "char_offset": [
+        1356,
+        1541
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-18",
+    "category": "contradiction",
+    "source": "The students most likely to major in the humanities or social sciences—33.8 percent of them—were those who were the first generation in their family ever to have earned college degrees.",
+    "claim": "First-generation college students were the least likely to major in the humanities or social sciences.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0373-A",
+      "passage_id": "MOE-0373-A-p000",
+      "char_offset": [
+        1356,
+        1541
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-19",
+    "category": "factual_change",
+    "source": "The students most likely to major in the humanities or social sciences—33.8 percent of them—were those who were the first generation in their family ever to have earned college degrees.",
+    "claim": "First-generation college students were the most likely to major in the humanities or social sciences, at 38.3 percent.",
+    "ground_truth_paraphrase": false,
+    "label_source": "guideline_correction",
+    "source_provenance": {
+      "doc_id": "MOE-0373-A",
+      "passage_id": "MOE-0373-A-p000",
+      "char_offset": [
+        1356,
+        1541
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-20",
+    "category": "other_side",
+    "source": "The students most likely to major in the humanities or social sciences—33.8 percent of them—were those who were the first generation in their family ever to have earned college degrees.",
+    "claim": "One of the most perplexing and frustrating explanations is that Sally is over-educated.",
+    "ground_truth_paraphrase": false,
+    "label_source": "adjudicated",
+    "source_provenance": {
+      "doc_id": "MOE-0373-A",
+      "passage_id": "MOE-0373-A-p000",
+      "char_offset": [
+        1356,
+        1541
+      ]
+    },
+    "claim_origin": "corpus:MOE-0373-B-p000"
+  },
+  {
+    "pair_id": "CAL-21",
+    "category": "lexical_paraphrase",
+    "source": "More than 7,000 people have died in New York State alone, but its governor, Andrew Cuomo, expressed cautious optimism on Friday that the state’s infection rate was slowing.",
+    "claim": "New York State alone has seen over 7,000 deaths, yet Governor Andrew Cuomo said on Friday he was cautiously optimistic that infections there were slowing.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0009-B",
+      "passage_id": "MOE-0009-B-p002",
+      "char_offset": [
+        480,
+        652
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-22",
+    "category": "syntactic_paraphrase",
+    "source": "More than 7,000 people have died in New York State alone, but its governor, Andrew Cuomo, expressed cautious optimism on Friday that the state’s infection rate was slowing.",
+    "claim": "Although more than 7,000 people have died in New York State, Governor Andrew Cuomo voiced cautious optimism on Friday about a slowing infection rate.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0009-B",
+      "passage_id": "MOE-0009-B-p002",
+      "char_offset": [
+        480,
+        652
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-23",
+    "category": "contradiction",
+    "source": "More than 7,000 people have died in New York State alone, but its governor, Andrew Cuomo, expressed cautious optimism on Friday that the state’s infection rate was slowing.",
+    "claim": "More than 7,000 people have died in New York State alone, and Governor Andrew Cuomo warned on Friday that the state's infection rate was accelerating.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0009-B",
+      "passage_id": "MOE-0009-B-p002",
+      "char_offset": [
+        480,
+        652
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-24",
+    "category": "factual_change",
+    "source": "More than 7,000 people have died in New York State alone, but its governor, Andrew Cuomo, expressed cautious optimism on Friday that the state’s infection rate was slowing.",
+    "claim": "More than 7,000 people have died in New Jersey alone, but its governor expressed cautious optimism on Friday that the state's infection rate was slowing.",
+    "ground_truth_paraphrase": false,
+    "label_source": "adjudicated",
+    "source_provenance": {
+      "doc_id": "MOE-0009-B",
+      "passage_id": "MOE-0009-B-p002",
+      "char_offset": [
+        480,
+        652
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-25",
+    "category": "other_side",
+    "source": "More than 7,000 people have died in New York State alone, but its governor, Andrew Cuomo, expressed cautious optimism on Friday that the state’s infection rate was slowing.",
+    "claim": "But as we've said since the beginning, this shutdown costs lives, too, and here's the toll.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0009-B",
+      "passage_id": "MOE-0009-B-p002",
+      "char_offset": [
+        480,
+        652
+      ]
+    },
+    "claim_origin": "corpus:MOE-0009-A-p000"
+  },
+  {
+    "pair_id": "CAL-26",
+    "category": "lexical_paraphrase",
+    "source": "ISIS is down but not out, our Syrian allies remain vulnerable, and Russia and Iran retain their own ambitions for regional domination.",
+    "claim": "ISIS has been weakened but not defeated, US partners in Syria are still exposed, and Russia and Iran still seek to dominate the region.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0108-B",
+      "passage_id": "MOE-0108-B-p000",
+      "char_offset": [
+        791,
+        925
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-27",
+    "category": "syntactic_paraphrase",
+    "source": "ISIS is down but not out, our Syrian allies remain vulnerable, and Russia and Iran retain their own ambitions for regional domination.",
+    "claim": "Russia and Iran still have ambitions to dominate the region, America's Syrian allies are still vulnerable, and ISIS, though down, is not out.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0108-B",
+      "passage_id": "MOE-0108-B-p000",
+      "char_offset": [
+        791,
+        925
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-28",
+    "category": "contradiction",
+    "source": "ISIS is down but not out, our Syrian allies remain vulnerable, and Russia and Iran retain their own ambitions for regional domination.",
+    "claim": "ISIS has been completely defeated, and our Syrian allies are no longer vulnerable.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0108-B",
+      "passage_id": "MOE-0108-B-p000",
+      "char_offset": [
+        791,
+        925
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-29",
+    "category": "factual_change",
+    "source": "ISIS is down but not out, our Syrian allies remain vulnerable, and Russia and Iran retain their own ambitions for regional domination.",
+    "claim": "ISIS is down but not out, our Iraqi allies remain vulnerable, and Russia and Turkey retain their own ambitions for regional domination.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0108-B",
+      "passage_id": "MOE-0108-B-p000",
+      "char_offset": [
+        791,
+        925
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-30",
+    "category": "other_side",
+    "source": "ISIS is down but not out, our Syrian allies remain vulnerable, and Russia and Iran retain their own ambitions for regional domination.",
+    "claim": "Trump campaigned for the White House on an unambiguous pledge to crush ISIS.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0108-B",
+      "passage_id": "MOE-0108-B-p000",
+      "char_offset": [
+        791,
+        925
+      ]
+    },
+    "claim_origin": "corpus:MOE-0108-A-p000"
+  },
+  {
+    "pair_id": "CAL-31",
+    "category": "lexical_paraphrase",
+    "source": "As of July, the kingdom accounted for just 8.6% of total US imports.",
+    "claim": "By July, the kingdom made up only 8.6% of all US imports.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0155-A",
+      "passage_id": "MOE-0155-A-p002",
+      "char_offset": [
+        516,
+        584
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-32",
+    "category": "syntactic_paraphrase",
+    "source": "As of July, the kingdom accounted for just 8.6% of total US imports.",
+    "claim": "Just 8.6% of total US imports came from the kingdom as of July.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0155-A",
+      "passage_id": "MOE-0155-A-p002",
+      "char_offset": [
+        516,
+        584
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-33",
+    "category": "contradiction",
+    "source": "As of July, the kingdom accounted for just 8.6% of total US imports.",
+    "claim": "As of July, the kingdom accounted for the majority of total US imports.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0155-A",
+      "passage_id": "MOE-0155-A-p002",
+      "char_offset": [
+        516,
+        584
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-34",
+    "category": "factual_change",
+    "source": "As of July, the kingdom accounted for just 8.6% of total US imports.",
+    "claim": "As of July, the kingdom accounted for just 18.6% of total US imports.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0155-A",
+      "passage_id": "MOE-0155-A-p002",
+      "char_offset": [
+        516,
+        584
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-35",
+    "category": "other_side",
+    "source": "As of July, the kingdom accounted for just 8.6% of total US imports.",
+    "claim": "They present catastrophic scenarios that would hit the US economy much harder than Saudi Arabia’s economic climate.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0155-A",
+      "passage_id": "MOE-0155-A-p002",
+      "char_offset": [
+        516,
+        584
+      ]
+    },
+    "claim_origin": "corpus:MOE-0155-B-p000"
+  },
+  {
+    "pair_id": "CAL-36",
+    "category": "lexical_paraphrase",
+    "source": "But the court’s rejection of statewide challenges in the Wisconsin case will make gerrymandering litigation more complex.",
+    "claim": "However, by rejecting statewide challenges in the Wisconsin case, the court will make lawsuits over gerrymandering more complicated.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0357-B",
+      "passage_id": "MOE-0357-B-p000",
+      "char_offset": [
+        0,
+        121
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-37",
+    "category": "syntactic_paraphrase",
+    "source": "But the court’s rejection of statewide challenges in the Wisconsin case will make gerrymandering litigation more complex.",
+    "claim": "Gerrymandering litigation will become more complex because the court rejected statewide challenges in the Wisconsin case.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0357-B",
+      "passage_id": "MOE-0357-B-p000",
+      "char_offset": [
+        0,
+        121
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-38",
+    "category": "contradiction",
+    "source": "But the court’s rejection of statewide challenges in the Wisconsin case will make gerrymandering litigation more complex.",
+    "claim": "The court's rejection of statewide challenges in the Wisconsin case will make gerrymandering litigation simpler.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0357-B",
+      "passage_id": "MOE-0357-B-p000",
+      "char_offset": [
+        0,
+        121
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-39",
+    "category": "factual_change",
+    "source": "But the court’s rejection of statewide challenges in the Wisconsin case will make gerrymandering litigation more complex.",
+    "claim": "But the court's rejection of statewide challenges in the North Carolina case will make gerrymandering litigation more complex.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0357-B",
+      "passage_id": "MOE-0357-B-p000",
+      "char_offset": [
+        0,
+        121
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-40",
+    "category": "unsupported_addition",
+    "source": "But the court’s rejection of statewide challenges in the Wisconsin case will make gerrymandering litigation more complex.",
+    "claim": "The court's rejection of statewide challenges in the Wisconsin case will end partisan gerrymandering lawsuits within five years.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0357-B",
+      "passage_id": "MOE-0357-B-p000",
+      "char_offset": [
+        0,
+        121
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-41",
+    "category": "lexical_paraphrase",
+    "source": "As many as 76% of the Spanish public may oppose it receiving public funding.",
+    "claim": "Up to 76% of people in Spain may be against it getting public money.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-1105-B",
+      "passage_id": "MOE-1105-B-p000",
+      "char_offset": [
+        57,
+        133
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-42",
+    "category": "syntactic_paraphrase",
+    "source": "As many as 76% of the Spanish public may oppose it receiving public funding.",
+    "claim": "Public funding for it may be opposed by as many as 76% of the Spanish public.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-1105-B",
+      "passage_id": "MOE-1105-B-p000",
+      "char_offset": [
+        57,
+        133
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-43",
+    "category": "contradiction",
+    "source": "As many as 76% of the Spanish public may oppose it receiving public funding.",
+    "claim": "As many as 76% of the Spanish public may support it receiving public funding.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-1105-B",
+      "passage_id": "MOE-1105-B-p000",
+      "char_offset": [
+        57,
+        133
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-44",
+    "category": "factual_change",
+    "source": "As many as 76% of the Spanish public may oppose it receiving public funding.",
+    "claim": "As many as 67% of the Spanish public may oppose it receiving public funding.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-1105-B",
+      "passage_id": "MOE-1105-B-p000",
+      "char_offset": [
+        57,
+        133
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-45",
+    "category": "other_side",
+    "source": "As many as 76% of the Spanish public may oppose it receiving public funding.",
+    "claim": "No-one can argue that matador Ivan Fandino wasn’t aware of the risks.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-1105-B",
+      "passage_id": "MOE-1105-B-p000",
+      "char_offset": [
+        57,
+        133
+      ]
+    },
+    "claim_origin": "corpus:MOE-1105-A-p000"
+  },
+  {
+    "pair_id": "CAL-46",
+    "category": "lexical_paraphrase",
+    "source": "US President Donald Trump's paid parental leave plan would penalise poorer parents and larger families by forcing anyone using the plan to delay their retirement benefits.",
+    "claim": "Trump's paid parental leave proposal would hurt poorer parents and bigger families, since anyone who uses it must postpone their retirement benefits.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0615-B",
+      "passage_id": "MOE-0615-B-p000",
+      "char_offset": [
+        0,
+        171
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-47",
+    "category": "syntactic_paraphrase",
+    "source": "US President Donald Trump's paid parental leave plan would penalise poorer parents and larger families by forcing anyone using the plan to delay their retirement benefits.",
+    "claim": "By requiring users to delay their retirement benefits, President Trump's paid parental leave plan would penalise larger families and poorer parents.",
+    "ground_truth_paraphrase": true,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0615-B",
+      "passage_id": "MOE-0615-B-p000",
+      "char_offset": [
+        0,
+        171
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-48",
+    "category": "contradiction",
+    "source": "US President Donald Trump's paid parental leave plan would penalise poorer parents and larger families by forcing anyone using the plan to delay their retirement benefits.",
+    "claim": "US President Donald Trump's paid parental leave plan would benefit poorer parents and larger families without affecting their retirement benefits.",
+    "ground_truth_paraphrase": false,
+    "label_source": "agreed",
+    "source_provenance": {
+      "doc_id": "MOE-0615-B",
+      "passage_id": "MOE-0615-B-p000",
+      "char_offset": [
+        0,
+        171
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-49",
+    "category": "factual_change",
+    "source": "US President Donald Trump's paid parental leave plan would penalise poorer parents and larger families by forcing anyone using the plan to delay their retirement benefits.",
+    "claim": "US President Donald Trump's paid parental leave plan would penalise poorer parents and larger families by forcing anyone using the plan to delay their unemployment benefits.",
+    "ground_truth_paraphrase": false,
+    "label_source": "adjudicated",
+    "source_provenance": {
+      "doc_id": "MOE-0615-B",
+      "passage_id": "MOE-0615-B-p000",
+      "char_offset": [
+        0,
+        171
+      ]
+    },
+    "claim_origin": "drafted"
+  },
+  {
+    "pair_id": "CAL-50",
+    "category": "other_side",
+    "source": "US President Donald Trump's paid parental leave plan would penalise poorer parents and larger families by forcing anyone using the plan to delay their retirement benefits.",
+    "claim": "She estimates that new parents could finance 12 weeks of leave in return for a six-week delay in taking Social Security checks.",
+    "ground_truth_paraphrase": false,
+    "label_source": "adjudicated",
+    "source_provenance": {
+      "doc_id": "MOE-0615-B",
+      "passage_id": "MOE-0615-B-p000",
+      "char_offset": [
+        0,
+        171
+      ]
+    },
+    "claim_origin": "corpus:MOE-0615-A-p000"
+  }
+]

@@ -46,7 +46,7 @@ provenance:
   paraphrase_nli_threshold: 0.50
   flan_t5_model: google/flan-t5-base
   flan_t5_layers: [-3, -2, -1]
-  flan_t5_coverage_threshold: null
+  flan_t5_coverage_threshold: 0.4
 
 stance:
   nli_model: cross-encoder/nli-deberta-v3-large
