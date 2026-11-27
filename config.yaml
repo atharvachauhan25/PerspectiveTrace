@@ -17,6 +17,9 @@ corpus:
   manifests_dir: artifacts/manifests
   # "paragraph" is ThePerspective's own summary (near-copy of the gold perspective): never index it.
   fallback_to_paragraph: false
+  # NeuS / AllSides 3-way protocol (E5): separate corpus, separate indexes, L/C/R outlet lean
+  neus_json: data/raw/neus_allsides.json
+  neus_sha1: 8f31da936ce5434100c504c34959eb5ebfc3afcd
 
 splits:
   seed: 4            # reproduces the MultiOpEd authors' 70/10/20 split (utils.py, random.Random(4))
@@ -39,6 +42,32 @@ retrieval:
   hybrid_rrf_k: 60
   candidates_per_retriever: 50
   embed_batch_size: 32
+  # Chosen on the 112 dev questions (22 Nov): dense beat hybrid and BM25 on recall@3 and nDCG@3.
+  # Used by `run`, `retrieve` and `eval-retrieval` when --mode is not given.
+  default_mode: dense
+  # Supplementary encoders for E4 (run with --encoder e5 / --encoder qwen3). Not the main system.
+  extra_encoders:
+    e5:
+      model: intfloat/e5-large-v2
+      query_prefix: "query: "
+      passage_prefix: "passage: "
+      max_seq_length: 512
+    qwen3:
+      model: Qwen/Qwen3-Embedding-0.6B
+      query_prompt_name: query
+      max_seq_length: 512
+      batch_size: 16
+
+demo:
+  # RSS demo feed (scripts/rss_demo_feed.py): demo only, never evaluated. Items are labelled by the
+  # outlet's AllSides lean from the NeuS-derived domain map; items from unmapped outlets are skipped.
+  rss_feeds:
+    - https://feeds.npr.org/1001/rss.xml
+    - https://thehill.com/news/feed/
+    - https://www.theguardian.com/us-news/rss
+    - http://rss.cnn.com/rss/cnn_allpolitics.rss
+    - https://moxie.foxnews.com/google-publisher/politics.xml
+    - https://nypost.com/feed/
 
 provenance:
   exact_min_ngram: 6

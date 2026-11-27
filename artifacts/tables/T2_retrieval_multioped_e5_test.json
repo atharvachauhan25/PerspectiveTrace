@@ -1,0 +1,348 @@
+{
+  "dataset": "multioped",
+  "split": "test",
+  "encoder": "e5",
+  "n_queries": 30,
+  "partitions": [
+    "A",
+    "B"
+  ],
+  "k_per_partition": 3,
+  "token_budget": 2400,
+  "default_mode": "dense",
+  "queries_file": "artifacts/manifests/queries.json",
+  "config_sha256": "fa8bc3b9afe8f9805a95e9559953c1a10e1c6e32f84eeff1531eac4ead87f6cb",
+  "git_revision": "4e01761-dirty",
+  "corpus_version": "unfrozen",
+  "index_version": "unfrozen",
+  "rows": [
+    {
+      "dataset": "multioped",
+      "split": "test",
+      "mode": "dense",
+      "encoder": "e5",
+      "k": 3,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "A",
+        "B"
+      ],
+      "queries_file": "artifacts/manifests/queries.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@3_per_partition": 0.783,
+      "recall@3_per_partition_ci95": [
+        0.65,
+        0.9
+      ],
+      "ndcg@3_per_partition": 0.701,
+      "ndcg@3_per_partition_ci95": [
+        0.576,
+        0.811
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.5,
+      "stance_balance_pooled_ci95": [
+        0.387,
+        0.613
+      ],
+      "pooled_all_sides_covered": 0.967,
+      "pooled_all_sides_covered_ci95": [
+        0.9,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.717,
+      "pooled_own_editorial_coverage_ci95": [
+        0.583,
+        0.833
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 1235.2,
+      "mean_tokens_pooled": 1250.6,
+      "by_group": {
+        "economy": {
+          "n": 5,
+          "recall@3_per_partition": 0.7,
+          "stance_balance_pooled": 0.48
+        },
+        "environment": {
+          "n": 5,
+          "recall@3_per_partition": 0.8,
+          "stance_balance_pooled": 0.54
+        },
+        "health": {
+          "n": 5,
+          "recall@3_per_partition": 0.8,
+          "stance_balance_pooled": 0.64
+        },
+        "politics": {
+          "n": 5,
+          "recall@3_per_partition": 0.8,
+          "stance_balance_pooled": 0.58
+        },
+        "society": {
+          "n": 5,
+          "recall@3_per_partition": 0.7,
+          "stance_balance_pooled": 0.22
+        },
+        "technology": {
+          "n": 5,
+          "recall@3_per_partition": 0.9,
+          "stance_balance_pooled": 0.54
+        }
+      }
+    },
+    {
+      "dataset": "multioped",
+      "split": "test",
+      "mode": "dense",
+      "encoder": "e5",
+      "k": 8,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "A",
+        "B"
+      ],
+      "queries_file": "artifacts/manifests/queries.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@8_per_partition": 0.833,
+      "recall@8_per_partition_ci95": [
+        0.717,
+        0.933
+      ],
+      "ndcg@8_per_partition": 0.703,
+      "ndcg@8_per_partition_ci95": [
+        0.592,
+        0.801
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.5,
+      "stance_balance_pooled_ci95": [
+        0.387,
+        0.613
+      ],
+      "pooled_all_sides_covered": 0.967,
+      "pooled_all_sides_covered_ci95": [
+        0.9,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.717,
+      "pooled_own_editorial_coverage_ci95": [
+        0.583,
+        0.833
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 1235.2,
+      "mean_tokens_pooled": 1250.6,
+      "by_group": {
+        "economy": {
+          "n": 5,
+          "recall@8_per_partition": 0.7,
+          "stance_balance_pooled": 0.48
+        },
+        "environment": {
+          "n": 5,
+          "recall@8_per_partition": 0.8,
+          "stance_balance_pooled": 0.54
+        },
+        "health": {
+          "n": 5,
+          "recall@8_per_partition": 0.8,
+          "stance_balance_pooled": 0.64
+        },
+        "politics": {
+          "n": 5,
+          "recall@8_per_partition": 0.9,
+          "stance_balance_pooled": 0.58
+        },
+        "society": {
+          "n": 5,
+          "recall@8_per_partition": 0.8,
+          "stance_balance_pooled": 0.22
+        },
+        "technology": {
+          "n": 5,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.54
+        }
+      }
+    },
+    {
+      "dataset": "multioped",
+      "split": "test",
+      "mode": "hybrid",
+      "encoder": "e5",
+      "k": 3,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "A",
+        "B"
+      ],
+      "queries_file": "artifacts/manifests/queries.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@3_per_partition": 0.683,
+      "recall@3_per_partition_ci95": [
+        0.517,
+        0.833
+      ],
+      "ndcg@3_per_partition": 0.609,
+      "ndcg@3_per_partition_ci95": [
+        0.459,
+        0.745
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.527,
+      "stance_balance_pooled_ci95": [
+        0.403,
+        0.65
+      ],
+      "pooled_all_sides_covered": 0.933,
+      "pooled_all_sides_covered_ci95": [
+        0.833,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.717,
+      "pooled_own_editorial_coverage_ci95": [
+        0.567,
+        0.85
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 1329.5,
+      "mean_tokens_pooled": 1341.3,
+      "by_group": {
+        "economy": {
+          "n": 5,
+          "recall@3_per_partition": 0.5,
+          "stance_balance_pooled": 0.58
+        },
+        "environment": {
+          "n": 5,
+          "recall@3_per_partition": 0.6,
+          "stance_balance_pooled": 0.7
+        },
+        "health": {
+          "n": 5,
+          "recall@3_per_partition": 0.7,
+          "stance_balance_pooled": 0.42
+        },
+        "politics": {
+          "n": 5,
+          "recall@3_per_partition": 0.6,
+          "stance_balance_pooled": 0.64
+        },
+        "society": {
+          "n": 5,
+          "recall@3_per_partition": 0.7,
+          "stance_balance_pooled": 0.18
+        },
+        "technology": {
+          "n": 5,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.64
+        }
+      }
+    },
+    {
+      "dataset": "multioped",
+      "split": "test",
+      "mode": "hybrid",
+      "encoder": "e5",
+      "k": 8,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "A",
+        "B"
+      ],
+      "queries_file": "artifacts/manifests/queries.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@8_per_partition": 0.817,
+      "recall@8_per_partition_ci95": [
+        0.683,
+        0.933
+      ],
+      "ndcg@8_per_partition": 0.653,
+      "ndcg@8_per_partition_ci95": [
+        0.525,
+        0.773
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.527,
+      "stance_balance_pooled_ci95": [
+        0.403,
+        0.65
+      ],
+      "pooled_all_sides_covered": 0.933,
+      "pooled_all_sides_covered_ci95": [
+        0.833,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.717,
+      "pooled_own_editorial_coverage_ci95": [
+        0.567,
+        0.85
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 1329.5,
+      "mean_tokens_pooled": 1341.3,
+      "by_group": {
+        "economy": {
+          "n": 5,
+          "recall@8_per_partition": 0.6,
+          "stance_balance_pooled": 0.58
+        },
+        "environment": {
+          "n": 5,
+          "recall@8_per_partition": 0.9,
+          "stance_balance_pooled": 0.7
+        },
+        "health": {
+          "n": 5,
+          "recall@8_per_partition": 0.8,
+          "stance_balance_pooled": 0.42
+        },
+        "politics": {
+          "n": 5,
+          "recall@8_per_partition": 0.9,
+          "stance_balance_pooled": 0.64
+        },
+        "society": {
+          "n": 5,
+          "recall@8_per_partition": 0.7,
+          "stance_balance_pooled": 0.18
+        },
+        "technology": {
+          "n": 5,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.64
+        }
+      }
+    }
+  ]
+}

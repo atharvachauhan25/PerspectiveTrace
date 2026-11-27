@@ -1,0 +1,11 @@
+{
+  "dataset": "multioped",
+  "encoder": "qwen3",
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": null,
+  "n_passages": 12777,
+  "dim": 1024,
+  "seconds": 267.3,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_vram_mb": 1372.9
+}

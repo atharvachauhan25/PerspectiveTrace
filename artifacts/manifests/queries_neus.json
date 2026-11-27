@@ -1,0 +1,493 @@
+{
+  "description": "NeuS/AllSides 3-way protocol (E5): 30 held-out + 10 dev stories, at most one per AllSides topic, all three sides present. Query = the AllSides issue headline. Partitions L/C/R are outlet lean, not stance.",
+  "version": "1.0-neus",
+  "source": "HLTCHKUST/framing-bias-metric data/naacl2022_filtered_allsides_article.json (SHA-1 8f31da936ce5434100c504c34959eb5ebfc3afcd)",
+  "selection": {
+    "seed": 2026,
+    "rule": "shuffle complete stories, take the first story of each unseen topic; test first, then dev"
+  },
+  "held_out_queries": [
+    {
+      "query_id": "NEUS-1598",
+      "topic_id": "NEUS-1598",
+      "query": "Supreme Court Nominee Kavanaugh's Opinions, Qualifications",
+      "split": "test",
+      "group": "Supreme Court",
+      "gold_doc_ids": {
+        "C": "NEUS-1598-C",
+        "L": "NEUS-1598-L",
+        "R": "NEUS-1598-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2553",
+      "topic_id": "NEUS-2553",
+      "query": "McConnell Denounces GOP Rep. Greene, Defends Rep. Cheney",
+      "split": "test",
+      "group": "US Congress",
+      "gold_doc_ids": {
+        "C": "NEUS-2553-C",
+        "L": "NEUS-2553-L",
+        "R": "NEUS-2553-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0084",
+      "topic_id": "NEUS-0084",
+      "query": "Trump Gets Jeers After Colorado Wall Comments",
+      "split": "test",
+      "group": "Immigration",
+      "gold_doc_ids": {
+        "C": "NEUS-0084-C",
+        "L": "NEUS-0084-L",
+        "R": "NEUS-0084-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1249",
+      "topic_id": "NEUS-1249",
+      "query": "Nunes Memo to be Declassified and Released",
+      "split": "test",
+      "group": "Politics",
+      "gold_doc_ids": {
+        "C": "NEUS-1249-C",
+        "L": "NEUS-1249-L",
+        "R": "NEUS-1249-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2182",
+      "topic_id": "NEUS-2182",
+      "query": "July Dem Debates: Night Two",
+      "split": "test",
+      "group": "Elections",
+      "gold_doc_ids": {
+        "C": "NEUS-2182-C",
+        "L": "NEUS-2182-L",
+        "R": "NEUS-2182-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1505",
+      "topic_id": "NEUS-1505",
+      "query": "Trump Says He Believes Putin on Russian Election Interference",
+      "split": "test",
+      "group": "Russia",
+      "gold_doc_ids": {
+        "C": "NEUS-1505-C",
+        "L": "NEUS-1505-L",
+        "R": "NEUS-1505-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0541",
+      "topic_id": "NEUS-0541",
+      "query": "Senate GOP Unveils Police Reform Bill",
+      "split": "test",
+      "group": "Criminal Justice",
+      "gold_doc_ids": {
+        "C": "NEUS-0541-C",
+        "L": "NEUS-0541-L",
+        "R": "NEUS-0541-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2653",
+      "topic_id": "NEUS-2653",
+      "query": "Congress Passes COVID-19 Relief Bill",
+      "split": "test",
+      "group": "Economic Policy",
+      "gold_doc_ids": {
+        "C": "NEUS-2653-C",
+        "L": "NEUS-2653-L",
+        "R": "NEUS-2653-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0241",
+      "topic_id": "NEUS-0241",
+      "query": "Senate Approves New Trade Deal With Mexico, Canada",
+      "split": "test",
+      "group": "Trade",
+      "gold_doc_ids": {
+        "C": "NEUS-0241-C",
+        "L": "NEUS-0241-L",
+        "R": "NEUS-0241-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2596",
+      "topic_id": "NEUS-2596",
+      "query": "Nation Prepares for Possible Unrest Ahead of Biden Inauguration",
+      "split": "test",
+      "group": "Violence in America",
+      "gold_doc_ids": {
+        "C": "NEUS-2596-C",
+        "L": "NEUS-2596-L",
+        "R": "NEUS-2596-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2722",
+      "topic_id": "NEUS-2722",
+      "query": "Senate Prepares Bill to Avert Shutdown Before Thursday Deadline",
+      "split": "test",
+      "group": "US Senate",
+      "gold_doc_ids": {
+        "C": "NEUS-2722-C",
+        "L": "NEUS-2722-L",
+        "R": "NEUS-2722-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2563",
+      "topic_id": "NEUS-2563",
+      "query": "S. Africa COVID-19 Variant Detected In US; Vaccine Manufacturers Test Effectiveness Against It",
+      "split": "test",
+      "group": "Coronavirus",
+      "gold_doc_ids": {
+        "C": "NEUS-2563-C",
+        "L": "NEUS-2563-L",
+        "R": "NEUS-2563-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1161",
+      "topic_id": "NEUS-1161",
+      "query": "Trump and Media Response to Al Franken",
+      "split": "test",
+      "group": "Media Bias",
+      "gold_doc_ids": {
+        "C": "NEUS-1161-C",
+        "L": "NEUS-1161-L",
+        "R": "NEUS-1161-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2598",
+      "topic_id": "NEUS-2598",
+      "query": "Controversy After Ben Shapiro Guest Writes a Newsletter for Politico",
+      "split": "test",
+      "group": "Media Industry",
+      "gold_doc_ids": {
+        "C": "NEUS-2598-C",
+        "L": "NEUS-2598-L",
+        "R": "NEUS-2598-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1948",
+      "topic_id": "NEUS-1948",
+      "query": "Parents of Otto Warmbier Denounce Trump Comments, Say Kim Jong Un Is Responsible for Son's Death",
+      "split": "test",
+      "group": "North Korea",
+      "gold_doc_ids": {
+        "C": "NEUS-1948-C",
+        "L": "NEUS-1948-L",
+        "R": "NEUS-1948-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0024",
+      "topic_id": "NEUS-0024",
+      "query": "Trump Put Hold On Military Aid To Ukraine Days Before Call To Ukrainian President",
+      "split": "test",
+      "group": "National Security",
+      "gold_doc_ids": {
+        "C": "NEUS-0024-C",
+        "L": "NEUS-0024-L",
+        "R": "NEUS-0024-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2470",
+      "topic_id": "NEUS-2470",
+      "query": "US Economy Adds 379,000 Jobs in February",
+      "split": "test",
+      "group": "Economy and Jobs",
+      "gold_doc_ids": {
+        "C": "NEUS-2470-C",
+        "L": "NEUS-2470-L",
+        "R": "NEUS-2470-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0195",
+      "topic_id": "NEUS-0195",
+      "query": "Trump Becomes Third U.S. President To Be Impeached",
+      "split": "test",
+      "group": "White House",
+      "gold_doc_ids": {
+        "C": "NEUS-0195-C",
+        "L": "NEUS-0195-L",
+        "R": "NEUS-0195-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2770",
+      "topic_id": "NEUS-2770",
+      "query": "Biden Seeks $30 Billion For Disaster Aid And Resettlement Of Afghan Refugees",
+      "split": "test",
+      "group": "Disaster",
+      "gold_doc_ids": {
+        "C": "NEUS-2770-C",
+        "L": "NEUS-2770-L",
+        "R": "NEUS-2770-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0286",
+      "topic_id": "NEUS-0286",
+      "query": "Bills in Several States Aim to Criminalize Transgender Treatments for Children",
+      "split": "test",
+      "group": "LGBT Rights",
+      "gold_doc_ids": {
+        "C": "NEUS-0286-C",
+        "L": "NEUS-0286-L",
+        "R": "NEUS-0286-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2867",
+      "topic_id": "NEUS-2867",
+      "query": "Jeff Bezos Lifts Off on Inaugural Space Voyage",
+      "split": "test",
+      "group": "Science",
+      "gold_doc_ids": {
+        "C": "NEUS-2867-C",
+        "L": "NEUS-2867-L",
+        "R": "NEUS-2867-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0134",
+      "topic_id": "NEUS-0134",
+      "query": "Analysis From Day Two of Public Impeachment Hearings",
+      "split": "test",
+      "group": "US House",
+      "gold_doc_ids": {
+        "C": "NEUS-0134-C",
+        "L": "NEUS-0134-L",
+        "R": "NEUS-0134-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1035",
+      "topic_id": "NEUS-1035",
+      "query": "Bannon Returns to Breitbart",
+      "split": "test",
+      "group": "Polarization",
+      "gold_doc_ids": {
+        "C": "NEUS-1035-C",
+        "L": "NEUS-1035-L",
+        "R": "NEUS-1035-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2698",
+      "topic_id": "NEUS-2698",
+      "query": "Taiwan President Stands Up To China, Says Country Won’t ‘Bow To Pressure’",
+      "split": "test",
+      "group": "China",
+      "gold_doc_ids": {
+        "C": "NEUS-2698-C",
+        "L": "NEUS-2698-L",
+        "R": "NEUS-2698-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0445",
+      "topic_id": "NEUS-0445",
+      "query": "Experimental Drug Shows Promise as Possible Coronavirus Treatment",
+      "split": "test",
+      "group": "Healthcare",
+      "gold_doc_ids": {
+        "C": "NEUS-0445-C",
+        "L": "NEUS-0445-L",
+        "R": "NEUS-0445-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1435",
+      "topic_id": "NEUS-1435",
+      "query": "President Trump Backs Out of G7 Agreement",
+      "split": "test",
+      "group": "World",
+      "gold_doc_ids": {
+        "C": "NEUS-1435-C",
+        "L": "NEUS-1435-L",
+        "R": "NEUS-1435-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2460",
+      "topic_id": "NEUS-2460",
+      "query": "Biden Signs $1.9 Trillion COVID-19 Relief Bill Into Law",
+      "split": "test",
+      "group": "Joe Biden",
+      "gold_doc_ids": {
+        "C": "NEUS-2460-C",
+        "L": "NEUS-2460-L",
+        "R": "NEUS-2460-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0669",
+      "topic_id": "NEUS-0669",
+      "query": "How States and Students are Faring with Back to School",
+      "split": "test",
+      "group": "Education",
+      "gold_doc_ids": {
+        "C": "NEUS-0669-C",
+        "L": "NEUS-0669-L",
+        "R": "NEUS-0669-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0243",
+      "topic_id": "NEUS-0243",
+      "query": "Trump Names Impeachment Defense Team",
+      "split": "test",
+      "group": "Impeachment",
+      "gold_doc_ids": {
+        "C": "NEUS-0243-C",
+        "L": "NEUS-0243-L",
+        "R": "NEUS-0243-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2898",
+      "topic_id": "NEUS-2898",
+      "query": "Trump Sues Facebook, Twitter and Google",
+      "split": "test",
+      "group": "Donald Trump",
+      "gold_doc_ids": {
+        "C": "NEUS-2898-C",
+        "L": "NEUS-2898-L",
+        "R": "NEUS-2898-R"
+      }
+    }
+  ],
+  "dev_queries": [
+    {
+      "query_id": "NEUS-1144",
+      "topic_id": "NEUS-1144",
+      "query": "Air Force Caused Lapse in FBI Database",
+      "split": "dev",
+      "group": "Gun Control and Gun Rights",
+      "gold_doc_ids": {
+        "C": "NEUS-1144-C",
+        "L": "NEUS-1144-L",
+        "R": "NEUS-1144-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2501",
+      "topic_id": "NEUS-2501",
+      "query": "Attorney General Nominee Merrick Garland Gets Senate Confirmation Hearing",
+      "split": "dev",
+      "group": "Justice Department",
+      "gold_doc_ids": {
+        "C": "NEUS-2501-C",
+        "L": "NEUS-2501-L",
+        "R": "NEUS-2501-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1783",
+      "topic_id": "NEUS-1783",
+      "query": "George H.W. Bush Dies at 94",
+      "split": "dev",
+      "group": "General News",
+      "gold_doc_ids": {
+        "C": "NEUS-1783-C",
+        "L": "NEUS-1783-L",
+        "R": "NEUS-1783-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0386",
+      "topic_id": "NEUS-0386",
+      "query": "Coronavirus Pandemic Puts Stress on National Park System",
+      "split": "dev",
+      "group": "Environment",
+      "gold_doc_ids": {
+        "C": "NEUS-0386-C",
+        "L": "NEUS-0386-L",
+        "R": "NEUS-0386-R"
+      }
+    },
+    {
+      "query_id": "NEUS-0780",
+      "topic_id": "NEUS-0780",
+      "query": "Kentucky AG Releases Breonna Taylor Grand Jury Recordings",
+      "split": "dev",
+      "group": "George Floyd Protests",
+      "gold_doc_ids": {
+        "C": "NEUS-0780-C",
+        "L": "NEUS-0780-L",
+        "R": "NEUS-0780-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2993",
+      "topic_id": "NEUS-2993",
+      "query": "Biden To Meet With Putin in June",
+      "split": "dev",
+      "group": "Foreign Policy",
+      "gold_doc_ids": {
+        "C": "NEUS-2993-C",
+        "L": "NEUS-2993-L",
+        "R": "NEUS-2993-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1714",
+      "topic_id": "NEUS-1714",
+      "query": "California Voters Weigh Measure That Would Ban Sale of Eggs and Meat That Are Not Cage-Free",
+      "split": "dev",
+      "group": "Animal Welfare",
+      "gold_doc_ids": {
+        "C": "NEUS-1714-C",
+        "L": "NEUS-1714-L",
+        "R": "NEUS-1714-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2875",
+      "topic_id": "NEUS-2875",
+      "query": "White House Says It's Working With Facebook to Combat False COVID-19 Information",
+      "split": "dev",
+      "group": "COVID-19 Misinformation",
+      "gold_doc_ids": {
+        "C": "NEUS-2875-C",
+        "L": "NEUS-2875-L",
+        "R": "NEUS-2875-R"
+      }
+    },
+    {
+      "query_id": "NEUS-2119",
+      "topic_id": "NEUS-2119",
+      "query": "YouTube Removes Project Veritas Video on Google Bias",
+      "split": "dev",
+      "group": "Technology",
+      "gold_doc_ids": {
+        "C": "NEUS-2119-C",
+        "L": "NEUS-2119-L",
+        "R": "NEUS-2119-R"
+      }
+    },
+    {
+      "query_id": "NEUS-1572",
+      "topic_id": "NEUS-1572",
+      "query": "EPA Moves to Roll Back Obama-Era Regulations on Coal Power Plants",
+      "split": "dev",
+      "group": "Energy",
+      "gold_doc_ids": {
+        "C": "NEUS-1572-C",
+        "L": "NEUS-1572-L",
+        "R": "NEUS-1572-R"
+      }
+    }
+  ]
+}

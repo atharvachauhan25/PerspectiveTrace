@@ -1,0 +1,11 @@
+{
+  "dataset": "multioped",
+  "encoder": "e5",
+  "model": "intfloat/e5-large-v2",
+  "revision": null,
+  "n_passages": 12777,
+  "dim": 1024,
+  "seconds": 405.6,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_vram_mb": 1996.6
+}

@@ -1,0 +1,565 @@
+{
+  "dataset": "neus",
+  "split": "test",
+  "mode": "hybrid",
+  "encoder": "bge",
+  "k": 3,
+  "k_per_partition": 3,
+  "token_budget": 2400,
+  "partitions": [
+    "C",
+    "L",
+    "R"
+  ],
+  "queries_file": "artifacts/manifests/queries_neus.json",
+  "corpus_version": "unfrozen",
+  "index_version": "unfrozen",
+  "n_queries": 30,
+  "recall@3_per_partition": 0.744,
+  "recall@3_per_partition_ci95": [
+    0.622,
+    0.856
+  ],
+  "ndcg@3_per_partition": 0.673,
+  "ndcg@3_per_partition_ci95": [
+    0.551,
+    0.784
+  ],
+  "stance_balance_partitioned": 1.0,
+  "stance_balance_partitioned_ci95": [
+    1.0,
+    1.0
+  ],
+  "stance_balance_pooled": 0.471,
+  "stance_balance_pooled_ci95": [
+    0.369,
+    0.578
+  ],
+  "pooled_all_sides_covered": 1.0,
+  "pooled_all_sides_covered_ci95": [
+    1.0,
+    1.0
+  ],
+  "pooled_own_editorial_coverage": 0.756,
+  "pooled_own_editorial_coverage_ci95": [
+    0.644,
+    0.867
+  ],
+  "balance_partitioned_vs_pooled_p": 0.0001,
+  "mean_tokens_partitioned": 696.7,
+  "mean_tokens_pooled": 687.9,
+  "by_group": {
+    "China": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.5
+    },
+    "Coronavirus": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.4
+    },
+    "Criminal Justice": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.5
+    },
+    "Disaster": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.5
+    },
+    "Donald Trump": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.5
+    },
+    "Economic Policy": {
+      "n": 1,
+      "recall@3_per_partition": 0.333,
+      "stance_balance_pooled": 0.2
+    },
+    "Economy and Jobs": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.167
+    },
+    "Education": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 1.0
+    },
+    "Elections": {
+      "n": 1,
+      "recall@3_per_partition": 0.667,
+      "stance_balance_pooled": 1.0
+    },
+    "Healthcare": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 1.0
+    },
+    "Immigration": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.167
+    },
+    "Impeachment": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.167
+    },
+    "Joe Biden": {
+      "n": 1,
+      "recall@3_per_partition": 0.333,
+      "stance_balance_pooled": 0.4
+    },
+    "LGBT Rights": {
+      "n": 1,
+      "recall@3_per_partition": 0.667,
+      "stance_balance_pooled": 0.25
+    },
+    "Media Bias": {
+      "n": 1,
+      "recall@3_per_partition": 0.333,
+      "stance_balance_pooled": 0.2
+    },
+    "Media Industry": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.167
+    },
+    "National Security": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.5
+    },
+    "North Korea": {
+      "n": 1,
+      "recall@3_per_partition": 0.667,
+      "stance_balance_pooled": 1.0
+    },
+    "Polarization": {
+      "n": 1,
+      "recall@3_per_partition": 0.333,
+      "stance_balance_pooled": 0.5
+    },
+    "Politics": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.4
+    },
+    "Russia": {
+      "n": 1,
+      "recall@3_per_partition": 0.667,
+      "stance_balance_pooled": 0.4
+    },
+    "Science": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.5
+    },
+    "Supreme Court": {
+      "n": 1,
+      "recall@3_per_partition": 0.333,
+      "stance_balance_pooled": 0.4
+    },
+    "Trade": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 0.5
+    },
+    "US Congress": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 1.0
+    },
+    "US House": {
+      "n": 1,
+      "recall@3_per_partition": 0.0,
+      "stance_balance_pooled": 0.25
+    },
+    "US Senate": {
+      "n": 1,
+      "recall@3_per_partition": 1.0,
+      "stance_balance_pooled": 1.0
+    },
+    "Violence in America": {
+      "n": 1,
+      "recall@3_per_partition": 0.333,
+      "stance_balance_pooled": 0.2
+    },
+    "White House": {
+      "n": 1,
+      "recall@3_per_partition": 0.667,
+      "stance_balance_pooled": 0.2
+    },
+    "World": {
+      "n": 1,
+      "recall@3_per_partition": 0.0,
+      "stance_balance_pooled": 0.167
+    }
+  },
+  "per_query": [
+    {
+      "query_id": "NEUS-1598",
+      "group": "Supreme Court",
+      "recall": 0.3333333333333333,
+      "ndcg": 0.3333333333333333,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.4,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.3333333333333333,
+      "tokens_partitioned": 430,
+      "tokens_pooled": 365
+    },
+    {
+      "query_id": "NEUS-2553",
+      "group": "US Congress",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 779,
+      "tokens_pooled": 779
+    },
+    {
+      "query_id": "NEUS-0084",
+      "group": "Immigration",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.16666666666666666,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 613,
+      "tokens_pooled": 509
+    },
+    {
+      "query_id": "NEUS-1249",
+      "group": "Politics",
+      "recall": 1.0,
+      "ndcg": 0.8333333333333334,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.4,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.6666666666666666,
+      "tokens_partitioned": 520,
+      "tokens_pooled": 475
+    },
+    {
+      "query_id": "NEUS-2182",
+      "group": "Elections",
+      "recall": 0.6666666666666666,
+      "ndcg": 0.5436432511904858,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.6666666666666666,
+      "tokens_partitioned": 810,
+      "tokens_pooled": 810
+    },
+    {
+      "query_id": "NEUS-1505",
+      "group": "Russia",
+      "recall": 0.6666666666666666,
+      "ndcg": 0.5,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.4,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.6666666666666666,
+      "tokens_partitioned": 448,
+      "tokens_pooled": 448
+    },
+    {
+      "query_id": "NEUS-0541",
+      "group": "Criminal Justice",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 760,
+      "tokens_pooled": 756
+    },
+    {
+      "query_id": "NEUS-2653",
+      "group": "Economic Policy",
+      "recall": 0.3333333333333333,
+      "ndcg": 0.2103099178571525,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.3333333333333333,
+      "tokens_partitioned": 754,
+      "tokens_pooled": 754
+    },
+    {
+      "query_id": "NEUS-0241",
+      "group": "Trade",
+      "recall": 1.0,
+      "ndcg": 0.8769765845238192,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 667,
+      "tokens_pooled": 657
+    },
+    {
+      "query_id": "NEUS-2596",
+      "group": "Violence in America",
+      "recall": 0.3333333333333333,
+      "ndcg": 0.16666666666666666,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.3333333333333333,
+      "tokens_partitioned": 747,
+      "tokens_pooled": 746
+    },
+    {
+      "query_id": "NEUS-2722",
+      "group": "US Senate",
+      "recall": 1.0,
+      "ndcg": 0.8333333333333334,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 624,
+      "tokens_pooled": 624
+    },
+    {
+      "query_id": "NEUS-2563",
+      "group": "Coronavirus",
+      "recall": 1.0,
+      "ndcg": 0.8769765845238192,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.4,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 789,
+      "tokens_pooled": 785
+    },
+    {
+      "query_id": "NEUS-1161",
+      "group": "Media Bias",
+      "recall": 0.3333333333333333,
+      "ndcg": 0.3333333333333333,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.3333333333333333,
+      "tokens_partitioned": 503,
+      "tokens_pooled": 432
+    },
+    {
+      "query_id": "NEUS-2598",
+      "group": "Media Industry",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.16666666666666666,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 759,
+      "tokens_pooled": 731
+    },
+    {
+      "query_id": "NEUS-1948",
+      "group": "North Korea",
+      "recall": 0.6666666666666666,
+      "ndcg": 0.6666666666666666,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.6666666666666666,
+      "tokens_partitioned": 638,
+      "tokens_pooled": 638
+    },
+    {
+      "query_id": "NEUS-0024",
+      "group": "National Security",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 810,
+      "tokens_pooled": 810
+    },
+    {
+      "query_id": "NEUS-2470",
+      "group": "Economy and Jobs",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.16666666666666666,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 675,
+      "tokens_pooled": 735
+    },
+    {
+      "query_id": "NEUS-0195",
+      "group": "White House",
+      "recall": 0.6666666666666666,
+      "ndcg": 0.5436432511904858,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.6666666666666666,
+      "tokens_partitioned": 774,
+      "tokens_pooled": 776
+    },
+    {
+      "query_id": "NEUS-2770",
+      "group": "Disaster",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 811,
+      "tokens_pooled": 808
+    },
+    {
+      "query_id": "NEUS-0286",
+      "group": "LGBT Rights",
+      "recall": 0.6666666666666666,
+      "ndcg": 0.6666666666666666,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.25,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 762,
+      "tokens_pooled": 781
+    },
+    {
+      "query_id": "NEUS-2867",
+      "group": "Science",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 608,
+      "tokens_pooled": 590
+    },
+    {
+      "query_id": "NEUS-0134",
+      "group": "US House",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.25,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 794,
+      "tokens_pooled": 775
+    },
+    {
+      "query_id": "NEUS-1035",
+      "group": "Polarization",
+      "recall": 0.3333333333333333,
+      "ndcg": 0.3333333333333333,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.6666666666666666,
+      "tokens_partitioned": 507,
+      "tokens_pooled": 514
+    },
+    {
+      "query_id": "NEUS-2698",
+      "group": "China",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 827,
+      "tokens_pooled": 822
+    },
+    {
+      "query_id": "NEUS-0445",
+      "group": "Healthcare",
+      "recall": 1.0,
+      "ndcg": 0.7103099178571526,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 810,
+      "tokens_pooled": 810
+    },
+    {
+      "query_id": "NEUS-1435",
+      "group": "World",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.16666666666666666,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 612,
+      "tokens_pooled": 603
+    },
+    {
+      "query_id": "NEUS-2460",
+      "group": "Joe Biden",
+      "recall": 0.3333333333333333,
+      "ndcg": 0.3333333333333333,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.4,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.3333333333333333,
+      "tokens_partitioned": 700,
+      "tokens_pooled": 737
+    },
+    {
+      "query_id": "NEUS-0669",
+      "group": "Education",
+      "recall": 1.0,
+      "ndcg": 0.7103099178571526,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 756,
+      "tokens_pooled": 756
+    },
+    {
+      "query_id": "NEUS-0243",
+      "group": "Impeachment",
+      "recall": 1.0,
+      "ndcg": 0.8769765845238192,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.16666666666666666,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 791,
+      "tokens_pooled": 790
+    },
+    {
+      "query_id": "NEUS-2898",
+      "group": "Donald Trump",
+      "recall": 1.0,
+      "ndcg": 0.8333333333333334,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 822,
+      "tokens_pooled": 822
+    }
+  ]
+}

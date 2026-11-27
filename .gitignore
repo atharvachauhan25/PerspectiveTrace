@@ -16,3 +16,4 @@ data/processed/
 # Aaditya: stand-in (hash) encoder outputs are smoke tests, never results
 artifacts/manifests/embed_hash.json
 artifacts/tables/*_hash_*
+artifacts/manifests/embed_*hash.json

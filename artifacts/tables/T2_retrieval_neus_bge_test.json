@@ -1,0 +1,1239 @@
+{
+  "dataset": "neus",
+  "split": "test",
+  "encoder": "bge",
+  "n_queries": 30,
+  "partitions": [
+    "C",
+    "L",
+    "R"
+  ],
+  "k_per_partition": 3,
+  "token_budget": 2400,
+  "default_mode": "dense",
+  "queries_file": "artifacts/manifests/queries_neus.json",
+  "config_sha256": "fa8bc3b9afe8f9805a95e9559953c1a10e1c6e32f84eeff1531eac4ead87f6cb",
+  "git_revision": "4e01761-dirty",
+  "corpus_version": "unfrozen",
+  "index_version": "unfrozen",
+  "rows": [
+    {
+      "dataset": "neus",
+      "split": "test",
+      "mode": "hybrid",
+      "encoder": "bge",
+      "k": 3,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "C",
+        "L",
+        "R"
+      ],
+      "queries_file": "artifacts/manifests/queries_neus.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@3_per_partition": 0.744,
+      "recall@3_per_partition_ci95": [
+        0.622,
+        0.856
+      ],
+      "ndcg@3_per_partition": 0.673,
+      "ndcg@3_per_partition_ci95": [
+        0.551,
+        0.784
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.471,
+      "stance_balance_pooled_ci95": [
+        0.369,
+        0.578
+      ],
+      "pooled_all_sides_covered": 1.0,
+      "pooled_all_sides_covered_ci95": [
+        1.0,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.756,
+      "pooled_own_editorial_coverage_ci95": [
+        0.644,
+        0.867
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 696.7,
+      "mean_tokens_pooled": 687.9,
+      "by_group": {
+        "China": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Coronavirus": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Criminal Justice": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Disaster": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Donald Trump": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Economic Policy": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.2
+        },
+        "Economy and Jobs": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Education": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "Elections": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 1.0
+        },
+        "Healthcare": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "Immigration": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Impeachment": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Joe Biden": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.4
+        },
+        "LGBT Rights": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.25
+        },
+        "Media Bias": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.2
+        },
+        "Media Industry": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "National Security": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "North Korea": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 1.0
+        },
+        "Polarization": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.5
+        },
+        "Politics": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Russia": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.4
+        },
+        "Science": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Supreme Court": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.4
+        },
+        "Trade": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "US Congress": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "US House": {
+          "n": 1,
+          "recall@3_per_partition": 0.0,
+          "stance_balance_pooled": 0.25
+        },
+        "US Senate": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "Violence in America": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.2
+        },
+        "White House": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.2
+        },
+        "World": {
+          "n": 1,
+          "recall@3_per_partition": 0.0,
+          "stance_balance_pooled": 0.167
+        }
+      }
+    },
+    {
+      "dataset": "neus",
+      "split": "test",
+      "mode": "hybrid",
+      "encoder": "bge",
+      "k": 8,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "C",
+        "L",
+        "R"
+      ],
+      "queries_file": "artifacts/manifests/queries_neus.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@8_per_partition": 0.878,
+      "recall@8_per_partition_ci95": [
+        0.778,
+        0.956
+      ],
+      "ndcg@8_per_partition": 0.722,
+      "ndcg@8_per_partition_ci95": [
+        0.619,
+        0.817
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.471,
+      "stance_balance_pooled_ci95": [
+        0.369,
+        0.578
+      ],
+      "pooled_all_sides_covered": 1.0,
+      "pooled_all_sides_covered_ci95": [
+        1.0,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.756,
+      "pooled_own_editorial_coverage_ci95": [
+        0.644,
+        0.867
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 696.7,
+      "mean_tokens_pooled": 687.9,
+      "by_group": {
+        "China": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Coronavirus": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Criminal Justice": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Disaster": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Donald Trump": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Economic Policy": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.2
+        },
+        "Economy and Jobs": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Education": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "Elections": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "Healthcare": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "Immigration": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Impeachment": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Joe Biden": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "LGBT Rights": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.25
+        },
+        "Media Bias": {
+          "n": 1,
+          "recall@8_per_partition": 0.333,
+          "stance_balance_pooled": 0.2
+        },
+        "Media Industry": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "National Security": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "North Korea": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 1.0
+        },
+        "Polarization": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Politics": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Russia": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Science": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Supreme Court": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Trade": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "US Congress": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "US House": {
+          "n": 1,
+          "recall@8_per_partition": 0.0,
+          "stance_balance_pooled": 0.25
+        },
+        "US Senate": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "Violence in America": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.2
+        },
+        "White House": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.2
+        },
+        "World": {
+          "n": 1,
+          "recall@8_per_partition": 0.333,
+          "stance_balance_pooled": 0.167
+        }
+      }
+    },
+    {
+      "dataset": "neus",
+      "split": "test",
+      "mode": "bm25",
+      "encoder": "bge",
+      "k": 3,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "C",
+        "L",
+        "R"
+      ],
+      "queries_file": "artifacts/manifests/queries_neus.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@3_per_partition": 0.656,
+      "recall@3_per_partition_ci95": [
+        0.533,
+        0.778
+      ],
+      "ndcg@3_per_partition": 0.577,
+      "ndcg@3_per_partition_ci95": [
+        0.462,
+        0.687
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.429,
+      "stance_balance_pooled_ci95": [
+        0.366,
+        0.493
+      ],
+      "pooled_all_sides_covered": 0.967,
+      "pooled_all_sides_covered_ci95": [
+        0.9,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.644,
+      "pooled_own_editorial_coverage_ci95": [
+        0.522,
+        0.767
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 712.4,
+      "mean_tokens_pooled": 723.0,
+      "by_group": {
+        "China": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Coronavirus": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Criminal Justice": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Disaster": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Donald Trump": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.0
+        },
+        "Economic Policy": {
+          "n": 1,
+          "recall@3_per_partition": 0.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Economy and Jobs": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Education": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.2
+        },
+        "Elections": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Healthcare": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Immigration": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Impeachment": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Joe Biden": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.5
+        },
+        "LGBT Rights": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.2
+        },
+        "Media Bias": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.25
+        },
+        "Media Industry": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "National Security": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "North Korea": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Polarization": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.25
+        },
+        "Politics": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Russia": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.4
+        },
+        "Science": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Supreme Court": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.5
+        },
+        "Trade": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "US Congress": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "US House": {
+          "n": 1,
+          "recall@3_per_partition": 0.0,
+          "stance_balance_pooled": 1.0
+        },
+        "US Senate": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Violence in America": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.5
+        },
+        "White House": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.2
+        },
+        "World": {
+          "n": 1,
+          "recall@3_per_partition": 0.0,
+          "stance_balance_pooled": 0.5
+        }
+      }
+    },
+    {
+      "dataset": "neus",
+      "split": "test",
+      "mode": "bm25",
+      "encoder": "bge",
+      "k": 8,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "C",
+        "L",
+        "R"
+      ],
+      "queries_file": "artifacts/manifests/queries_neus.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@8_per_partition": 0.8,
+      "recall@8_per_partition_ci95": [
+        0.689,
+        0.9
+      ],
+      "ndcg@8_per_partition": 0.632,
+      "ndcg@8_per_partition_ci95": [
+        0.53,
+        0.728
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.429,
+      "stance_balance_pooled_ci95": [
+        0.366,
+        0.493
+      ],
+      "pooled_all_sides_covered": 0.967,
+      "pooled_all_sides_covered_ci95": [
+        0.9,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.644,
+      "pooled_own_editorial_coverage_ci95": [
+        0.522,
+        0.767
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 712.4,
+      "mean_tokens_pooled": 723.0,
+      "by_group": {
+        "China": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Coronavirus": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Criminal Justice": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Disaster": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Donald Trump": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.0
+        },
+        "Economic Policy": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Economy and Jobs": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Education": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Elections": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Healthcare": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Immigration": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Impeachment": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Joe Biden": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "LGBT Rights": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Media Bias": {
+          "n": 1,
+          "recall@8_per_partition": 0.333,
+          "stance_balance_pooled": 0.25
+        },
+        "Media Industry": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "National Security": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "North Korea": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Polarization": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.25
+        },
+        "Politics": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Russia": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.4
+        },
+        "Science": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Supreme Court": {
+          "n": 1,
+          "recall@8_per_partition": 0.333,
+          "stance_balance_pooled": 0.5
+        },
+        "Trade": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "US Congress": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "US House": {
+          "n": 1,
+          "recall@8_per_partition": 0.0,
+          "stance_balance_pooled": 1.0
+        },
+        "US Senate": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Violence in America": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "White House": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.2
+        },
+        "World": {
+          "n": 1,
+          "recall@8_per_partition": 0.0,
+          "stance_balance_pooled": 0.5
+        }
+      }
+    },
+    {
+      "dataset": "neus",
+      "split": "test",
+      "mode": "dense",
+      "encoder": "bge",
+      "k": 3,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "C",
+        "L",
+        "R"
+      ],
+      "queries_file": "artifacts/manifests/queries_neus.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@3_per_partition": 0.733,
+      "recall@3_per_partition_ci95": [
+        0.611,
+        0.844
+      ],
+      "ndcg@3_per_partition": 0.702,
+      "ndcg@3_per_partition_ci95": [
+        0.575,
+        0.818
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.436,
+      "stance_balance_pooled_ci95": [
+        0.351,
+        0.531
+      ],
+      "pooled_all_sides_covered": 0.967,
+      "pooled_all_sides_covered_ci95": [
+        0.9,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.7,
+      "pooled_own_editorial_coverage_ci95": [
+        0.567,
+        0.822
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 697.4,
+      "mean_tokens_pooled": 696.5,
+      "by_group": {
+        "China": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Coronavirus": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Criminal Justice": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Disaster": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Donald Trump": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Economic Policy": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.0
+        },
+        "Economy and Jobs": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Education": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 1.0
+        },
+        "Elections": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Healthcare": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Immigration": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Impeachment": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.2
+        },
+        "Joe Biden": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.5
+        },
+        "LGBT Rights": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Media Bias": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.167
+        },
+        "Media Industry": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.25
+        },
+        "National Security": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "North Korea": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 1.0
+        },
+        "Polarization": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.167
+        },
+        "Politics": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 1.0
+        },
+        "Russia": {
+          "n": 1,
+          "recall@3_per_partition": 0.333,
+          "stance_balance_pooled": 0.2
+        },
+        "Science": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Supreme Court": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Trade": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "US Congress": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "US House": {
+          "n": 1,
+          "recall@3_per_partition": 0.0,
+          "stance_balance_pooled": 0.167
+        },
+        "US Senate": {
+          "n": 1,
+          "recall@3_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Violence in America": {
+          "n": 1,
+          "recall@3_per_partition": 0.0,
+          "stance_balance_pooled": 0.25
+        },
+        "White House": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.4
+        },
+        "World": {
+          "n": 1,
+          "recall@3_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        }
+      }
+    },
+    {
+      "dataset": "neus",
+      "split": "test",
+      "mode": "dense",
+      "encoder": "bge",
+      "k": 8,
+      "k_per_partition": 3,
+      "token_budget": 2400,
+      "partitions": [
+        "C",
+        "L",
+        "R"
+      ],
+      "queries_file": "artifacts/manifests/queries_neus.json",
+      "corpus_version": "unfrozen",
+      "index_version": "unfrozen",
+      "n_queries": 30,
+      "recall@8_per_partition": 0.856,
+      "recall@8_per_partition_ci95": [
+        0.756,
+        0.944
+      ],
+      "ndcg@8_per_partition": 0.749,
+      "ndcg@8_per_partition_ci95": [
+        0.64,
+        0.85
+      ],
+      "stance_balance_partitioned": 1.0,
+      "stance_balance_partitioned_ci95": [
+        1.0,
+        1.0
+      ],
+      "stance_balance_pooled": 0.436,
+      "stance_balance_pooled_ci95": [
+        0.351,
+        0.531
+      ],
+      "pooled_all_sides_covered": 0.967,
+      "pooled_all_sides_covered_ci95": [
+        0.9,
+        1.0
+      ],
+      "pooled_own_editorial_coverage": 0.7,
+      "pooled_own_editorial_coverage_ci95": [
+        0.567,
+        0.822
+      ],
+      "balance_partitioned_vs_pooled_p": 0.0001,
+      "mean_tokens_partitioned": 697.4,
+      "mean_tokens_pooled": 696.5,
+      "by_group": {
+        "China": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Coronavirus": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "Criminal Justice": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Disaster": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Donald Trump": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Economic Policy": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.0
+        },
+        "Economy and Jobs": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Education": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "Elections": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.167
+        },
+        "Healthcare": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.5
+        },
+        "Immigration": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Impeachment": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Joe Biden": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "LGBT Rights": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Media Bias": {
+          "n": 1,
+          "recall@8_per_partition": 0.333,
+          "stance_balance_pooled": 0.167
+        },
+        "Media Industry": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.25
+        },
+        "National Security": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.4
+        },
+        "North Korea": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 1.0
+        },
+        "Polarization": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.167
+        },
+        "Politics": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 1.0
+        },
+        "Russia": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Science": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Supreme Court": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.2
+        },
+        "Trade": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "US Congress": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 1.0
+        },
+        "US House": {
+          "n": 1,
+          "recall@8_per_partition": 0.0,
+          "stance_balance_pooled": 0.167
+        },
+        "US Senate": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        },
+        "Violence in America": {
+          "n": 1,
+          "recall@8_per_partition": 0.333,
+          "stance_balance_pooled": 0.25
+        },
+        "White House": {
+          "n": 1,
+          "recall@8_per_partition": 0.667,
+          "stance_balance_pooled": 0.4
+        },
+        "World": {
+          "n": 1,
+          "recall@8_per_partition": 1.0,
+          "stance_balance_pooled": 0.5
+        }
+      }
+    }
+  ]
+}

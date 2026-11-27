@@ -1,0 +1,444 @@
+{
+  "dataset": "multioped",
+  "split": "test",
+  "mode": "bm25",
+  "encoder": "bge",
+  "k": 3,
+  "k_per_partition": 3,
+  "token_budget": 2400,
+  "partitions": [
+    "A",
+    "B"
+  ],
+  "queries_file": "artifacts/manifests/queries.json",
+  "corpus_version": "unfrozen",
+  "index_version": "unfrozen",
+  "n_queries": 30,
+  "recall@3_per_partition": 0.55,
+  "recall@3_per_partition_ci95": [
+    0.4,
+    0.7
+  ],
+  "ndcg@3_per_partition": 0.497,
+  "ndcg@3_per_partition_ci95": [
+    0.353,
+    0.635
+  ],
+  "stance_balance_partitioned": 1.0,
+  "stance_balance_partitioned_ci95": [
+    1.0,
+    1.0
+  ],
+  "stance_balance_pooled": 0.467,
+  "stance_balance_pooled_ci95": [
+    0.343,
+    0.597
+  ],
+  "pooled_all_sides_covered": 0.867,
+  "pooled_all_sides_covered_ci95": [
+    0.733,
+    0.967
+  ],
+  "pooled_own_editorial_coverage": 0.533,
+  "pooled_own_editorial_coverage_ci95": [
+    0.383,
+    0.667
+  ],
+  "balance_partitioned_vs_pooled_p": 0.0001,
+  "mean_tokens_partitioned": 1356.4,
+  "mean_tokens_pooled": 1352.0,
+  "by_group": {
+    "economy": {
+      "n": 5,
+      "recall@3_per_partition": 0.5,
+      "stance_balance_pooled": 0.54
+    },
+    "environment": {
+      "n": 5,
+      "recall@3_per_partition": 0.4,
+      "stance_balance_pooled": 0.44
+    },
+    "health": {
+      "n": 5,
+      "recall@3_per_partition": 0.6,
+      "stance_balance_pooled": 0.42
+    },
+    "politics": {
+      "n": 5,
+      "recall@3_per_partition": 0.5,
+      "stance_balance_pooled": 0.28
+    },
+    "society": {
+      "n": 5,
+      "recall@3_per_partition": 0.6,
+      "stance_balance_pooled": 0.38
+    },
+    "technology": {
+      "n": 5,
+      "recall@3_per_partition": 0.7,
+      "stance_balance_pooled": 0.74
+    }
+  },
+  "per_query": [
+    {
+      "query_id": "MOE-0021",
+      "group": "politics",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.0,
+      "all_sides_pooled": 0,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 1367,
+      "tokens_pooled": 1453
+    },
+    {
+      "query_id": "MOE-0536",
+      "group": "politics",
+      "recall": 0.5,
+      "ndcg": 0.31546487678572877,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1391,
+      "tokens_pooled": 1404
+    },
+    {
+      "query_id": "MOE-0345",
+      "group": "politics",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1370,
+      "tokens_pooled": 1328
+    },
+    {
+      "query_id": "MOE-0868",
+      "group": "politics",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1159,
+      "tokens_pooled": 1153
+    },
+    {
+      "query_id": "MOE-0710",
+      "group": "politics",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 1427,
+      "tokens_pooled": 1421
+    },
+    {
+      "query_id": "MOE-0568",
+      "group": "economy",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 1444,
+      "tokens_pooled": 1444
+    },
+    {
+      "query_id": "MOE-0747",
+      "group": "economy",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.0,
+      "all_sides_pooled": 0,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 1456,
+      "tokens_pooled": 1459
+    },
+    {
+      "query_id": "MOE-0854",
+      "group": "economy",
+      "recall": 0.5,
+      "ndcg": 0.31546487678572877,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1311,
+      "tokens_pooled": 1294
+    },
+    {
+      "query_id": "MOE-0415",
+      "group": "economy",
+      "recall": 1.0,
+      "ndcg": 0.8154648767857288,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1408,
+      "tokens_pooled": 1408
+    },
+    {
+      "query_id": "MOE-0592",
+      "group": "economy",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1398,
+      "tokens_pooled": 1202
+    },
+    {
+      "query_id": "MOE-0693",
+      "group": "health",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 1434,
+      "tokens_pooled": 1434
+    },
+    {
+      "query_id": "MOE-0250",
+      "group": "health",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 1278,
+      "tokens_pooled": 1306
+    },
+    {
+      "query_id": "MOE-0838",
+      "group": "health",
+      "recall": 1.0,
+      "ndcg": 0.7753252713598225,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1381,
+      "tokens_pooled": 1275
+    },
+    {
+      "query_id": "MOE-0424",
+      "group": "health",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1267,
+      "tokens_pooled": 1285
+    },
+    {
+      "query_id": "MOE-0399",
+      "group": "health",
+      "recall": 1.0,
+      "ndcg": 0.8467132018086354,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1263,
+      "tokens_pooled": 1391
+    },
+    {
+      "query_id": "MOE-0440",
+      "group": "environment",
+      "recall": 0.5,
+      "ndcg": 0.5,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1258,
+      "tokens_pooled": 1258
+    },
+    {
+      "query_id": "MOE-1359",
+      "group": "environment",
+      "recall": 0.5,
+      "ndcg": 0.5,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1410,
+      "tokens_pooled": 1408
+    },
+    {
+      "query_id": "MOE-0158",
+      "group": "environment",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.0,
+      "all_sides_pooled": 0,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1444,
+      "tokens_pooled": 1450
+    },
+    {
+      "query_id": "MOE-1049",
+      "group": "environment",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 1223,
+      "tokens_pooled": 1333
+    },
+    {
+      "query_id": "MOE-1001",
+      "group": "environment",
+      "recall": 1.0,
+      "ndcg": 0.9598603945740938,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1413,
+      "tokens_pooled": 1431
+    },
+    {
+      "query_id": "MOE-0822",
+      "group": "technology",
+      "recall": 0.5,
+      "ndcg": 0.5,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1440,
+      "tokens_pooled": 1438
+    },
+    {
+      "query_id": "MOE-1277",
+      "group": "technology",
+      "recall": 0.5,
+      "ndcg": 0.25,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1325,
+      "tokens_pooled": 1325
+    },
+    {
+      "query_id": "MOE-0808",
+      "group": "technology",
+      "recall": 0.5,
+      "ndcg": 0.5,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1393,
+      "tokens_pooled": 1393
+    },
+    {
+      "query_id": "MOE-1240",
+      "group": "technology",
+      "recall": 1.0,
+      "ndcg": 0.8154648767857288,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1375,
+      "tokens_pooled": 1375
+    },
+    {
+      "query_id": "MOE-1298",
+      "group": "technology",
+      "recall": 1.0,
+      "ndcg": 0.8154648767857288,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1208,
+      "tokens_pooled": 1236
+    },
+    {
+      "query_id": "MOE-0882",
+      "group": "society",
+      "recall": 0.0,
+      "ndcg": 0.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.5,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.0,
+      "tokens_partitioned": 1427,
+      "tokens_pooled": 1455
+    },
+    {
+      "query_id": "MOE-0338",
+      "group": "society",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 1.0,
+      "tokens_partitioned": 1353,
+      "tokens_pooled": 1398
+    },
+    {
+      "query_id": "MOE-1012",
+      "group": "society",
+      "recall": 1.0,
+      "ndcg": 1.0,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.0,
+      "all_sides_pooled": 0,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1394,
+      "tokens_pooled": 1142
+    },
+    {
+      "query_id": "MOE-0392",
+      "group": "society",
+      "recall": 0.5,
+      "ndcg": 0.5,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 1.0,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1418,
+      "tokens_pooled": 1424
+    },
+    {
+      "query_id": "MOE-0940",
+      "group": "society",
+      "recall": 0.5,
+      "ndcg": 0.5,
+      "balance_partitioned": 1.0,
+      "balance_pooled": 0.2,
+      "all_sides_pooled": 1,
+      "own_coverage_pooled": 0.5,
+      "tokens_partitioned": 1256,
+      "tokens_pooled": 1238
+    }
+  ]
+}
