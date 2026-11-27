@@ -98,6 +98,8 @@ uv run --no-sync python -m perspectivetrace.cli run "..." --dataset neus        
 
 ## 7. Live demo feed (demo only, never evaluated)
 
+The presentation script, with preparation and fallbacks, is in [DEMO.md](DEMO.md).
+
 ```powershell
 uv run --no-sync python scripts/rss_demo_feed.py                             # needs step 2's ingest-neus
 uv run --no-sync python -m perspectivetrace.cli embed --dataset rss_demo

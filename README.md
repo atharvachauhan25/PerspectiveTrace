@@ -52,7 +52,7 @@ question, B = argues no), not left/right ideology; the gold `original_text`/`par
 The train/dev/test split reproduces the MultiOpEd authors' code exactly (seed 4, 70/10/20; tested).
 
 Retrieval mode defaults to `retrieval.default_mode: dense` (chosen on the 112 dev questions; `--mode` overrides it).
-Final tables, 3-way protocol and demo feed (full order of commands in [REPRODUCE.md](REPRODUCE.md)):
+Final tables, 3-way protocol and demo feed (full order of commands in [REPRODUCE.md](REPRODUCE.md); live demo script in [DEMO.md](DEMO.md)):
 
 ```bash
 uv run python scripts/run_retrieval_suite.py --split test                 # T2 on the 30 frozen held-out questions
