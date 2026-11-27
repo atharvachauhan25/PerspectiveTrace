@@ -1,0 +1,52 @@
+{
+  "dataset": "neus_allsides",
+  "source_file": "data/raw/neus_allsides.json",
+  "source_sha1": "8f31da936ce5434100c504c34959eb5ebfc3afcd",
+  "source_repo": "HLTCHKUST/framing-bias-metric data/naacl2022_filtered_allsides_article.json",
+  "stories": 3066,
+  "stories_complete": 3058,
+  "documents_kept": 9189,
+  "excluded_empty_body": [
+    "NEUS-1699-L",
+    "NEUS-1831-C",
+    "NEUS-1831-R"
+  ],
+  "excluded_duplicate_text": {
+    "NEUS-0149-C": "NEUS-0149-L",
+    "NEUS-1081-C": "NEUS-1081-L",
+    "NEUS-1633-R": "NEUS-1633-L",
+    "NEUS-1827-R": "NEUS-1827-L",
+    "NEUS-2046-R": "NEUS-2046-C",
+    "NEUS-2669-R": "NEUS-2669-L"
+  },
+  "stories_incomplete": [
+    "NEUS-0149",
+    "NEUS-1081",
+    "NEUS-1633",
+    "NEUS-1699",
+    "NEUS-1827",
+    "NEUS-1831",
+    "NEUS-2046",
+    "NEUS-2669"
+  ],
+  "label_scheme": "ideology_label L/C/R = AllSides OUTLET-level media bias rating of the source. Not the article's own stance and not MultiOpEd's A/B. Never merged with MultiOpEd.",
+  "gold_fields_not_indexed": [
+    "roundup"
+  ],
+  "partitions": {
+    "C": {
+      "n_passages": 3063,
+      "n_docs": 3063
+    },
+    "L": {
+      "n_passages": 3065,
+      "n_docs": 3065
+    },
+    "R": {
+      "n_passages": 3061,
+      "n_docs": 3061
+    }
+  },
+  "corpus_version": "neus-8f31da93-w250o50-db3b17fb",
+  "access": "public GitHub repository; cite Lee et al. (NAACL 2022); do not redistribute the JSON"
+}

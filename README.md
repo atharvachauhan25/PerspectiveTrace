@@ -50,3 +50,17 @@ Data facts recorded in `artifacts/manifests/ledger_multioped.json`: 1,397 questi
 literal string "N/A" and 4 are exact duplicates (all excluded); stance is issue-relative (A = argues yes to its own
 question, B = argues no), not left/right ideology; the gold `original_text`/`paragraph` fields are never indexed.
 The train/dev/test split reproduces the MultiOpEd authors' code exactly (seed 4, 70/10/20; tested).
+
+Retrieval mode defaults to `retrieval.default_mode: dense` (chosen on the 112 dev questions; `--mode` overrides it).
+Final tables, 3-way protocol and demo feed (full order of commands in [REPRODUCE.md](REPRODUCE.md)):
+
+```bash
+uv run python scripts/run_retrieval_suite.py --split test                 # T2 on the 30 frozen held-out questions
+uv run python -m perspectivetrace.cli ingest-neus                         # NeuS/AllSides, partitions L/C/R (outlet lean)
+uv run python scripts/run_retrieval_suite.py --split test --dataset neus  # E5
+uv run python scripts/run_retrieval_suite.py --split test --encoder e5 --modes dense   # E4 (also qwen3)
+uv run python scripts/rss_demo_feed.py                                    # live headlines, demo only
+```
+
+NeuS (Lee et al., NAACL 2022, HLTCHKUST/framing-bias-metric) labels are AllSides *outlet-level* ratings, kept in
+separate indexes and never merged with MultiOpEd's A/B issue stance.

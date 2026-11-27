@@ -1,0 +1,11 @@
+{
+  "dataset": "neus",
+  "encoder": "bge",
+  "model": "BAAI/bge-large-en-v1.5",
+  "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+  "n_passages": 9189,
+  "dim": 1024,
+  "seconds": 82.2,
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_vram_mb": 1594.9
+}

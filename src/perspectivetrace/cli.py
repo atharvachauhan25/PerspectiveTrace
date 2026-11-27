@@ -55,8 +55,11 @@ def build_parser() -> argparse.ArgumentParser:
         default="perspectivetrace",
         choices=["perspectivetrace", "a1_no_partition", "a2_no_provenance", "a3_strict_scs"],
     )
-    run_p.add_argument("--mode", default="hybrid", choices=["hybrid", "bm25", "dense"])
-    run_p.add_argument("--encoder", default="bge", choices=["bge", "hash"])
+    run_p.add_argument("--mode", default=None, choices=["hybrid", "bm25", "dense"],
+                       help="retrieval mode (default: config retrieval.default_mode)")
+    run_p.add_argument("--encoder", default="bge", help="bge, hash (smoke only) or a retrieval.extra_encoders name")
+    run_p.add_argument("--dataset", default="multioped", choices=list(corpus_cli.DATASETS),
+                       help="corpus to retrieve from (neus / rss_demo need ingest-neus / rss_demo_feed.py first)")
     run_p.add_argument("--output", default="artifacts/runs/cli_runs.jsonl", help="JSONL RunRecord log path")
     run_p.add_argument("--mock-nli", action="store_true", help="Use lightweight mock NLI instead of DeBERTa")
     run_p.add_argument("--no-paraphrase", action="store_true", help="Skip dense cosine paraphrase fallback")
@@ -71,7 +74,8 @@ def _cmd_run(args: argparse.Namespace) -> int:
     from perspectivetrace.provenance.nli import DeBERTaNLIScorer
 
     cfg = load_config(args.config)
-    ret = corpus_cli.load_retriever(cfg, args.encoder, args.mode != "bm25")
+    args.mode = corpus_cli.resolve_mode(cfg, args.mode)
+    ret = corpus_cli.load_retriever(cfg, args.encoder, args.mode != "bm25", args.dataset)
     llm = LLMClient(cfg)
     nli = DeBERTaNLIScorer(
         model_name=cfg.get("stance", {}).get("nli_model", "cross-encoder/nli-deberta-v3-large"),
