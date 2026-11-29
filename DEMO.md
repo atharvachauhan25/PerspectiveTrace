@@ -118,3 +118,16 @@ Feed items are short, so reports from them are thinner than from MultiOpEd.
 | `FileNotFoundError` for an index | the indexes for that dataset aren't built: run `embed` and `build-indexes` with the same `--dataset` |
 | RSS feed fails | skip scene 5 or show `artifacts\demo\5_rss.txt` from the day before |
 | Hugging Face "symlinks" or HF_TOKEN warnings | harmless, ignore |
+
+## Interactive Streamlit Dashboard (Optional Web View)
+
+To inspect saved reports interactively with clickable `[char_start, char_end)` provenance highlights, diagnostic SCS badges, rejected drafts, side-by-side system comparison, results charts, and blinded human evaluation:
+
+```bash
+uv run --no-sync streamlit run src/perspectivetrace/ui/app.py
+```
+
+1. **Tab 1 (`Ask & Live Pipeline`):** Pick `"should plastic straws be banned?"` (`MOE-0355`) or `"do \"sin taxes\" on unhealthy foods work?"` (`MOE-0272`).
+2. **Tab 2 (`Report & Provenance`):** Click any claim in the Source Inspector to highlight its exact `[char_start, char_end)` interval; export `PerspectiveReport` or Legacy Listing 1 JSON.
+3. **Tab 3 (`Rejected Drafts`):** Show struck-through `UNGROUNDED` claims blocked by the Auditor and amber diagnostic SCS badges.
+4. **Tab 4–6:** Side-by-side comparison (`perspectivetrace` vs `b1_single_pool` / `b2_neutral_merge`), Results Dashboard (`artifacts/tables/`), and Blinded Human Eval (writes `artifacts/annotations/human_eval_responses.csv`).

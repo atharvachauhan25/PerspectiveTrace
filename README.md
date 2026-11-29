@@ -15,6 +15,17 @@ uv run python -m perspectivetrace.cli check-config
 
 # Run hardware + model pilot (BGE-large, DeBERTa-v3-large NLI, FLAN-T5-base, Groq/Ollama generators)
 uv run python scripts/hardware_pilot.py
+
+# Run one query through PerspectiveTrace or any baseline/ablation (defaults to config retrieval.default_mode=dense)
+uv run python -m perspectivetrace.cli run "should plastic straws be banned?" --system perspectivetrace --encoder bge
+
+# Run crash-resumable 6-system benchmark (B1, B2, P, A1, A2, A3), evaluate CIs/figures, and run counterfactuals
+uv run python -m perspectivetrace.cli benchmark --split test --repeats 1 --encoder bge
+uv run python -m perspectivetrace.cli evaluate --runs artifacts/runs/test_sweep.jsonl
+uv run python -m perspectivetrace.cli perturb --runs artifacts/runs/test_sweep.jsonl
+
+# Launch the interactive provenance dashboard & blinded human-evaluation UI
+uv run streamlit run src/perspectivetrace/ui/app.py
 ```
 
 Set `GROQ_API_KEY` (required for the Groq profiles) and optionally `GEMINI_API_KEY` (to enable `gen-gemini` for cross-vendor comparison or LLM-as-judge) in your shell environment. Never commit secrets.

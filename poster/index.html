@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PerspectiveTrace — CS F469 Poster</title>
+<style>
+  @page { size: 841mm 1189mm; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #fbfcfd; }
+  body { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; color: #0f172a; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+  .page { width: 841mm; height: 1189mm; overflow: hidden; position: relative; }
+  .spine { position: absolute; left: 0; top: 0; width: 841mm; height: 1189mm; pointer-events: none; }
+  .content { position: absolute; left: 58mm; top: 0; width: 735mm; height: 1189mm; padding: 17mm 0 13mm; display: flex; flex-direction: column; justify-content: space-between; }
+
+  .sec { position: relative; }
+  .sec::before { content: ""; position: absolute; left: -30mm; top: 1.6mm; width: 3.6mm; height: 3.6mm; border-radius: 50%; background: #0f766e; }
+  .sec.violet::before { background: #6d28d9; }
+  .sec.mix::before { background: linear-gradient(135deg, #0f766e 50%, #6d28d9 50%); }
+
+  .kicker { font-size: 3.6mm; font-weight: 700; letter-spacing: 0.4mm; text-transform: uppercase; color: #334155; margin: 0 0 1mm; }
+  h2 { font-size: 7.4mm; line-height: 1.05; font-weight: 800; letter-spacing: -0.2mm; margin: 0 0 2.2mm; }
+  p { font-size: 4.35mm; line-height: 1.35; margin: 0 0 1.5mm; color: #1e293b; }
+  .lead { font-size: 5.1mm; line-height: 1.3; font-weight: 600; }
+  .cap { font-size: 3.55mm; line-height: 1.32; color: #475569; margin: 1.1mm 0 0; }
+  .teal { color: #0f766e; } .violet { color: #6d28d9; } .emerald { color: #047857; } .amber { color: #b45309; }
+
+  .mast-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; }
+  .mast h1 { font-size: 30mm; line-height: 0.94; font-weight: 900; letter-spacing: -1mm; margin: 0 0 2mm; }
+  .mast-meta { text-align: right; font-size: 3.65mm; line-height: 1.42; color: #334155; flex: 0 0 220mm; padding-bottom: 2mm; border-bottom: 0.5mm solid #cbd5e1; }
+  .mast-meta b { color: #0f172a; }
+  .mast .tag { font-size: 6.3mm; line-height: 1.2; font-weight: 700; margin: 0 0 3.8mm; }
+  .hooks { display: flex; gap: 9mm; }
+  .hook { flex: 1; border-top: 1mm solid #0f172a; padding-top: 2mm; }
+  .hook .n { font-size: 11mm; line-height: 1; font-weight: 900; letter-spacing: -0.5mm; }
+  .hook .n small { font-size: 5mm; color: #64748b; font-weight: 500; }
+  .hook .d { font-size: 3.8mm; line-height: 1.3; color: #334155; margin-top: 1.1mm; }
+  .hook.t { border-top-color: #0f766e; } .hook.t .n { color: #0f766e; }
+  .hook.v { border-top-color: #6d28d9; } .hook.v .n { color: #6d28d9; }
+
+  .shot { position: relative; line-height: 0; }
+  .shot img { width: 100%; height: auto; display: block; }
+  .shot-gutter { margin-left: 7mm; margin-right: 4mm; }
+  .pin { position: absolute; width: 6mm; height: 6mm; margin: -3mm 0 0 -3mm; border-radius: 50%; color: #fff; font-size: 3.4mm; font-weight: 800; line-height: 6mm; text-align: center; box-shadow: 0 0 0 0.5mm #fff, 0 0 0 0.8mm rgba(15,23,42,0.85); }
+  .pin.out-l { left: -4.2mm; margin: -3mm 0 0 0; }
+  .pin.out-l::after { content: ""; position: absolute; right: -2.6mm; top: 2.8mm; width: 2.6mm; height: 0.45mm; background: #0f172a; }
+  .pin.out-r { right: -4.2mm; left: auto; margin: -3mm 0 0 0; }
+  .pin.out-r::after { content: ""; position: absolute; left: -2.6mm; top: 2.8mm; width: 2.6mm; height: 0.45mm; background: #0f172a; }
+  .pin.t { background: #0f766e; } .pin.v { background: #6d28d9; } .pin.e { background: #047857; } .pin.a { background: #b45309; } .pin.s { background: #334155; } .pin.r { background: #be123c; }
+
+  .legend { list-style: none; padding: 0; margin: 1.8mm 0 0; }
+  .legend li { font-size: 3.85mm; line-height: 1.3; margin: 0 0 1.3mm; display: flex; gap: 2mm; }
+  .legend li b { flex: 0 0 4.6mm; height: 4.6mm; line-height: 4.6mm; text-align: center; border-radius: 50%; color: #fff; font-size: 2.9mm; font-weight: 800; }
+  .legend li b.t { background: #0f766e; } .legend li b.v { background: #6d28d9; } .legend li b.e { background: #047857; } .legend li b.a { background: #b45309; } .legend li b.s { background: #334155; } .legend li b.r { background: #be123c; }
+
+  .scs-block { margin-top: 6mm; padding-top: 4mm; border-top: 0.45mm solid #cbd5e1; }
+  .eq { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 3.85mm; font-weight: 700; color: #0f172a; margin: 1.6mm 0 2.2mm; }
+
+  .row { display: flex; gap: 10mm; align-items: flex-start; }
+  .col { flex: 1; min-width: 0; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 3.9mm; line-height: 1.2; }
+  th { text-align: left; font-size: 3.2mm; letter-spacing: 0.2mm; text-transform: uppercase; color: #475569; font-weight: 700; padding: 1mm 1.2mm; border-bottom: 0.5mm solid #0f172a; }
+  td { padding: 1.1mm 1.2mm; border-bottom: 0.2mm solid #cbd5e1; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.p td { background: rgba(15,118,110,0.07); font-weight: 700; color: #0f766e; }
+  .na { color: #94a3b8; font-weight: 700; }
+
+  .slot { font-size: 4.15mm; line-height: 1.3; color: #334155; }
+  .slot-label { font-size: 3.4mm; font-weight: 800; letter-spacing: 0.3mm; text-transform: uppercase; color: #6d28d9; margin-bottom: 0.9mm; }
+  .foot { display: flex; gap: 9mm; font-size: 3.3mm; line-height: 1.34; color: #475569; }
+  .foot b { color: #0f172a; }
+  code { font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <svg class="spine" viewBox="0 0 841 1189" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M28 0 C 16 150, 40 300, 28 450 S 16 760, 28 900 S 40 1100, 28 1189" fill="none" stroke="#0f766e" stroke-width="1.2" stroke-opacity="0.5"/>
+    <path d="M36 0 C 24 150, 48 300, 36 450 S 24 760, 36 900 S 48 1100, 36 1189" fill="none" stroke="#6d28d9" stroke-width="1.2" stroke-opacity="0.5"/>
+  </svg>
+
+  <div class="content">
+
+    <section class="sec mast">
+      <div class="kicker">CS F469 Information Retrieval · BITS Pilani, K.K. Birla Goa Campus · 30 Nov 2026</div>
+      <div class="mast-top">
+        <h1>PerspectiveTrace</h1>
+        <div class="mast-meta">
+          <b>Nikunj Goyal · Aaditya Singh · Atharva Chauhan</b> · Guide: <b>Dr. Amitava Das</b><br>
+          RTX 4050 (6 GB VRAM) · sequential CUDA (<code>BGE-large → DeBERTa-v3-large → FLAN-T5-base</code>)<br>
+          <code>SHA-256: 86a2beedf378…</code> · <code>multioped-v1</code> · <code>120/120 pytest</code>
+        </div>
+      </div>
+      <p class="tag">Pooled RAG drops one side and makes things up. We split the retrieval, isolate the writing, and check every span.</p>
+      <div class="hooks">
+        <div class="hook"><div class="n">0.358 <small>→</small> <span class="teal">1.000</span></div><div class="d">Final grounded rate, single-pool RAG (B1) vs PerspectiveTrace (P), 30 held-out queries.</div></div>
+        <div class="hook t"><div class="n">0.563 <small>→</small> 1.000</div><div class="d">Stance balance of retrieved evidence, pooled vs partitioned, MultiOpEd (p = 0.0001).</div></div>
+        <div class="hook v"><div class="n">765</div><div class="d">Ungrounded claims caught by HILT across 180 runs. Zero survive in approved P reports.</div></div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="kicker">01 · Why pooled RAG breaks</div>
+      <h2>Top-k pooling lets one side win the retrieval.</h2>
+      <p class="lead">Ask about impeachment and the top-3 chunks come back from one camp. The answer reads fine, and it is one-sided.</p>
+      <p>Partitioned retrieval gives each front its own pool: <span class="teal">Front A</span> sees only A-stance evidence, <span class="violet">Front B</span> only B. At dense k = 3, MultiOpEd reaches <b>Recall@3 = 0.800 [0.68, 0.92]</b> and <b>nDCG@3 = 0.707 [0.58, 0.82]</b> (balance <b>0.563 → 1.000</b>); NeuS 3-way L/C/R reaches <b>Recall@3 = 0.733</b>, <b>nDCG@3 = 0.702</b> (balance <b>0.436 → 1.000</b>, p = 0.0001).</p>
+      <div class="shot"><img src="assets/F2_stance_balance.png" alt="F2 stance balance: pooled vs partitioned retrieval"></div>
+      <p class="cap">F2 · Stance balance across all 18 suites, matched 2,400-token evidence budget. Corpus hygiene: 1,397 MultiOpEd pairs; 210 literal <code>"N/A"</code> + 4 exact duplicates excluded; gold fields never indexed. Pretrained BGE-large used as partitioned dense retrieval, not contrastive training.</p>
+    </section>
+
+    <section class="sec mix">
+      <div class="kicker">02 · How the verification engine works</div>
+      <h2>Six steps. Every claim gets a receipt or gets cut.</h2>
+      <svg viewBox="0 0 735 126" width="100%" aria-label="End-to-end engine pipeline" style="display:block">
+        <path d="M10 36 H725" stroke="#0f766e" stroke-width="1.4" stroke-opacity="0.6" fill="none"/>
+        <path d="M10 46 H725" stroke="#6d28d9" stroke-width="1.4" stroke-opacity="0.6" fill="none"/>
+        <g font-family="Inter, Arial, sans-serif">
+          <circle cx="18" cy="41" r="7" fill="#0f766e"/><text x="18" y="44" text-anchor="middle" font-size="7" font-weight="800" fill="#fff">1</text>
+          <text x="0" y="66" font-size="8.5" font-weight="800" fill="#0f172a">Retrieve</text>
+          <text x="0" y="77" font-size="6.2" fill="#334155">BGE-large partitioned</text>
+          <text x="0" y="86" font-size="6.2" fill="#334155">dense: Front A | Front B</text>
+
+          <circle cx="136" cy="41" r="7" fill="#6d28d9"/><text x="136" y="44" text-anchor="middle" font-size="7" font-weight="800" fill="#fff">2</text>
+          <text x="118" y="66" font-size="8.5" font-weight="800" fill="#0f172a">Isolate</text>
+          <text x="118" y="77" font-size="6.2" fill="#334155">synthesize_front() sees</text>
+          <text x="118" y="86" font-size="6.2" fill="#334155">its own partition only</text>
+
+          <circle cx="254" cy="41" r="7" fill="#0f766e"/><text x="254" y="44" text-anchor="middle" font-size="7" font-weight="800" fill="#fff">3</text>
+          <text x="236" y="66" font-size="8.5" font-weight="800" fill="#0f172a">Span-check</text>
+          <text x="236" y="77" font-size="6.2" fill="#334155">VERBATIM / PARAPHRASE /</text>
+          <text x="236" y="86" font-size="6.2" fill="#334155">UNGROUNDED (suffix array)</text>
+
+          <circle cx="372" cy="41" r="7" fill="#6d28d9"/><text x="372" y="44" text-anchor="middle" font-size="7" font-weight="800" fill="#fff">4</text>
+          <text x="354" y="66" font-size="8.5" font-weight="800" fill="#0f172a">SCS</text>
+          <text x="354" y="77" font-size="6.2" fill="#334155">NLI margin: own partition</text>
+          <text x="354" y="86" font-size="6.2" fill="#334155">vs competing (diagnostic)</text>
+
+          <circle cx="490" cy="41" r="7" fill="#0f766e"/><text x="490" y="44" text-anchor="middle" font-size="7" font-weight="800" fill="#fff">5</text>
+          <text x="472" y="66" font-size="8.5" font-weight="800" fill="#0f172a">Audit + repair</text>
+          <text x="472" y="77" font-size="6.2" fill="#334155">max_repairs = 2</text>
+          <text x="472" y="86" font-size="6.2" fill="#334155">at most 3 drafts</text>
+
+          <circle cx="608" cy="41" r="7" fill="#047857"/><text x="608" y="44" text-anchor="middle" font-size="7" font-weight="800" fill="#fff">6</text>
+          <text x="590" y="66" font-size="8.5" font-weight="800" fill="#047857">Approve</text>
+          <text x="590" y="77" font-size="6.2" fill="#334155">approved → final_report</text>
+          <text x="590" y="86" font-size="6.2" fill="#b45309">else final_report = None</text>
+        </g>
+        <text x="0" y="109" font-size="6" fill="#475569" font-family="Inter, Arial, sans-serif">Paraphrase verifier: 50 pairs, blind 2-annotator κ = 0.72 (86%). Thresholds BGE ≥ 0.82, NLI ≥ 0.50, FLAN-T5 cross-attn ≥ 0.40 + FACTOID guard → F1 = 0.8571.</text>
+        <text x="0" y="120" font-size="6" fill="#475569" font-family="Inter, Arial, sans-serif">SCS ≤ 0 is diagnostic in P (review_attribution) so shared factual overlap survives. Strict SCS &gt; 0 rejection runs only in ablation A3.</text>
+      </svg>
+    </section>
+
+    <section class="sec violet">
+      <div class="kicker">03 · Inside the live system</div>
+      <h2>Real screens. Numbered pins show what is happening where.</h2>
+      <div class="row" style="align-items:flex-start">
+        <div style="flex:0 0 436mm">
+          <div class="shot shot-gutter" style="margin-left:0;margin-right:4mm"><img src="assets/ui_dashboard_real.png" alt="Streamlit provenance inspector, b1_single_pool impeachment audit">
+            <span class="pin t out-l" style="top:57%">1</span>
+            <span class="pin e out-l" style="top:78%">2</span>
+            <span class="pin a out-l" style="top:71%">3</span>
+            <span class="pin t out-r" style="top:74%">4</span>
+            <span class="pin r out-r" style="top:80%">5</span>
+          </div>
+          <p class="cap">Streamlit Tab 2 · Provenance Inspector · <code>test_sweep_proxy-sol_dense.jsonl</code> · b1_single_pool audit</p>
+        </div>
+        <div class="col">
+          <ul class="legend">
+            <li><b class="t">1</b><span><span class="teal">Front A (teal)</span> and <span class="violet">Front B (violet)</span> are separate columns; each synthesizes only from its own pool.</span></li>
+            <li><b class="e">2</b><span>Green underline: a verbatim span with a quote marker, checked against the source.</span></li>
+            <li><b class="a">3</b><span><span class="amber">SCS −0.00 / −0.78 · Review Attribution</span>: shared overlap is flagged for review, not auto-rejected.</span></li>
+            <li><b class="t">4</b><span><span class="teal">SCS +0.96 · Distinct</span>: the position stands apart from the competing front.</span></li>
+            <li><b class="r">5</b><span>Crimson strike-through: an ungrounded statement, rejected before approval.</span></li>
+          </ul>
+          <div class="scs-block">
+            <div class="kicker" style="color:#0f766e">Stance Conflict Score · Formula</div>
+            <div class="eq">SCS<sub>NLI</sub>(c, P<sub>i</sub>) = max<sub>p∈P<sub>i</sub></sub> P<sub>ent</sub>(c | p) − max<sub>j≠i, q∈P<sub>j</sub></sub> P<sub>ent</sub>(c | q)</div>
+            <p>Adapts TraceAlign’s BCI role to retrieval-time NLI (<code>SCS_lex</code> retains BCI’s log-ratio form; no CBD loss or Prov-Decode).</p>
+            <div class="kicker" style="margin-top:3.5mm;color:#6d28d9">Reporting Contract · Real Audited Run (MOE-0808)</div>
+            <p>Query: <i>“Is social media good or bad for democracy?”</i> — approved in 2 attempts, 10/10 VERBATIM spans. <span class="teal">Front A</span> reports <code>proposals = []</code> (<code>no_proposal_found_in_retrieved_evidence</code> — never invents remedies). <span class="violet">Front B</span> cites source remedy <code>[MOE-0808-B-p003]</code>. <code>projected_consequence = null</code> unless explicitly attributed to a cited source.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row" style="margin-top:4mm">
+        <div class="col" style="flex:0 0 340mm">
+          <div class="shot shot-gutter"><img src="assets/vim_code_actual.png" alt="vim split: scs.py compute_scs and graph.py audit loop">
+            <span class="pin t out-l" style="top:47%">1</span>
+            <span class="pin v out-r" style="top:50%">2</span>
+            <span class="pin a out-r" style="top:59%">3</span>
+          </div>
+          <ul class="legend">
+            <li><b class="t">1</b><span>Left · <code>scs.py</code> <code>compute_scs()</code>: Eq. 2–3, own φ minus max competing φ.</span></li>
+            <li><b class="v">2</b><span>Right · <code>graph.py</code> <code>if audit.approved:</code> decides report approval.</span></li>
+            <li><b class="a">3</b><span>Right · <code>retries &lt; max_repairs</code> (= 2) repair loop, else <code>failed_audit</code>.</span></li>
+          </ul>
+        </div>
+        <div class="col" style="flex:0 0 340mm">
+          <div class="shot shot-gutter"><img src="assets/terminal_actual.png" alt="terminal: pytest, check-config SHA-256, MOE-0808 audit">
+            <span class="pin t out-l" style="top:17%">1</span>
+            <span class="pin s out-l" style="top:29%">2</span>
+            <span class="pin e out-l" style="top:57%">3</span>
+            <span class="pin a out-l" style="top:70%">4</span>
+          </div>
+          <ul class="legend">
+            <li><b class="t">1</b><span><code>120 passed in 8.04s</code>: full pytest suite green on this workstation.</span></li>
+            <li><b class="s">2</b><span>Config fingerprint: <code>check-config</code> SHA-256 <code>86a2beedf378…</code></span></li>
+            <li><b class="e">3</b><span>Audit <code>perspectivetrace-MOE-0808-r0</code>: approved, 10/10 VERBATIM, 0 ungrounded, Front A honest <code>no_proposal_found_in_retrieved_evidence</code>.</span></li>
+            <li><b class="a">4</b><span>SCS per reaction: <code>+0.536 / +0.455 / +0.974 / +0.990</code>.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="kicker">04 · Held-out 30-query evidence · 180 runs</div>
+      <h2>Six systems. Same frozen generator (<code>gpt-6-sol</code>), same 2,400-token budget.</h2>
+      <table>
+        <thead><tr><th>System</th><th class="num">Yield</th><th class="num">Final grounded</th><th class="num">Mean SCS</th><th class="num">Stance div.</th><th class="num">Latency</th></tr></thead>
+        <tbody>
+          <tr><td>B1 · single pool</td><td class="num">30/30 · 1.000</td><td class="num">0.358 [0.285, 0.429]</td><td class="num">0.346 [0.210, 0.479]</td><td class="num">0.433</td><td class="num">52.1 s</td></tr>
+          <tr><td>B2 · neutral merge (AutoJourn-style)</td><td class="num">30/30 · 1.000</td><td class="num">0.169 [0.092, 0.264]</td><td class="num na">N/A</td><td class="num na">N/A</td><td class="num">22.7 s</td></tr>
+          <tr class="p"><td>P · PerspectiveTrace</td><td class="num">24/30 · 0.800 [0.667, 0.933]</td><td class="num">1.000 [1.000, 1.000]</td><td class="num">0.572 [0.488, 0.655] · 89.7% pos.</td><td class="num">0.447</td><td class="num">202.3 s</td></tr>
+          <tr><td>A1 · no partition</td><td class="num">22/30 · 0.733</td><td class="num">1.000</td><td class="num">0.504 [0.420, 0.582]</td><td class="num">0.472</td><td class="num">206.7 s</td></tr>
+          <tr><td>A2 · no provenance</td><td class="num">30/30 · 1.000</td><td class="num">0.723 [0.674, 0.773]</td><td class="num">0.660 [0.576, 0.733]</td><td class="num">0.531</td><td class="num">102.2 s</td></tr>
+          <tr><td>A3 · strict SCS</td><td class="num">16/30 · 0.533</td><td class="num">1.000</td><td class="num">0.680 [0.613, 0.760] · 100% pos.</td><td class="num">0.435</td><td class="num">226.4 s</td></tr>
+        </tbody>
+      </table>
+      <p class="cap">Frozen generator: <b>gpt-6-sol</b> (temp 0.2, 2,400-token budget) · Judge: <b>qwen/qwen3.8-27b</b> · Denominators kept (failed runs never dropped). Paired vs P: grounded +0.657 over B1, +0.851 over B2, +0.235 over A2 (all p &lt; 0.001); SCS +0.269 over B1 (p = 0.008); A3 strict-SCS yield drop −0.267 (p = 0.001); repair lifts first-draft 0.713 → 1.000 final.</p>
+      <div class="row" style="margin-top:3mm">
+        <div class="col"><div class="shot"><img src="assets/F3_provenance_coverage.png" alt="F3 provenance coverage"></div><p class="cap">F3 · Claim provenance, 1st draft vs final, six systems.</p></div>
+        <div class="col"><div class="shot"><img src="assets/F4_scs_distribution.png" alt="F4 SCS NLI margin distribution"></div><p class="cap">F4 · SCS NLI margin; zero line = diagnostic threshold.</p></div>
+        <div class="col"><div class="shot"><img src="assets/F6_quality_vs_latency.png" alt="F6 grounded rate vs latency"></div><p class="cap">F6 · P sits top-right (202.3 s, 1.000) — fastest among the 100%-grounded systems (A1 206.7 s, A3 226.4 s).</p></div>
+      </div>
+    </section>
+
+    <section class="sec violet">
+      <div class="kicker">05 · What got caught, and what the judge says</div>
+      <div class="row">
+        <p class="lead col"><span class="violet">765</span> ungrounded claims caught; <span class="emerald">0</span> remain in approved P. HILT: geographic 278 · other 271 · acronym 122 · numeric 34 · voice 33 · time 27.</p>
+        <p class="col">Judge <span class="violet">qwen/qwen3.8-27b</span>, n = 60: P scores <b>5.00/5</b> on clarity, attribution, fidelity, proposal honesty and <b>4.78/5</b> on balance. B2 scores 5.00 on fluency despite 0.169 grounding. Fluent is not grounded.</p>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="kicker">06 · Stage 06 · In progress</div>
+      <div class="row">
+        <div class="col"><div class="slot-label">Counterfactual faithfulness</div><div class="slot"><!-- SLOT:WALLAT_START -->Wallat Counterfactual Faithfulness Suite (IN PROGRESS: 52/90 cases completed on fixed retrieval bundles)<!-- SLOT:WALLAT_END --></div></div>
+        <div class="col"><div class="slot-label">Human evaluation</div><div class="slot"><!-- SLOT:HUMAN_STUDY_START -->Blinded 5-Likert Human Study (SCHEDULED: Streamlit Tab 6 · Krippendorff α + correlation vs NLI & Judge)<!-- SLOT:HUMAN_STUDY_END --></div></div>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="foot">
+        <div class="col"><b>IR concepts.</b> Partitioned dense retrieval (BGE-large, pretrained) · BM25 vs dense · nDCG@k · stance balance · suffix-array span provenance · NLI scoring · bootstrap CIs · Krippendorff α.</div>
+        <div class="col"><b>Citations.</b> MultiOpEd (Liu et al., NAACL 2021): pairwise YES/NO, not Left/Right · NeuS (Lee et al., NAACL 2022): AllSides L/C/R · TraceAlign (Das, Jain &amp; Chadha, 2025, arXiv:2508.02063): BCI is corpus rarity; SCS adapts its role to NLI · OLMoTrace (Liu et al., 2025, arXiv:2504.07096): inference-time subsets only · FACTOID (Rawte et al., TrustNLP 2025, arXiv:2403.19113) · HILT (Rawte et al., EMNLP 2023, arXiv:2310.04988) · Wallat et al. (ICTIR 2025, arXiv:2412.18004) · AutoJourn (Ghosh et al., 2026, arXiv:2607.18983).</div>
+        <div class="col"><b>Team &amp; scope.</b> Nikunj Goyal · Aaditya Singh · Atharva Chauhan · Guide: Dr. Amitava Das. RTX 4050 (6 GB) sequential CUDA. Not built: CBD loss, Prov-Decode. Not claimed: contrastive training of BGE.</div>
+      </div>
+    </section>
+
+  </div>
+</div>
+</body>
+</html>

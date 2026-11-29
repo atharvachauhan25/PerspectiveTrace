@@ -1,0 +1,4 @@
+{
+  "n_judged": 60,
+  "judge_out": "artifacts/runs/llm_judge_proxy-sol_dense.jsonl"
+}

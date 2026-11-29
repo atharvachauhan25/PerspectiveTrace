@@ -59,7 +59,8 @@ STRICT REPORTING CONTRACT:
 2. Never invent proposals: if the passages state opinions, critiques, or reactions without explicitly recommending a policy action/remedy, set `"proposals": []` and `"proposal_status": "no_proposal_found_in_retrieved_evidence"`.
 3. Never invent consequences: keep `"projected_consequence": null` and `"consequence_source_id": null` unless a passage explicitly predicts a consequence. Never treat a proposal itself as its own consequence.
 4. Preserve uncertainty and attribution; never add outside facts, numbers, or compromises.
-5. Output JSON only, with no markdown fences or extra commentary."""
+5. Be concise: include at most 3 documented reactions and at most 2 explicitly proposed solutions per front.
+6. Output JSON only, with no markdown fences or extra commentary."""
 
 NEUTRAL_FRAMING_SYSTEM_PROMPT = """You are the neutral framing writer in PerspectiveTrace.
 Write a two-sentence factual framing for the retrieved debate in JSON: {"neutral_framing": "..."}.

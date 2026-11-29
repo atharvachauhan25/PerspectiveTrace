@@ -23,6 +23,9 @@ from perspectivetrace.schemas import (
 
 _CITE_BRACKET_RE = re.compile(r"\s*\[([^\[\]]+)\]")
 _ID_SHAPED_RE = re.compile(r"^(?=.*[A-Za-z])(?=.*\d)[A-Za-z0-9_.:-]+$|^[A-Z0-9]+(?:[-_][A-Z0-9]+)+$")
+_ABBREV_RE = re.compile(
+    r"(?i)(?:\b(?:gov|sen|rep|pres|dr|mr|mrs|ms|prof|st|jr|sr|inc|ltd|corp|co|no|nos|vs|v|etc|fig|vol|jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec|u\.s|u\.k|d\.c|e\.g|i\.e)\.|(?:\b[a-z]\.))\s*$"
+)
 _SENT_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
 _WORD_RE = re.compile(r"\w+")
 
@@ -39,11 +42,18 @@ def strip_inline_citations(text: str, known_ids: set[str] | None = None) -> str:
 
 
 def split_claims(text: str, known_ids: set[str] | None = None) -> list[str]:
-    """Split a statement into individual non-empty claim sentences."""
+    """Split a statement into individual non-empty claim sentences without splitting abbreviations."""
     cleaned = strip_inline_citations(text, known_ids=known_ids)
     if not cleaned:
         return []
-    return [s.strip() for s in _SENT_SPLIT_RE.split(cleaned) if s.strip()]
+    raw_parts = [s.strip() for s in _SENT_SPLIT_RE.split(cleaned) if s.strip()]
+    merged: list[str] = []
+    for part in raw_parts:
+        if merged and _ABBREV_RE.search(merged[-1]):
+            merged[-1] = f"{merged[-1]} {part}"
+        else:
+            merged.append(part)
+    return merged
 
 
 def _split_sentences_with_offsets(text: str) -> list[tuple[str, int, int]]:

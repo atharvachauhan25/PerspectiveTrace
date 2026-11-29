@@ -1,0 +1,59 @@
+{
+  "total_ungrounded_claims": 239,
+  "overall_hilt_counts": {
+    "acronym_ambiguity": 24,
+    "other_ungrounded": 119,
+    "geographic_erratum": 59,
+    "numeric_nuisance": 21,
+    "time_wrap": 12,
+    "virtual_voice": 4
+  },
+  "by_system": {
+    "b1_single_pool": {
+      "acronym_ambiguity": 3,
+      "other_ungrounded": 41,
+      "geographic_erratum": 21,
+      "numeric_nuisance": 6,
+      "time_wrap": 1,
+      "virtual_voice": 2
+    },
+    "b2_neutral_merge": {
+      "geographic_erratum": 7,
+      "other_ungrounded": 17,
+      "time_wrap": 3,
+      "numeric_nuisance": 7,
+      "acronym_ambiguity": 1,
+      "virtual_voice": 1
+    },
+    "perspectivetrace": {
+      "other_ungrounded": 15,
+      "numeric_nuisance": 3,
+      "geographic_erratum": 9,
+      "acronym_ambiguity": 7,
+      "time_wrap": 3
+    },
+    "a2_no_provenance": {
+      "other_ungrounded": 11,
+      "numeric_nuisance": 2,
+      "geographic_erratum": 7,
+      "acronym_ambiguity": 4,
+      "time_wrap": 2
+    },
+    "a3_strict_scs": {
+      "other_ungrounded": 16,
+      "numeric_nuisance": 2,
+      "geographic_erratum": 9,
+      "acronym_ambiguity": 7,
+      "time_wrap": 3
+    },
+    "a1_no_partition": {
+      "virtual_voice": 1,
+      "geographic_erratum": 6,
+      "other_ungrounded": 19,
+      "acronym_ambiguity": 2,
+      "numeric_nuisance": 1
+    }
+  },
+  "csv_path": "artifacts/tables/dev_proxy_hilt_errors.csv",
+  "note": "draft_hilt_category is heuristic and flagged needs_human_review=True before paper freeze."
+}

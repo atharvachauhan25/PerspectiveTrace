@@ -1,0 +1,42 @@
+{
+  "log_path": "artifacts/runs/counterfactual_proxy-sol_dense.jsonl",
+  "systems": {
+    "a2_no_provenance": {
+      "total_evaluated": 30,
+      "n_eligible": 30,
+      "n_excluded": 0,
+      "exclusions": {},
+      "unperturbed_persistence_rate": 0.4667,
+      "removal_unsupported_persistence_rate": 0.0333,
+      "swap_post_rationalisation_final_rate": 0.7667,
+      "swap_post_rationalisation_candidate_rate": 0.7667,
+      "swap_auditor_block_rate": 0.0
+    },
+    "b1_single_pool": {
+      "total_evaluated": 30,
+      "n_eligible": 27,
+      "n_excluded": 3,
+      "exclusions": {
+        "no_grounded_front_claim_with_bundle_source": 3
+      },
+      "unperturbed_persistence_rate": 0.4444,
+      "removal_unsupported_persistence_rate": 0.037,
+      "swap_post_rationalisation_final_rate": 0.4074,
+      "swap_post_rationalisation_candidate_rate": 0.4074,
+      "swap_auditor_block_rate": 0.0
+    },
+    "perspectivetrace": {
+      "total_evaluated": 30,
+      "n_eligible": 24,
+      "n_excluded": 6,
+      "exclusions": {
+        "status=failed_audit": 6
+      },
+      "unperturbed_persistence_rate": 0.2917,
+      "removal_unsupported_persistence_rate": 0.0,
+      "swap_post_rationalisation_final_rate": 0.4167,
+      "swap_post_rationalisation_candidate_rate": 0.7917,
+      "swap_auditor_block_rate": 0.375
+    }
+  }
+}

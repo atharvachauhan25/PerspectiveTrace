@@ -72,7 +72,7 @@ def build_pipeline_graph(
     llm: LLMClient,
     nli_scorer: Any,
     config: dict[str, Any],
-    mode: str = "hybrid",
+    mode: str = "dense",
     system_id: str = "perspectivetrace",
     paraphrase_fn: Callable[[str, list[Passage]], ProvenanceTrace | None] | None = None,
 ):
@@ -306,7 +306,7 @@ def run_pipeline(
     query_id: str = "q-adhoc",
     system_id: str = "perspectivetrace",
     repeat_idx: int = 0,
-    mode: str = "hybrid",
+    mode: str = "dense",
     paraphrase_fn: Callable[[str, list[Passage]], ProvenanceTrace | None] | None = None,
     logger: RunLogger | None = None,
     is_fixture: bool = False,
