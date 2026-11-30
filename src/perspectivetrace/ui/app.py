@@ -269,7 +269,14 @@ def _render_results_dashboard(tables: dict[str, Any]) -> None:
         st.info("No saved JSON tables found in `artifacts/tables/` yet. Run `perspectivetrace benchmark` first.")
         return
 
-    bench_tables = {k: v for k, v in tables.items() if isinstance(v, dict) and "systems" in v}
+    bench_tables = {
+        k: v
+        for k, v in tables.items()
+        if isinstance(v, dict)
+        and isinstance(v.get("systems"), dict)
+        and v["systems"]
+        and all(isinstance(s, dict) and "denominators" in s for s in v["systems"].values())
+    }
     if bench_tables:
         selected = st.selectbox("Select benchmark summary table:", sorted(bench_tables))
         data = bench_tables[selected]

@@ -1,100 +1,0 @@
-[1/4] Finishing & evaluating dev sweep (artifacts/runs/dev_sweep_proxy.jsonl) on gen-proxy-sol...
-Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 266/391 [00:00<00:00, 2601.34it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 2764.49it/s]
-Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:  86%|████████▋ | 340/394 [00:00<00:00, 3394.46it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 3480.74it/s]
-Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 10862.48it/s]
-[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
-Saved runs to    : artifacts/runs/dev_sweep_proxy.jsonl
-Saved summary to : artifacts/tables/dev_benchmark_summary_proxy.json
-  b1_single_pool     | yield=1.00 (10/10) | grounded=0.3675 | scs=0.2776 (pos=0.75) | lat=50.9997s
-  b2_neutral_merge   | yield=1.00 (10/10) | grounded=0.0769 | scs=N/A | lat=22.3497s
-  perspectivetrace   | yield=0.70 (7/10) | grounded=1.0 | scs=0.3732 (pos=0.9107) | lat=244.1983s
-  a1_no_partition    | yield=0.90 (9/10) | grounded=1.0 | scs=0.446 (pos=0.8824) | lat=229.1252s
-  a2_no_provenance   | yield=1.00 (10/10) | grounded=0.7658 | scs=0.5275 (pos=0.8846) | lat=119.5822s
-  a3_strict_scs      | yield=0.60 (6/10) | grounded=1.0 | scs=0.4244 (pos=1.0) | lat=249.0626s
-Saved figures    : 8 file(s) in artifacts/figures/dev_proxy
-Saved eval JSON  : artifacts/tables/dev_proxy_eval_report.json
-Saved Markdown   : artifacts/tables/dev_proxy_tables.md
-Saved LaTeX      : artifacts/tables/dev_proxy_tables.tex
-Saved HILT CSV   : artifacts/tables/dev_proxy_hilt_errors.csv (239 claims)
-[2/4] Running 30-query held-out test sweep (repeat 0 = 180 runs) with --mode dense --profile gen-proxy-sol...
-Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 11170.94it/s]
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 10306.83it/s]
-Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 11196.56it/s]
-[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
-Saved runs to    : artifacts/runs/test_sweep_proxy-sol_dense.jsonl
-Saved summary to : artifacts/tables/test_benchmark_summary_proxy-sol_dense.json
-  b1_single_pool     | yield=1.00 (30/30) | grounded=0.3696 | scs=0.3697 (pos=0.7123) | lat=52.1391s
-  b2_neutral_merge   | yield=1.00 (30/30) | grounded=0.1667 | scs=N/A | lat=22.6968s
-  perspectivetrace   | yield=0.80 (24/30) | grounded=1.0 | scs=0.561 (pos=0.8966) | lat=202.3068s
-  a1_no_partition    | yield=0.73 (22/30) | grounded=1.0 | scs=0.5062 (pos=0.8516) | lat=206.6971s
-  a2_no_provenance   | yield=1.00 (30/30) | grounded=0.7125 | scs=0.6527 (pos=0.9406) | lat=102.162s
-  a3_strict_scs      | yield=0.53 (16/30) | grounded=1.0 | scs=0.6673 (pos=1.0) | lat=226.3899s
-[3/4] Running bootstrap CIs, T3-T5 tables, figures F2/F3/F4/F6, and cross-vendor LLM judge (gen-groq-qwen)...
-Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 12161.07it/s]
-Saved figures    : 8 file(s) in artifacts/figures/test_proxy-sol_dense
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=8.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=4.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=4.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=8.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=5.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=6.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-[llm retry 1/6] gen-groq-qwen status=429 wait=7.0s: Error code: 429 - Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kycrq78mf7xb16gcknvdrbr2` service tier `on_demand` 
-Saved LLM judge  : artifacts/tables/test_proxy-sol_dense_llm_judge_summary.json
-Saved eval JSON  : artifacts/tables/test_proxy-sol_dense_eval_report.json
-Saved Markdown   : artifacts/tables/test_proxy-sol_dense_tables.md
-Saved LaTeX      : artifacts/tables/test_proxy-sol_dense_tables.tex
-Saved HILT CSV   : artifacts/tables/test_proxy-sol_dense_hilt_errors.csv (765 claims)
-[4/4] Running Wallat counterfactual faithfulness suite across all 30 held-out queries (b1, P, a2)...
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/cli.py", line 429, in <module>
-    raise SystemExit(main())
-                     ^^^^^^
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/cli.py", line 423, in main
-    return _cmd_perturb(args)
-           ^^^^^^^^^^^^^^^^^^
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/cli.py", line 352, in _cmd_perturb
-    from perspectivetrace.data.chunker import load_passages
-ImportError: cannot import name 'load_passages' from 'perspectivetrace.data.chunker' (/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/data/chunker.py)

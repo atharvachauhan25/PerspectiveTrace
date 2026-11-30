@@ -1,0 +1,222 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.68in,top=0.68in,bottom=0.72in,columnsep=0.24in]{geometry}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{url}
+\usepackage[colorlinks=true,linkcolor=ptteal,citecolor=ptviolet,urlcolor=ptteal]{hyperref}
+
+\definecolor{ptslate}{HTML}{0F172A}
+\definecolor{ptteal}{HTML}{0F766E}
+\definecolor{ptviolet}{HTML}{6D28D9}
+
+\setlength{\parskip}{2.5pt}
+\setlength{\parindent}{1em}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1.5pt,topsep=2pt,parsep=0pt}
+
+\title{\vspace{-1.4em}\Large\bfseries PerspectiveTrace: Retrieval-Partitioned Multi-Perspective Reporting\\with Dual Span Provenance and Diagnostic Stance Conflict Auditing}
+\author{
+  \normalsize\textbf{Nikunj Goyal} \quad \textbf{Aaditya Singh} \quad \textbf{Atharva Chauhan}\\
+  \small Guide: Dr.\ Amitava Das \quad CS F469 Information Retrieval, BITS Pilani, K.\,K.\,Birla Goa Campus\\
+  \small\texttt{https://github.com/Nikunj1310/PrespectiveTrace}
+}
+\date{\vspace{-1.2em}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Standard Retrieval-Augmented Generation (RAG) and single-draft summarization pipelines collapse minority viewpoints on polarized topics because dense top-$k$ pooling lets the majority retrieval cluster dominate context, while unconstrained synthesis routinely fabricates attributions and ungrounded policy remedies. \textbf{PerspectiveTrace} enforces structural stance separation before generation: it queries isolated dense/sparse stance partitions under a matched token budget, synthesizes each perspective front in isolation under an explicit non-fabrication contract, verifies every output claim via exact generalized suffix-array matching and calibrated cross-encoder paraphrase alignment, and scores stance specificity via a retrieval-time Stance Conflict Score ($\mathrm{SCS}_{\mathrm{NLI}}$). Across 180 paired runs on 30 held-out MultiOpEd test queries (frozen \texttt{gpt-6-sol}), PerspectiveTrace raises final claim grounding from \textbf{0.358} (single-pool RAG) and \textbf{0.169} (neutral-merge) to \textbf{1.000} ($p < 0.001$) while preserving \textbf{1.000} evidence balance ($p = 0.0001$) and catching \textbf{37.5\%} of planted false-attribution swaps under fixed-bundle counterfactual perturbations.
+\end{abstract}
+
+\section{Introduction}
+Summarizing contested public issues requires two guarantees that standard RAG pipelines break: \emph{viewpoint balance} during retrieval and \emph{verifiable attribution} during generation. When passages from opposing viewpoints sit in a single shared vector index, dense top-$k$ retrieval favors whichever stance cluster lies closer to the query phrasing. Even when evidence from all sides reaches the generator, merging them into fluent prose invites stance bleeding and hallucinated policy prescriptions---a failure mode where surface readability masks poor factual grounding.
+
+\textbf{PerspectiveTrace} resolves both failures through three tightly coupled design choices:
+\begin{itemize}
+  \item \textbf{Partitioned Retrieval:} Stance buckets remain strictly separated in FAISS dense (\texttt{BAAI/bge-large-en-v1.5}) and \texttt{bm25s} sparse sub-indexes, guaranteeing \textbf{1.000} stance balance across MultiOpEd (issue-relative A/B) and NeuS (3-way L/C/R) within an identical 2,400-token evidence budget.
+  \item \textbf{Partition-Isolated Synthesis \& Reporting Contract:} Each stance front is synthesized solely from its own partition and outputs \texttt{proposals=[]} (\texttt{no\_proposal\_found\_in\_retrieved\_evidence}) and \texttt{projected\_consequence=null} unless explicitly supported by a cited passage.
+  \item \textbf{Dual Provenance \& Diagnostic SCS Auditing:} An OLMoTrace-inspired \texttt{pydivsufsort} suffix-array tracer ($\ge 6$-gram exact spans) pairs with a human-calibrated paraphrase verifier ($\kappa = 0.72$, $F_1 = 0.857$) and a diagnostic $\mathrm{SCS}_{\mathrm{NLI}}$ auditor inside a bounded LangGraph repair loop (\texttt{max\_repairs=2}).
+\end{itemize}
+
+\section{Related Work and Method Boundaries}
+We build carefully on prior benchmarks and provenance frameworks while preserving exact methodological boundaries:
+\begin{itemize}
+  \item \textbf{MultiOpEd} \cite{liu2021multioped} provides controversial queries paired with \emph{issue-relative} YES/NO editorials (partition A argues YES to the question; B argues NO---never left/right ideology). \textbf{NeuS} \cite{lee2022neus} supplies AllSides outlet-level L/C/R leanings, kept in separate indexes and never conflated with MultiOpEd A/B.
+  \item \textbf{OLMoTrace} \cite{olmotrace2025} uses generalized suffix arrays to trace LLM outputs against pretraining corpora; we adapt this mechanism to \emph{retrieved evidence subsets at inference time}.
+  \item \textbf{TraceAlign} \cite{tracealign2025} detects belief conflicts via training-corpus rarity $\mathrm{BCI}(s) = -\sum \log P_{\text{train}}(t_j)$ alongside Contrastive Belief Divergence (CBD) and Prov-Decode. Our $\mathrm{SCS}_{\mathrm{lex}}$ retains BCI's log-ratio form, while $\mathrm{SCS}_{\mathrm{NLI}}$ adapts BCI's diagnostic role to retrieval-time NLI; we do not implement CBD or Prov-Decode.
+  \item \textbf{FACTOID} \cite{factoid2025} motivates entity, number, date, and negation guards alongside entailment; \textbf{HILT} \cite{hilt2023} provides the hallucination taxonomy for auditing rejected claims; \textbf{Wallat et al.} \cite{wallat2025} define our removal and swap counterfactual citation tests; and \textbf{AutoJourn} \cite{autojourn2026} motivates our neutral-merge baseline (\texttt{B2}).
+\end{itemize}
+
+\section{System Architecture}
+Figure-level orchestration runs as a stateful LangGraph \texttt{StateGraph} (\texttt{Decomposer} $\rightarrow$ \texttt{Retrieve} $\rightarrow$ \texttt{Synthesize} $\rightarrow$ \texttt{Audit}) executing sequentially on an RTX 4050 (6\,GB VRAM) by loading one heavy transformer (\texttt{BGE-large}, \texttt{DeBERTa-v3-large}, \texttt{FLAN-T5-base}) at a time.
+
+\paragraph{Corpus Hygiene and Partitioned Indexing.}
+From 1,397 MultiOpEd question pairs (20/10/70 test/dev/train split with author seed 4), we exclude 210 literal \texttt{"N/A"} editorials and 4 exact duplicates and never index gold \texttt{original\_text} or \texttt{paragraph} fields. Pretrained \texttt{BAAI/bge-large-en-v1.5} passages are indexed per partition (no contrastive fine-tuning is claimed). Default mode is \texttt{dense} ($k=3$ per partition), selected on the 112-query dev split.
+
+\paragraph{Dual Span Provenance and Human Calibration.}
+Every extracted reaction, consequence, and proposal claim $c$ is checked against retrieved passages $P$. First, a \texttt{pydivsufsort} suffix-array tracer matches normalized verbatim spans ($\ge 6$ words), storing exact passage IDs and character offsets \texttt{[start, end)}. Remaining claims enter a paraphrase verifier checking BGE cosine ($\ge 0.82$), \texttt{cross-encoder/nli-deberta-v3-large} entailment ($\ge 0.50$), \texttt{google/flan-t5-base} cross-attention coverage ($\ge 0.40$), and FACTOID numeric/date/entity/negation consistency. On 50 blind-annotated pairs (2 annotators, $\kappa=0.72$, 86\% raw agreement, 7 adjudicated cases fixing number/date drift), the frozen verifier achieves $F_1 = 0.8571$ (accuracy $0.90$, precision $0.8824$, recall $0.8333$).
+
+\paragraph{Diagnostic SCS and Bounded Repair.}
+For each position $c$ assigned to partition $P_i$, we compute:
+\begin{equation}
+  \mathrm{SCS}_{\mathrm{NLI}}(c, P_i) = \max_{p \in P_i} P_{\mathrm{ent}}(c \mid p) - \max_{j \neq i,\, q \in P_j} P_{\mathrm{ent}}(c \mid q).
+\end{equation}
+In PerspectiveTrace (\texttt{P}), $\mathrm{SCS}_{\mathrm{NLI}} \le 0$ flags \texttt{review\_attribution} diagnostically rather than rejecting, allowing legitimate shared factual context to survive while guiding attribution inspection; ablation \texttt{A3} enforces strict $\mathrm{SCS}_{\mathrm{NLI}} > 0$ rejection. Any ungrounded claim triggers targeted per-partition feedback for up to \texttt{max\_repairs=2} revisions (max 3 drafts). Unresolved runs return \texttt{status=failed\_audit} with \texttt{final\_report=None}, keeping failed runs inside the yield denominator.
+
+\paragraph{Reporting Contract and Sequential VRAM Execution.}
+Each synthesized front adheres to an explicit reporting schema enforced in prompts and Pydantic validation: \texttt{proposals=[]} with status \texttt{no\_proposal\_\allowbreak found\_in\_retrieved\_\allowbreak evidence} whenever no policy remedy appears in its retrieved partition, and \texttt{projected\_consequence=null} unless explicitly attributed to a cited passage ID. On an RTX 4050 laptop GPU (6\,GB VRAM), the pipeline runs sequentially by moving \texttt{BAAI/bge-large-en-v1.5} out before loading \texttt{nli-deberta-v3-large}, while running \texttt{google/flan-t5-base} cross-attention alignment on CPU with eager attention (\texttt{attn\_implementation="eager"}).
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{../artifacts/figures/test_proxy-sol_dense/F2_stance_balance.pdf}
+  \caption{Retrieval stance balance ($\min/\max$ hits per partition) across all 18 MultiOpEd and NeuS evaluation suites (\texttt{bm25}, \texttt{dense}, \texttt{hybrid} $\times$ \texttt{bge}, \texttt{e5}, \texttt{qwen3}). Partitioned retrieval maintains \textbf{1.000} balance throughout vs.\ 0.429--0.578 for pooled top-$k$.}
+  \label{fig:f2}
+\end{figure*}
+
+\section{Experimental Evaluation}
+
+\subsection{Retrieval Stance Balance (T2)}
+Table~\ref{tab:t2} and Figure~\ref{fig:f2} compare partitioned vs.\ pooled retrieval over the 30 held-out MultiOpEd and 30 NeuS test queries ($k=3$, 2,400-word budget). Across both 2-way (A/B) and 3-way (L/C/R) benchmarks, partitioning enforces \textbf{1.000} balance, whereas pooled top-$k$ drops to 0.429--0.570 ($p=0.0001$, paired sign-flip test). Dense BGE achieves the strongest MultiOpEd Recall@3 (0.800) and nDCG@3 (0.707).
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Held-out T2 retrieval at $k=3$ (30 queries each, \texttt{BGE-large}). Partitioned balance is 1.000 in all modes ($p=0.0001$ vs.\ pooled).}
+\label{tab:t2}
+\begin{tabular}{@{}llcccc@{}}
+\toprule
+Dataset & Mode & Recall@3 & nDCG@3 & Bal.\ Part. & Bal.\ Pool \\
+\midrule
+MultiOpEd & dense & \textbf{0.800} & \textbf{0.707} & \textbf{1.000} & 0.563 \\
+MultiOpEd & hybrid & 0.700 & 0.627 & \textbf{1.000} & 0.570 \\
+MultiOpEd & bm25 & 0.550 & 0.497 & \textbf{1.000} & 0.467 \\
+\midrule
+NeuS (3-way) & dense & 0.733 & \textbf{0.702} & \textbf{1.000} & 0.436 \\
+NeuS (3-way) & hybrid & \textbf{0.744} & 0.673 & \textbf{1.000} & 0.471 \\
+NeuS (3-way) & bm25 & 0.656 & 0.577 & \textbf{1.000} & 0.429 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{End-to-End Systems and Ablations}
+We evaluate six systems across 30 held-out MultiOpEd queries (180 runs) under a frozen generator (\texttt{gpt-6-sol}, $T=0.2$) and default dense retrieval:
+\textbf{B1} single-pool RAG; \textbf{B2} single-block neutral merge (\texttt{fronts=[]}, option-only metrics \texttt{N/A}); \textbf{P} full PerspectiveTrace; \textbf{A1} no partition; \textbf{A2} no provenance gate; \textbf{A3} strict $\mathrm{SCS}>0$ gate.
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Held-out 30-query test benchmark (180 runs, frozen \texttt{gpt-6-sol}, 1,000-resample bootstrap 95\% CIs). Denominators retain all 30 runs in Yield; Grounded Rate measures approved reports (B2 option-only metrics are \texttt{N/A}).}
+\label{tab:main}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+System & Appr./Runs & Yield (95\% CI) & Final Grounded (95\% CI) & Mean $\mathrm{SCS}_{\mathrm{NLI}}$ (95\% CI) & Stance Div & Lat.\ (s) \\
+\midrule
+B1 \texttt{single\_pool} & 30/30 & 1.000 [1.000, 1.000] & 0.358 [0.285, 0.429] & 0.346 [0.210, 0.479] & 0.433 & 52.1 \\
+B2 \texttt{neutral\_merge} & 30/30 & 1.000 [1.000, 1.000] & 0.169 [0.092, 0.264] & \texttt{N/A} & \texttt{N/A} & 22.7 \\
+\textbf{P \texttt{perspectivetrace}} & \textbf{24/30} & \textbf{0.800 [0.667, 0.933]} & \textbf{1.000 [1.000, 1.000]} & \textbf{0.572 [0.488, 0.655]} & 0.447 & 202.3 \\
+A1 \texttt{no\_partition} & 22/30 & 0.733 [0.567, 0.900] & 1.000 [1.000, 1.000] & 0.504 [0.420, 0.582] & 0.472 & 206.7 \\
+A2 \texttt{no\_provenance} & 30/30 & 1.000 [1.000, 1.000] & 0.723 [0.674, 0.773] & 0.660 [0.576, 0.733] & 0.531 & 102.2 \\
+A3 \texttt{strict\_scs} & 16/30 & 0.533 [0.367, 0.701] & 1.000 [1.000, 1.000] & 0.680 [0.613, 0.760] & 0.435 & 226.4 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table~\ref{tab:main} and Figure~\ref{fig:f3} show that unverified baselines leave most claims ungrounded (B1 0.358, B2 0.169, A2 0.723). In \texttt{P}, bounded repair lifts claim grounding from \textbf{0.713} on first drafts (92/320 ungrounded) to \textbf{1.000} on approved reports (239 verbatim + 5 paraphrase = 244/244 verified). Paired bootstrap gains for \texttt{P} over B1 (+0.657), B2 (+0.851), and A2 (+0.235) are all significant ($p < 0.001$), as is SCS gain over B1 (+0.269, $p=0.008$). Enforcing strict $\mathrm{SCS}>0$ in \texttt{A3} raises mean SCS (0.680, 100\% positive vs.\ 89.7\% in \texttt{P}) but cuts yield by $-0.267$ ($p=0.001$; Figure~\ref{fig:f4}), validating diagnostic SCS as the practical default. On \texttt{MOE-0808} (\emph{``Is social media good or bad for democracy?''}), \texttt{P} passes 10/10 verbatim traces and outputs \texttt{no\_proposal\_found\_in\_retrieved\_evidence} on Front A rather than inventing remedies while citing \texttt{[MOE-0808-B-p003]} on Front B.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{../artifacts/figures/test_proxy-sol_dense/F3_provenance_coverage.pdf}
+  \caption{First-draft vs.\ final claim provenance share across systems.}
+  \label{fig:f3}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{../artifacts/figures/test_proxy-sol_dense/F4_scs_distribution.pdf}
+  \caption{$\mathrm{SCS}_{\mathrm{NLI}}$ distribution; dashed line shows the $\mathrm{SCS}=0$ gate.}
+  \label{fig:f4}
+\end{figure}
+
+\subsection{Counterfactual Citation Faithfulness}
+Using the Wallat et al.\ fixed-bundle perturbation protocol across 90 runs (30 per tested system), we remove a cited passage (testing unsupported claim persistence) or swap/plant an opposite-stance citation (testing post-rationalisation catch rate). Table~\ref{tab:cf} shows \texttt{P} reaches \textbf{0.0\%} removal persistence and blocks \textbf{37.5\%} of planted swaps before final approval (reducing swap post-rationalisation from 79.2\% candidate to 41.7\% final vs.\ 76.7\% unblocked in \texttt{A2}).
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\caption{Fixed-bundle Wallat counterfactual suite (90 total runs).}
+\label{tab:cf}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+System (Elig.) & Rem.\ Pers.$\downarrow$ & Swap Cand. & Swap Final$\downarrow$ & Aud.\ Block$\uparrow$ \\
+\midrule
+\textbf{P} (24/30) & \textbf{0.0\%} & 79.2\% & \textbf{41.7\%} & \textbf{37.5\%} \\
+A2 (30/30) & 3.3\% & 76.7\% & 76.7\% & 0.0\% \\
+B1 (27/30) & 3.7\% & 40.7\% & 40.7\% & 0.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{../artifacts/figures/test_proxy-sol_dense/F6_quality_vs_latency.pdf}
+  \caption{Final claim grounded rate vs.\ mean latency (s); \texttt{P} achieves 1.000 grounding fastest among verified variants (202.3\,s vs.\ \texttt{A1} 206.7\,s, \texttt{A3} 226.4\,s).}
+  \label{fig:f6}
+\end{figure}
+
+\subsection{HILT Audit and Cross-Vendor Judge}
+Across all 180 benchmark runs, the auditor intercepted \textbf{765} ungrounded claims (278 geographic errata, 271 other ungrounded, 122 acronym ambiguities, 34 numeric nuisances, 33 virtual voice, 27 time wraps); \textbf{0} survive in approved \texttt{P} outputs. Table~\ref{tab:judge} summarizes cross-vendor 5-Likert scoring by \texttt{qwen/qwen3.8-27b} ($n=60$). While \texttt{P} attains \textbf{5.00/5} on clarity, attribution transparency, reaction fidelity, and proposal honesty (\textbf{4.78/5} balance), \texttt{B2} also receives 5.00/5 surface scores despite only 0.169 factual grounding, showing that fluent style masks hallucination without span verification.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\caption{Cross-vendor LLM-as-judge (\texttt{qwen/qwen3.8-27b}, $n=60$) mean 1--5 Likert scores alongside factual Grounded Rate.}
+\label{tab:judge}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+System ($n$) & Bal. & Clar. & Attr. & Fid. & Prop. & Grounded \\
+\midrule
+B1 (12) & 4.75 & 4.92 & 5.00 & 5.00 & 5.00 & 0.358 \\
+B2 (12) & 5.00 & 5.00 & 5.00 & 5.00 & 5.00 & 0.169 \\
+\textbf{P} (9) & 4.78 & \textbf{5.00} & \textbf{5.00} & \textbf{5.00} & \textbf{5.00} & \textbf{1.000} \\
+A1 (9) & 4.33 & 4.67 & 4.89 & 4.67 & 4.67 & 1.000 \\
+A2 (12) & 4.92 & 5.00 & 5.00 & 4.92 & 5.00 & 0.723 \\
+A3 (6) & 5.00 & 5.00 & 5.00 & 5.00 & 5.00 & 1.000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Limitations, Future Work, and System UI}
+Auditing and bounded repair increase latency from 52.1\,s (\texttt{B1}) to 202.3\,s (\texttt{P}), and strict abstention (6/30 queries) trades yield for 1.000 grounded precision. Remaining 41.7\% final swap persistence shows NLI can still approve subtle planted swaps when wording stays consistent with another passage in the bundle. Evaluation uses one frozen generator (\texttt{gpt-6-sol}) under a 2,400-token budget; generalization to larger open-weights generators remains to be benchmarked.
+
+\paragraph{Interactive Provenance Interface and Future User Study.}
+To support transparent human auditing, we built a six-tab Streamlit dashboard exposing live partitioned retrieval, clickable character-offset source highlights (\texttt{VERBATIM} solid green vs.\ \texttt{PARAPHRASE} dashed vs.\ rejected strike-through), per-position $\mathrm{SCS}_{\mathrm{NLI}}$ badges, side-by-side system comparisons, and a blinded 5-Likert human evaluation queue that randomizes and anonymizes candidate systems without repeating topics. Running a full participant study on Tab~6 to measure Krippendorff's $\alpha$ alongside correlations with $\mathrm{SCS}_{\mathrm{NLI}}$ and \texttt{qwen/qwen3.8-27b} remains our immediate future work.
+
+\paragraph{Qualitative Verification Case (\texttt{MOE-0808}).}
+On \emph{``Is social media good or bad for democracy?''}, \texttt{P} converges in two attempts with 10/10 verbatim traces: Front~A summarizes privacy exploitation and echo-chamber critiques (\texttt{[MOE-0808-A-p002]}, $\mathrm{SCS}=+0.536$) while honestly returning \texttt{proposals=[]}, whereas Front~B reports anti-gatekeeping participation (\texttt{[MOE-0808-B-p002]}, $\mathrm{SCS}=+0.974$) alongside a verified source-attributed remedy (\texttt{[MOE-0808-B-p003]}, $\mathrm{SCS}=+0.990$).
+
+\paragraph{HILT Error Breakdown.}
+Across all 765 intercepted ungrounded claims, the heuristic HILT audit logs 278 geographic errata, 271 other ungrounded assertions, 122 acronym ambiguities, 34 numeric nuisances, 33 virtual voice shifts, and 27 temporal wraps, all flagged for manual review while 0 survive in approved \texttt{P} reports.
+
+\begin{thebibliography}{9}
+\scriptsize
+\bibitem{liu2021multioped} S.~Liu, S.~Zeng, and S.~Lin. 2021. MultiOpEd: A corpus of news editorials on controversial topics. \textit{NAACL}.
+\bibitem{lee2022neus} N.~Lee, Y.~Bang, T.~Yu, A.~Madotto, and P.~Fung. 2022. NeuS: Neutral multi-news summarization for mitigating framing bias. \textit{NAACL}.
+\bibitem{olmotrace2025} J.~Liu et al. 2025. OLMoTrace: Tracing language model outputs back to trillions of training tokens. \textit{arXiv:2504.07096}.
+\bibitem{tracealign2025} A.~Das, V.~Jain, and A.~Chadha. 2025. TraceAlign: Tracing and aligning belief conflicts in language models. \textit{arXiv:2508.02063}.
+\bibitem{factoid2025} V.~Rawte et al. 2025. FACTOID: Factual entailment verification for hallucination mitigation. \textit{TrustNLP}. \textit{arXiv:2403.19113}.
+\bibitem{hilt2023} V.~Rawte et al. 2023. The troubling emergence of hallucination in LLMs: HILT taxonomy. \textit{EMNLP}. \textit{arXiv:2310.04988}.
+\bibitem{wallat2025} J.~Wallat et al. 2025. Correctness is not faithfulness in RAG attribution. \textit{ICTIR}. \textit{arXiv:2412.18004}.
+\bibitem{autojourn2026} S.~Ghosh et al. 2026. AutoJourn: Automated multi-document journalistic summarization. \textit{arXiv:2607.18983}.
+\end{thebibliography}
+
+\end{document}

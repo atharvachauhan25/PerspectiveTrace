@@ -1,1453 +1,0 @@
-[1/4] Finishing & evaluating dev sweep (artifacts/runs/dev_sweep_proxy.jsonl) on gen-proxy-sol...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-  Waiting 30s for running dev_sweep_proxy process to finish...
-Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:  78%|███████▊  | 304/391 [00:00<00:00, 3023.93it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 3231.59it/s]
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights:  90%|█████████ | 355/394 [00:00<00:00, 3547.10it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 3659.68it/s]
-Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 3431.72it/s]
-[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
-Saved runs to    : artifacts/runs/dev_sweep_proxy.jsonl
-Saved summary to : artifacts/tables/dev_benchmark_summary_proxy.json
-  b1_single_pool     | yield=1.00 (10/10) | grounded=0.3675 | scs=0.2776 (pos=0.75) | lat=50.9997s
-  b2_neutral_merge   | yield=1.00 (10/10) | grounded=0.0769 | scs=N/A | lat=22.3497s
-  perspectivetrace   | yield=0.70 (7/10) | grounded=1.0 | scs=0.3732 (pos=0.9107) | lat=244.1983s
-  a1_no_partition    | yield=0.90 (9/10) | grounded=1.0 | scs=0.446 (pos=0.8824) | lat=229.1252s
-  a2_no_provenance   | yield=1.00 (10/10) | grounded=0.7658 | scs=0.5275 (pos=0.8846) | lat=119.5822s
-  a3_strict_scs      | yield=0.60 (6/10) | grounded=1.0 | scs=0.4244 (pos=1.0) | lat=249.0626s
-Saved figures    : 8 file(s) in artifacts/figures/dev_proxy
-Saved eval JSON  : artifacts/tables/dev_proxy_eval_report.json
-Saved Markdown   : artifacts/tables/dev_proxy_tables.md
-Saved LaTeX      : artifacts/tables/dev_proxy_tables.tex
-Saved HILT CSV   : artifacts/tables/dev_proxy_hilt_errors.csv (239 claims)
-[2/4] Running 30-query held-out test sweep (repeat 0 = 180 runs) with --mode dense --profile gen-proxy-sol...
-Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 11301.04it/s]
-'[Errno 101] Network is unreachable' thrown while requesting GET https://huggingface.co/api/models/BAAI/bge-large-en-v1.5/tree/d4aa6901d3a41ba39fb536a557fa166f842b0e09/additional_chat_templates
-Retrying in 1s [Retry 1/5].
-'[Errno -2] Name or service not known' thrown while requesting GET https://huggingface.co/api/models/BAAI/bge-large-en-v1.5/tree/d4aa6901d3a41ba39fb536a557fa166f842b0e09/additional_chat_templates
-Retrying in 2s [Retry 2/5].
-'[Errno -2] Name or service not known' thrown while requesting GET https://huggingface.co/api/models/BAAI/bge-large-en-v1.5/tree/d4aa6901d3a41ba39fb536a557fa166f842b0e09/additional_chat_templates
-Retrying in 4s [Retry 3/5].
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 25594.04it/s]
-Loading weights:   0%|          | 0/282 [00:00<?, ?it/s]Loading weights: 100%|██████████| 282/282 [00:00<00:00, 10721.48it/s]
-[transformers] The tied weights mapping and config for this model specifies to tie shared.weight to lm_head.weight, but both are present in the checkpoints with different values, so we will NOT tie them. You should update the config with `tie_word_embeddings=False` to silence this warning.
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.22it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.12it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.48it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.66it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.09it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.86it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.18it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.92it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.13it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.86it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.06it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.74it/s]
-[1/180] r=0 MOE-0021 | b1_single_pool     -> approved       (att=1, 47.37s)
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.21it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  5.32it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.99it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.45it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  5.59it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.38it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.46it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  5.58it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.38it/s]
-[2/180] r=0 MOE-0021 | b2_neutral_merge   -> approved       (att=1, 26.19s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol net=ConnectError wait=5.0s: [Errno 101] Network is unreachable
-[llm retry 2/6] gen-proxy-sol net=ConnectError wait=10.0s: [Errno -2] Name or service not known
-[llm retry 3/6] gen-proxy-sol net=ConnectError wait=15.0s: [Errno -2] Name or service not known
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.40it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.40it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.55it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.55it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.60it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.60it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.55it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.55it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.52it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.52it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.41it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.40it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.43it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.83it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.82it/s]
-[3/180] r=0 MOE-0021 | perspectivetrace   -> failed_audit   (att=3, 273.80s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.77it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.37it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.48it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  9.51it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.23it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  9.15it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[4/180] r=0 MOE-0021 | a1_no_partition    -> approved       (att=2, 147.75s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.57it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.57it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.54it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.54it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.58it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.58it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.52it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.51it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.49it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.49it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.40it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.39it/s]
-[5/180] r=0 MOE-0021 | a2_no_provenance   -> approved       (att=1, 109.98s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.50it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.50it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.58it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.58it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.50it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.50it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.45it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.45it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.31it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.33it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.40it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.40it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[6/180] r=0 MOE-0021 | a3_strict_scs      -> failed_audit   (att=3, 265.48s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.17it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.65it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.41it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.02it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.35it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.34it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.42it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.41it/s]
-[7/180] r=0 MOE-0536 | b1_single_pool     -> approved       (att=1, 47.66s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.95it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  4.92it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.21it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.14it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  5.13it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.47it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.14it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  5.12it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.46it/s]
-[8/180] r=0 MOE-0536 | b2_neutral_merge   -> approved       (att=1, 48.54s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.92it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.64it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.14it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.44it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.20it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.60it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.45it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.49it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.25it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.45it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.18it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.28it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.94it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.29it/s]
-[9/180] r=0 MOE-0536 | perspectivetrace   -> approved       (att=2, 318.02s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.85it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.09it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.59it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.92it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.91it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.93it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.92it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol net=ReadTimeout wait=10.0s: The read operation timed out
-[llm retry 3/6] gen-proxy-sol net=ConnectError wait=15.0s: [Errno -2] Name or service not known
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.13it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.58it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.19it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.68it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.24it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.24it/s]
-[10/180] r=0 MOE-0536 | a1_no_partition    -> failed_audit   (att=3, 421.29s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.50it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.74it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.61it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.83it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.88it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.97it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.85it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.90it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.88it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.97it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.91it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.00it/s]
-[11/180] r=0 MOE-0536 | a2_no_provenance   -> approved       (att=1, 174.51s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.53it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.78it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.39it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.54it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.97it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.14it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.92it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.02it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.17it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.89it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.95it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.09it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.92it/s]
-[12/180] r=0 MOE-0536 | a3_strict_scs      -> approved       (att=2, 317.03s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.22it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.12it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.67it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.20it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.15it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.01it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.10it/s]
-[13/180] r=0 MOE-0345 | b1_single_pool     -> approved       (att=1, 45.09s)
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.44it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  4.35it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  5.69it/s]
-[14/180] r=0 MOE-0345 | b2_neutral_merge   -> approved       (att=1, 34.97s)
-[llm retry 1/6] gen-proxy-sol net=ReadTimeout wait=5.0s: The read operation timed out
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.52it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.52it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.25it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 11.22it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.24it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.30it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[15/180] r=0 MOE-0345 | perspectivetrace   -> approved       (att=2, 201.72s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.08it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[16/180] r=0 MOE-0345 | a1_no_partition    -> approved       (att=2, 186.69s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.78it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.08it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.96it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.31it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 11.29it/s]
-[17/180] r=0 MOE-0345 | a2_no_provenance   -> approved       (att=1, 117.76s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.79it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.79it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.98it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.44it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 11.55it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]
-[18/180] r=0 MOE-0345 | a3_strict_scs      -> failed_audit   (att=3, 272.90s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.34it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.34it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.68it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.85it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.70it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.89it/s]
-[19/180] r=0 MOE-0868 | b1_single_pool     -> approved       (att=1, 55.55s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.27it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  3.83it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.50it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.14it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.04it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.47it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.10it/s]
-[20/180] r=0 MOE-0868 | b2_neutral_merge   -> approved       (att=1, 26.53s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]
-[21/180] r=0 MOE-0868 | perspectivetrace   -> approved       (att=2, 180.89s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.44it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[22/180] r=0 MOE-0868 | a1_no_partition    -> approved       (att=2, 219.62s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.70it/s]
-[23/180] r=0 MOE-0868 | a2_no_provenance   -> approved       (att=1, 103.90s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.67it/s]
-[24/180] r=0 MOE-0868 | a3_strict_scs      -> approved       (att=2, 180.86s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.39it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.37it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.75it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.35it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.78it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.70it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.46it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.58it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.45it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.43it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.61it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.46it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.46it/s]
-[25/180] r=0 MOE-0710 | b1_single_pool     -> approved       (att=1, 62.09s)
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.23it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.90it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.01it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.62it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  9.45it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.55it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.66it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  9.51it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.61it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.59it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  9.38it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.49it/s]
-[26/180] r=0 MOE-0710 | b2_neutral_merge   -> approved       (att=1, 21.12s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.40it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.42it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.47it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.82it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-[27/180] r=0 MOE-0710 | perspectivetrace   -> approved       (att=2, 213.09s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.24it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.89it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.90it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.63it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.37it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.40it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.25it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.96it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.95it/s]
-[28/180] r=0 MOE-0710 | a1_no_partition    -> approved       (att=3, 259.59s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.36it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 11.39it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.93it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.10it/s]
-[29/180] r=0 MOE-0710 | a2_no_provenance   -> approved       (att=1, 118.28s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 11.00it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.07it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.92it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.13it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[30/180] r=0 MOE-0710 | a3_strict_scs      -> approved       (att=3, 313.21s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.87it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  7.12it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.91it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.77it/s]
-[31/180] r=0 MOE-0568 | b1_single_pool     -> approved       (att=1, 60.63s)
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.35it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.09it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.08it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.69it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.53it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.54it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.71it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.54it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.55it/s]
-[32/180] r=0 MOE-0568 | b2_neutral_merge   -> approved       (att=1, 39.03s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.55it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.41it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.38it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.72it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.11it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.78it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.24it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.04it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.70it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.09it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.33it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.40it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.61it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.48it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.17it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.39it/s]
-[33/180] r=0 MOE-0568 | perspectivetrace   -> failed_audit   (att=3, 378.69s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.04it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.44it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.13it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.62it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.26it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.86it/s]
-[34/180] r=0 MOE-0568 | a1_no_partition    -> failed_audit   (att=3, 292.34s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.33it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.72it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.44it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.72it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.13it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.03it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.66it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.01it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.02it/s]
-[35/180] r=0 MOE-0568 | a2_no_provenance   -> approved       (att=1, 157.73s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.25it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.53it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.07it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.25it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.66it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.02it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.04it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.68it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.06it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.02it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.71it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.13it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.40it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.05it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.24it/s]
-[36/180] r=0 MOE-0568 | a3_strict_scs      -> failed_audit   (att=3, 378.66s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.05it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.57it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.56it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.71it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.82it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.81it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.75it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.66it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.65it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.33it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.17it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.34it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.19it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.50it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.49it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.33it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.17it/s]
-[37/180] r=0 MOE-0747 | b1_single_pool     -> approved       (att=1, 68.21s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.70it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.41it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.54it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.77it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.95it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.47it/s]
-[38/180] r=0 MOE-0747 | b2_neutral_merge   -> approved       (att=1, 17.84s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.46it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.70it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.76it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.98it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.66it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.90it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.52it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.53it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.82it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.81it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.35it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[39/180] r=0 MOE-0747 | perspectivetrace   -> approved       (att=3, 278.00s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.23it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.68it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.70it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.39it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.28it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.43it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.47it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.43it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[40/180] r=0 MOE-0747 | a1_no_partition    -> approved       (att=2, 206.12s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.94it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.59it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.90it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.52it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.83it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.39it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.90it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.52it/s]
-[41/180] r=0 MOE-0747 | a2_no_provenance   -> approved       (att=1, 113.57s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.91it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.54it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.43it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.44it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.78it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.30it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.34it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.44it/s]
-[42/180] r=0 MOE-0747 | a3_strict_scs      -> approved       (att=3, 277.97s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.12it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.08it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.10it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.56it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.91it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.30it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.12it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.54it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.76it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.07it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.95it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.30it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.64it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.84it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.62it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.61it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.63it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.63it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]
-[43/180] r=0 MOE-0854 | b1_single_pool     -> approved       (att=1, 58.13s)
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.42it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  6.40it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.51it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.63it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  6.57it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.76it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.68it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  6.62it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.82it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.61it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  6.56it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.74it/s]
-[44/180] r=0 MOE-0854 | b2_neutral_merge   -> approved       (att=1, 17.25s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.54it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 11.20it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  7.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 12.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.71it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.14it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.07it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[45/180] r=0 MOE-0854 | perspectivetrace   -> approved       (att=2, 170.71s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.02it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.89it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.96it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.34it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.75it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[46/180] r=0 MOE-0854 | a1_no_partition    -> approved       (att=2, 160.15s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  8.13it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 13.46it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  7.72it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 12.96it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.69it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.12it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.69it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.12it/s]
-[47/180] r=0 MOE-0854 | a2_no_provenance   -> approved       (att=1, 97.69s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  7.97it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 13.34it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  7.70it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 12.94it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.72it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.17it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.72it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.17it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.59it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 11.16it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  7.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 12.15it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.87it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.46it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.72it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.17it/s]
-[48/180] r=0 MOE-0854 | a3_strict_scs      -> failed_audit   (att=3, 262.64s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.45it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.66it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.40it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.89it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.48it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.40it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.84it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.83it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.64it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.64it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.68it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.62it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.61it/s]
-[49/180] r=0 MOE-0415 | b1_single_pool     -> approved       (att=1, 48.71s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.59it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.30it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.81it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.52it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.82it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.99it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.52it/s]
-[50/180] r=0 MOE-0415 | b2_neutral_merge   -> approved       (att=1, 18.01s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.69it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.87it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.36it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.87it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.35it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.29it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.60it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.42it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.57it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.56it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.77it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.17it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.11it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.48it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.69it/s]
-[51/180] r=0 MOE-0415 | perspectivetrace   -> failed_audit   (att=3, 239.16s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.14it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.14it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[52/180] r=0 MOE-0415 | a1_no_partition    -> approved       (att=2, 155.86s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.02it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.62it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.29it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.21it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.75it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.15it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.53it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.78it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.40it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.53it/s]
-[53/180] r=0 MOE-0415 | a2_no_provenance   -> approved       (att=1, 94.96s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.51it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.81it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.09it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.29it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.79it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.19it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.36it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.46it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.44it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.61it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.22it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.15it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.08it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.60it/s]
-[54/180] r=0 MOE-0415 | a3_strict_scs      -> failed_audit   (att=3, 245.28s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.60it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.73it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.81it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.14it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.48it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.65it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.63it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.82it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.36it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.36it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.48it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.48it/s]
-[55/180] r=0 MOE-0592 | b1_single_pool     -> approved       (att=1, 58.54s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  1.61it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  2.87it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  1.62it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  2.89it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  1.63it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  2.89it/s]
-[56/180] r=0 MOE-0592 | b2_neutral_merge   -> approved       (att=1, 19.15s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.35it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.34it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.05it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[57/180] r=0 MOE-0592 | perspectivetrace   -> approved       (att=2, 160.44s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.34it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.15it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.13it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.82it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.15it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.50it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.49it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[58/180] r=0 MOE-0592 | a1_no_partition    -> approved       (att=2, 158.46s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.15it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.14it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.90it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.89it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.05it/s]
-[59/180] r=0 MOE-0592 | a2_no_provenance   -> approved       (att=1, 91.64s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.99it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.99it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.87it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.86it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.05it/s]
-[60/180] r=0 MOE-0592 | a3_strict_scs      -> approved       (att=2, 160.35s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.90it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.93it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.32it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.20it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.35it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.17it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.31it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.30it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.27it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.91it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.16it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.04it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.92it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.18it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.85it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.07it/s]
-[61/180] r=0 MOE-0693 | b1_single_pool     -> approved       (att=1, 48.50s)
-Batches:   0%|          | 0/4 [00:00<?, ?it/s]Batches:  25%|██▌       | 1/4 [00:00<00:01,  2.69it/s]Batches:  75%|███████▌  | 3/4 [00:00<00:00,  6.70it/s]Batches: 100%|██████████| 4/4 [00:00<00:00,  7.58it/s]
-Batches:   0%|          | 0/4 [00:00<?, ?it/s]Batches:  25%|██▌       | 1/4 [00:00<00:01,  2.85it/s]Batches:  75%|███████▌  | 3/4 [00:00<00:00,  6.93it/s]Batches: 100%|██████████| 4/4 [00:00<00:00,  7.87it/s]
-[62/180] r=0 MOE-0693 | b2_neutral_merge   -> approved       (att=1, 18.99s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.00it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.85it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.37it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.48it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.81it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.18it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.87it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.70it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.68it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.35it/s]
-[63/180] r=0 MOE-0693 | perspectivetrace   -> approved       (att=2, 173.44s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.84it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.29it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.12it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.23it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.07it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.15it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.97it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.02it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.26it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.87it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.25it/s]
-[64/180] r=0 MOE-0693 | a1_no_partition    -> failed_audit   (att=3, 240.13s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.71it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.01it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.66it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.92it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.75it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.07it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.79it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.68it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.53it/s]
-[65/180] r=0 MOE-0693 | a2_no_provenance   -> approved       (att=1, 103.71s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.58it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.82it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.56it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.79it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.69it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.82it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.73it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.58it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.64it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.83it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.75it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.60it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.67it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.79it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.61it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.49it/s]
-[66/180] r=0 MOE-0693 | a3_strict_scs      -> failed_audit   (att=3, 252.94s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.24it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.24it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.90it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.90it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.88it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.88it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.77it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.08it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.75it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.04it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.74it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.00it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.83it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.13it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.17it/s]
-[67/180] r=0 MOE-0250 | b1_single_pool     -> approved       (att=1, 54.24s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.10it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.79it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.49it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.23it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.47it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.22it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.40it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.14it/s]
-[68/180] r=0 MOE-0250 | b2_neutral_merge   -> approved       (att=1, 19.74s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.60it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.60it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.83it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.83it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.85it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.11it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.64it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.49it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.61it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.61it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.38it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.02it/s]
-[69/180] r=0 MOE-0250 | perspectivetrace   -> approved       (att=2, 159.75s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.46it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.46it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.74it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.00it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.01it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.50it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.78it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.06it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[70/180] r=0 MOE-0250 | a1_no_partition    -> approved       (att=2, 159.57s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.87it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.87it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.81it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.82it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.82it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.59it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.30it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.41it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.03it/s]
-[71/180] r=0 MOE-0250 | a2_no_provenance   -> approved       (att=1, 89.81s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.88it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.88it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.79it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.79it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.80it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.38it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.01it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.44it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.11it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.64it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.63it/s]
-[72/180] r=0 MOE-0250 | a3_strict_scs      -> approved       (att=2, 160.79s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.32it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.31it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.00it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.99it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.16it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.16it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.51it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.50it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.48it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.47it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.13it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.92it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.88it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.13it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.93it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.03it/s]
-[73/180] r=0 MOE-0838 | b1_single_pool     -> approved       (att=1, 51.36s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.82it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.65it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.03it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.10it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.02it/s]
-[74/180] r=0 MOE-0838 | b2_neutral_merge   -> approved       (att=1, 24.03s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.24it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.24it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.19it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.19it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[75/180] r=0 MOE-0838 | perspectivetrace   -> approved       (att=2, 186.45s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.37it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.37it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.04it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.27it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.32it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.23it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.12it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.03it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[76/180] r=0 MOE-0838 | a1_no_partition    -> approved       (att=2, 185.58s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.90it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.90it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.22it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.22it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.23it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.22it/s]
-[77/180] r=0 MOE-0838 | a2_no_provenance   -> approved       (att=1, 106.66s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.87it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.87it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.20it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.20it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.20it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.20it/s]
-[78/180] r=0 MOE-0838 | a3_strict_scs      -> approved       (att=2, 186.49s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.53it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.62it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.94it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.35it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.23it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.73it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.98it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.94it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.36it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.90it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.29it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.83it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.16it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.38it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.30it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.41it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.40it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.38it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.37it/s]
-[79/180] r=0 MOE-0424 | b1_single_pool     -> approved       (att=1, 48.46s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.23it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.11it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.44it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.48it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.40it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.40it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.47it/s]
-[80/180] r=0 MOE-0424 | b2_neutral_merge   -> approved       (att=1, 21.40s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.68it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.92it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.91it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[81/180] r=0 MOE-0424 | perspectivetrace   -> approved       (att=2, 156.14s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.48it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.51it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.47it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.45it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.43it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.42it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.44it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.46it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.91it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.90it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[82/180] r=0 MOE-0424 | a1_no_partition    -> approved       (att=3, 238.71s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.25it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.24it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.13it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.12it/s]
-[83/180] r=0 MOE-0424 | a2_no_provenance   -> approved       (att=1, 91.21s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.46it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.46it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.02it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.01it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.02it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.02it/s]
-[84/180] r=0 MOE-0424 | a3_strict_scs      -> failed_audit   (att=3, 231.38s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol net=ReadTimeout wait=10.0s: The read operation timed out
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.02it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.02it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.65it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.24it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.23it/s]
-[85/180] r=0 MOE-0399 | b1_single_pool     -> approved       (att=1, 44.98s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.29it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.34it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.22it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.68it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.99it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.85it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.65it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  5.77it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.72it/s]
-[86/180] r=0 MOE-0399 | b2_neutral_merge   -> approved       (att=1, 24.48s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.89it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.10it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.46it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.06it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.53it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.17it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[87/180] r=0 MOE-0399 | perspectivetrace   -> approved       (att=2, 192.68s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.94it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.88it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.46it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.69it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.47it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.73it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.36it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.35it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.97it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.96it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.44it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.42it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.83it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.66it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.86it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.85it/s]
-[88/180] r=0 MOE-0399 | a1_no_partition    -> failed_audit   (att=3, 274.58s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.41it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.98it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.00it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.36it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.90it/s]
-[89/180] r=0 MOE-0399 | a2_no_provenance   -> approved       (att=1, 107.28s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.42it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.99it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.47it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.05it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.39it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.91it/s]
-[90/180] r=0 MOE-0399 | a3_strict_scs      -> approved       (att=2, 192.66s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.69it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.69it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.97it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.97it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.10it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.16it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.15it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.04it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.04it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.01it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.00it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.00it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.00it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.03it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.03it/s]
-[91/180] r=0 MOE-0440 | b1_single_pool     -> approved       (att=1, 56.23s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.65it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.65it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.98it/s]
-[92/180] r=0 MOE-0440 | b2_neutral_merge   -> approved       (att=1, 22.79s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.59it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.59it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.90it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.90it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.74it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.74it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.46it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.46it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[93/180] r=0 MOE-0440 | perspectivetrace   -> approved       (att=3, 253.56s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.73it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.73it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.19it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.19it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.06it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.06it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.70it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.82it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.81it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.10it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.09it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.13it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.13it/s]
-[94/180] r=0 MOE-0440 | a1_no_partition    -> failed_audit   (att=3, 276.82s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.92it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.92it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.86it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]
-[95/180] r=0 MOE-0440 | a2_no_provenance   -> approved       (att=1, 100.39s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.89it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.88it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.77it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.77it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.84it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.84it/s]
-[96/180] r=0 MOE-0440 | a3_strict_scs      -> approved       (att=3, 253.51s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.68it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.10it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.31it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.80it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.32it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.83it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.27it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.74it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.57it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.18it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.68it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.30it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.77it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.37it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.84it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.17it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.16it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.94it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.93it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.84it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.09it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.09it/s]
-[97/180] r=0 MOE-1359 | b1_single_pool     -> approved       (att=1, 56.63s)
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.56it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.25it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.29it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.01it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.82it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.88it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  4.13it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.99it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.04it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.98it/s]Batches:  67%|██████▋   | 2/3 [00:00<00:00,  6.13it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.79it/s]
-[98/180] r=0 MOE-1359 | b2_neutral_merge   -> approved       (att=1, 23.30s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.52it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[99/180] r=0 MOE-1359 | perspectivetrace   -> approved       (att=2, 172.33s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.25it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  6.24it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.05it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.04it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[100/180] r=0 MOE-1359 | a1_no_partition    -> approved       (att=2, 166.42s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.69it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.69it/s]
-[101/180] r=0 MOE-1359 | a2_no_provenance   -> approved       (att=1, 98.45s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.70it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.48it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.48it/s]
-[102/180] r=0 MOE-1359 | a3_strict_scs      -> failed_audit   (att=3, 255.68s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.49it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.57it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.69it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.91it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.87it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.21it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.18it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.10it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.83it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.17it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.84it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.19it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.21it/s]
-[103/180] r=0 MOE-0158 | b1_single_pool     -> approved       (att=1, 45.49s)
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.67it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.34it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.91it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.77it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.87it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.69it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  2.90it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  6.76it/s]
-[104/180] r=0 MOE-0158 | b2_neutral_merge   -> approved       (att=1, 20.91s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.07it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.06it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.64it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.63it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[105/180] r=0 MOE-0158 | perspectivetrace   -> approved       (att=2, 163.35s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.84it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  2.84it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.00it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.00it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[106/180] r=0 MOE-0158 | a1_no_partition    -> approved       (att=3, 241.65s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.66it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.66it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.47it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.47it/s]
-[107/180] r=0 MOE-0158 | a2_no_provenance   -> approved       (att=1, 95.18s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.59it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.58it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.52it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.51it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[108/180] r=0 MOE-0158 | a3_strict_scs      -> failed_audit   (att=3, 225.64s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.07it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.79it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.30it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.20it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.32it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.21it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.32it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.21it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.27it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.17it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.30it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.18it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.27it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.13it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.28it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.15it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 23.52it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 22.69it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 21.90it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 21.76it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 22.07it/s]
-[109/180] r=0 MOE-1049 | b1_single_pool     -> approved       (att=1, 50.51s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.78it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.40it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.07it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.81it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.99it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.69it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.01it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.70it/s]
-[110/180] r=0 MOE-1049 | b2_neutral_merge   -> approved       (att=1, 18.08s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.04it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.04it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.45it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.45it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.40it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[111/180] r=0 MOE-1049 | perspectivetrace   -> approved       (att=2, 152.13s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.07it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.78it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.35it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.27it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.33it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.28it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[112/180] r=0 MOE-1049 | a1_no_partition    -> approved       (att=2, 172.83s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.57it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.56it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.83it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.82it/s]
-[113/180] r=0 MOE-1049 | a2_no_provenance   -> approved       (att=1, 90.73s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.58it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.57it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.66it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.65it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.80it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  9.78it/s]
-[114/180] r=0 MOE-1049 | a3_strict_scs      -> approved       (att=2, 152.04s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.95it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.15it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.23it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.57it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.20it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.51it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.09it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.09it/s]
-[115/180] r=0 MOE-1001 | b1_single_pool     -> approved       (att=1, 50.90s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.28it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.32it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.21it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.61it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.83it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.71it/s]
-[116/180] r=0 MOE-1001 | b2_neutral_merge   -> approved       (att=1, 20.50s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.88it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.48it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.28it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.19it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.20it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.06it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.57it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.87it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.99it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.69it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.25it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.28it/s]
-[117/180] r=0 MOE-1001 | perspectivetrace   -> failed_audit   (att=3, 241.45s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.95it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.15it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.21it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.54it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.33it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.32it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-[118/180] r=0 MOE-1001 | a1_no_partition    -> approved       (att=2, 212.98s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.23it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.12it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.21it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.07it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.99it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.06it/s]
-[119/180] r=0 MOE-1001 | a2_no_provenance   -> approved       (att=1, 86.55s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.24it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.13it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.20it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.06it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.18it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.01it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.55it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.83it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.96it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.62it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.23it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.24it/s]
-[120/180] r=0 MOE-1001 | a3_strict_scs      -> failed_audit   (att=3, 272.44s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-[llm retry 3/6] gen-proxy-sol status=502 wait=15.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.02it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.63it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.20it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.94it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.30it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.09it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.12it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.79it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.13it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.81it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.20it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.94it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.20it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.93it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.29it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.28it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.12it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.10it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.07it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.06it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.33it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.33it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.12it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.11it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.84it/s]
-[121/180] r=0 MOE-0822 | b1_single_pool     -> approved       (att=1, 61.04s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.99it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.99it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.15it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.17it/s]
-[122/180] r=0 MOE-0822 | b2_neutral_merge   -> approved       (att=1, 27.00s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 2/6] gen-proxy-sol status=502 wait=10.0s
-[llm retry 3/6] gen-proxy-sol status=502 wait=15.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.53it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.71it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.76it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.75it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.80it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[123/180] r=0 MOE-0822 | perspectivetrace   -> approved       (att=2, 161.25s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.96it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.52it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.91it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.26it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.04it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.39it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  8.38it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.89it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  7.88it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[124/180] r=0 MOE-0822 | a1_no_partition    -> approved       (att=2, 181.99s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.94it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.94it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.83it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.83it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.96it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.95it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.74it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.74it/s]
-[125/180] r=0 MOE-0822 | a2_no_provenance   -> approved       (att=1, 95.80s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.91it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.91it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.82it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.82it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.97it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.97it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.84it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.96it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.95it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.82it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.82it/s]
-[126/180] r=0 MOE-0822 | a3_strict_scs      -> failed_audit   (att=3, 233.64s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.47it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.53it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.70it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.92it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.63it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.81it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.87it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.56it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.95it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.18it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.23it/s]
-[127/180] r=0 MOE-1277 | b1_single_pool     -> approved       (att=1, 43.45s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.74it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.45it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.91it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.66it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.90it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.64it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.89it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.62it/s]
-[128/180] r=0 MOE-1277 | b2_neutral_merge   -> approved       (att=1, 19.35s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.17it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.17it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[129/180] r=0 MOE-1277 | perspectivetrace   -> approved       (att=2, 137.80s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.57it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.87it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.83it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.30it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.21it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.74it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.67it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 14.43it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.71it/s]
-[130/180] r=0 MOE-1277 | a1_no_partition    -> failed_audit   (att=3, 234.68s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.81it/s]
-[131/180] r=0 MOE-1277 | a2_no_provenance   -> approved       (att=1, 78.87s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.92it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.91it/s]
-[132/180] r=0 MOE-1277 | a3_strict_scs      -> approved       (att=2, 137.74s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.61it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.00it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.44it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.93it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.33it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.94it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.35it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.21it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.97it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.39it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.93it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.29it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.20it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.02it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.46it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.95it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.35it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.07it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.53it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.21it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.74it/s]
-[133/180] r=0 MOE-0808 | b1_single_pool     -> approved       (att=1, 59.84s)
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.50it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.23it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.24it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.86it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.78it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.78it/s]
-Batches:   0%|          | 0/3 [00:00<?, ?it/s]Batches:  33%|███▎      | 1/3 [00:00<00:00,  3.88it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  8.77it/s]Batches: 100%|██████████| 3/3 [00:00<00:00,  7.79it/s]
-[134/180] r=0 MOE-0808 | b2_neutral_merge   -> approved       (att=1, 23.50s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.10it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  9.04it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[135/180] r=0 MOE-0808 | perspectivetrace   -> approved       (att=2, 170.47s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.48it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.89it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.92it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.30it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[136/180] r=0 MOE-0808 | a1_no_partition    -> approved       (att=2, 162.44s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  6.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.70it/s]
-[137/180] r=0 MOE-0808 | a2_no_provenance   -> approved       (att=1, 98.16s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.98it/s]Batches: 100%|██████████| 2/2 [00:00<00:00, 10.42it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[138/180] r=0 MOE-0808 | a3_strict_scs      -> approved       (att=3, 237.85s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.13it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.59it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.69it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.56it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.75it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.75it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.74it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.57it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.57it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.55it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.55it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.95it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.95it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.63it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.62it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.63it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.62it/s]
-[139/180] r=0 MOE-1240 | b1_single_pool     -> approved       (att=1, 59.33s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.38it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.05it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.69it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.21it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.60it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.73it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.50it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.65it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.17it/s]
-[140/180] r=0 MOE-1240 | b2_neutral_merge   -> approved       (att=1, 19.22s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.71it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.71it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.58it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.84it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.56it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.81it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.73it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.69it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.06it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.80it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.61it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.91it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.59it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.87it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.31it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.35it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.63it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.95it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.59it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.89it/s]
-[141/180] r=0 MOE-1240 | perspectivetrace   -> failed_audit   (att=3, 233.81s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.18it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.66it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.62it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.44it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.81it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.75it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.78it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.64it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.63it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.62it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.20it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.76it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.79it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.78it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.67it/s]
-[142/180] r=0 MOE-1240 | a1_no_partition    -> failed_audit   (att=3, 232.90s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.37it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.37it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.75it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.57it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.86it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.53it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.77it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.63it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.97it/s]
-[143/180] r=0 MOE-1240 | a2_no_provenance   -> approved       (att=1, 94.96s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.45it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.45it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.76it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.74it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.74it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.57it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.84it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.74it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.73it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.56it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.80it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.54it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.79it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.33it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.40it/s]
-[144/180] r=0 MOE-1240 | a3_strict_scs      -> failed_audit   (att=3, 226.03s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.76it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.26it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.13it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.78it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.74it/s]
-[145/180] r=0 MOE-1298 | b1_single_pool     -> approved       (att=1, 35.91s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[146/180] r=0 MOE-1298 | b2_neutral_merge   -> approved       (att=1, 16.21s)
-[147/180] r=0 MOE-1298 | perspectivetrace   -> approved       (att=1, 88.51s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.59it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.81it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[148/180] r=0 MOE-1298 | a1_no_partition    -> approved       (att=2, 146.43s)
-[149/180] r=0 MOE-1298 | a2_no_provenance   -> approved       (att=1, 88.46s)
-[150/180] r=0 MOE-1298 | a3_strict_scs      -> approved       (att=1, 88.46s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.57it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.14it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.82it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.84it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.08it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.78it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.06it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.72it/s]
-[151/180] r=0 MOE-0882 | b1_single_pool     -> approved       (att=1, 38.38s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.51it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.23it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.75it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.47it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.76it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.94it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.46it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.69it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.42it/s]
-[152/180] r=0 MOE-0882 | b2_neutral_merge   -> approved       (att=1, 18.63s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.70it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.70it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.12it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.11it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.76it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[153/180] r=0 MOE-0882 | perspectivetrace   -> approved       (att=3, 225.35s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.53it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.02it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.02it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.72it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.30it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.05it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  5.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.85it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.59it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.20it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[154/180] r=0 MOE-0882 | a1_no_partition    -> approved       (att=3, 216.17s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.31it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.30it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.25it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.25it/s]
-[155/180] r=0 MOE-0882 | a2_no_provenance   -> approved       (att=1, 85.23s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.35it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.34it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.04it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.04it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.29it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.29it/s]
-[156/180] r=0 MOE-0882 | a3_strict_scs      -> approved       (att=3, 225.33s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.49it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.79it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.70it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.14it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.70it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.19it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.64it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.08it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.87it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 11.04it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.79it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.70it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.71it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 10.50it/s]
-[157/180] r=0 MOE-0338 | b1_single_pool     -> approved       (att=1, 62.21s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.28it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.27it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.44it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.44it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.41it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.42it/s]
-[158/180] r=0 MOE-0338 | b2_neutral_merge   -> approved       (att=1, 17.00s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.92it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.92it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.35it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.45it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.45it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.62it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.47it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.67it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.59it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[159/180] r=0 MOE-0338 | perspectivetrace   -> approved       (att=2, 161.53s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.50it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.81it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[160/180] r=0 MOE-0338 | a1_no_partition    -> approved       (att=2, 147.29s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.95it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.94it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.40it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.53it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.59it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.41it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.57it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.40it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.54it/s]
-[161/180] r=0 MOE-0338 | a2_no_provenance   -> approved       (att=1, 94.65s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.88it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.88it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.34it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.42it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.41it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.56it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.36it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.47it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.42it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.57it/s]
-[162/180] r=0 MOE-0338 | a3_strict_scs      -> approved       (att=2, 161.51s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.16it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.16it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.65it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.64it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.89it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.88it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.72it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.71it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.81it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.93it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.92it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.68it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.67it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.64it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.64it/s]
-[163/180] r=0 MOE-1012 | b1_single_pool     -> approved       (att=1, 54.87s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.78it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.92it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.09it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.27it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.99it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.15it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.93it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.06it/s]
-[164/180] r=0 MOE-1012 | b2_neutral_merge   -> approved       (att=1, 18.63s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.22it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.21it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[165/180] r=0 MOE-1012 | perspectivetrace   -> approved       (att=2, 155.10s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.09it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  5.09it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[166/180] r=0 MOE-1012 | a1_no_partition    -> approved       (att=2, 150.67s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.87it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.87it/s]
-[167/180] r=0 MOE-1012 | a2_no_provenance   -> approved       (att=1, 86.72s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.79it/s]
-[168/180] r=0 MOE-1012 | a3_strict_scs      -> approved       (att=2, 155.10s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.54it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.00it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.37it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.76it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.32it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.77it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.32it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.48it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.33it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.76it/s]
-[169/180] r=0 MOE-0392 | b1_single_pool     -> approved       (att=1, 47.47s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.19it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.28it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.52it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.71it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.54it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.72it/s]
-[170/180] r=0 MOE-0392 | b2_neutral_merge   -> approved       (att=1, 21.20s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.58it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.58it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.77it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.77it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.88it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.88it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.99it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.98it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.62it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.62it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.53it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.53it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.44it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.43it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.97it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.96it/s]
-[171/180] r=0 MOE-0392 | perspectivetrace   -> failed_audit   (att=3, 235.38s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.40it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.82it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.82it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.41it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 12.69it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.40it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.77it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.88it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.51it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.48it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.92it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00, 13.84it/s]
-[172/180] r=0 MOE-0392 | a1_no_partition    -> failed_audit   (att=3, 238.42s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.88it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.88it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.78it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.78it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.84it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.83it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.83it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]
-[173/180] r=0 MOE-0392 | a2_no_provenance   -> approved       (att=1, 92.43s)
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.91it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.91it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.81it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.80it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.73it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.73it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.86it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.85it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.73it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  4.72it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.76it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.75it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.45it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.45it/s]
-Batches:   0%|          | 0/1 [00:00<?, ?it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.82it/s]Batches: 100%|██████████| 1/1 [00:00<00:00,  3.81it/s]
-[174/180] r=0 MOE-0392 | a3_strict_scs      -> failed_audit   (att=3, 228.74s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.82it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.82it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.09it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.19it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.05it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.14it/s]
-[175/180] r=0 MOE-0940 | b1_single_pool     -> approved       (att=1, 42.39s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.92it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.96it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.11it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.25it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.08it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  5.19it/s]
-[176/180] r=0 MOE-0940 | b2_neutral_merge   -> approved       (att=1, 17.32s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.73it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.11it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.14it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.86it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.81it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.13it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.67it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.98it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.05it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.53it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.90it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.27it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.48it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.53it/s]
-[177/180] r=0 MOE-0940 | perspectivetrace   -> approved       (att=3, 234.20s)
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  2.80it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  4.81it/s]
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[llm retry 1/6] gen-proxy-sol status=502 wait=5.0s
-[178/180] r=0 MOE-0940 | a1_no_partition    -> approved       (att=2, 112.78s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.12it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.80it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.27it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  8.07it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.82it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.13it/s]
-[179/180] r=0 MOE-0940 | a2_no_provenance   -> approved       (att=1, 99.58s)
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.21it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.95it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.16it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.88it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.19it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  4.05it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.69it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.86it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.20it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.85it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  7.20it/s]
-Batches:   0%|          | 0/2 [00:00<?, ?it/s]Batches:  50%|█████     | 1/2 [00:00<00:00,  3.43it/s]Batches: 100%|██████████| 2/2 [00:00<00:00,  6.44it/s]
-[180/180] r=0 MOE-0940 | a3_strict_scs      -> failed_audit   (att=3, 239.36s)
-Saved runs to    : artifacts/runs/test_sweep_proxy-sol_dense.jsonl
-Saved summary to : artifacts/tables/test_benchmark_summary_proxy-sol_dense.json
-  b1_single_pool     | yield=1.00 (30/30) | grounded=0.3696 | scs=0.3697 (pos=0.7123) | lat=52.1391s
-  b2_neutral_merge   | yield=1.00 (30/30) | grounded=0.1667 | scs=N/A | lat=22.6968s
-  perspectivetrace   | yield=0.80 (24/30) | grounded=1.0 | scs=0.561 (pos=0.8966) | lat=202.3068s
-  a1_no_partition    | yield=0.73 (22/30) | grounded=1.0 | scs=0.5062 (pos=0.8516) | lat=206.6971s
-  a2_no_provenance   | yield=1.00 (30/30) | grounded=0.7125 | scs=0.6527 (pos=0.9406) | lat=102.162s
-  a3_strict_scs      | yield=0.53 (16/30) | grounded=1.0 | scs=0.6673 (pos=1.0) | lat=226.3899s
-[3/4] Running bootstrap CIs, T3-T5 tables, figures F2/F3/F4/F6, and cross-vendor LLM judge (gen-proxy-opus)...
-Loading weights:   0%|          | 0/394 [00:00<?, ?it/s]Loading weights: 100%|██████████| 394/394 [00:00<00:00, 7225.11it/s]
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/cli.py", line 429, in <module>
-    raise SystemExit(main())
-                     ^^^^^^
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/cli.py", line 421, in main
-    return _cmd_evaluate(args)
-           ^^^^^^^^^^^^^^^^^^^
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/cli.py", line 320, in _cmd_evaluate
-    j_recs = run_llm_judge(
-             ^^^^^^^^^^^^^^
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/eval/judge.py", line 76, in run_llm_judge
-    resp = llm.chat(messages, profile=judge_profile, json_mode=True)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/llm.py", line 167, in chat
-    raise exc
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/llm.py", line 150, in chat
-    resp = self._call_backend(
-           ^^^^^^^^^^^^^^^^^^^
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/llm.py", line 297, in _call_backend
-    return self._call_anthropic_messages(
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/rubber_duck/Desktop/BITS Goa/3-1/Information Retrival (P) (A)/Course Project/PrespectiveTrace/src/perspectivetrace/llm.py", line 250, in _call_anthropic_messages
-    raise RuntimeError(f"HTTP {resp.status_code} from {profile_name}: {resp.text[:300]}")
-RuntimeError: HTTP 400 from gen-proxy-opus: {"error":{"type":"upstream_bad_request","message":"The selected model is unavailable or rejected by the upstream provider"}}

@@ -18,3 +18,5 @@ artifacts/manifests/embed_hash.json
 artifacts/tables/*_hash_*
 artifacts/manifests/embed_*hash.json
 artifacts/demo/
+
+artifacts/runs/*.log
