@@ -1,6 +1,10 @@
 # PerspectiveTrace
 
-Retrieval and provenance-grounded reporting of reactions and perspectives from polarized news corpora (**CS F469 Information Retrieval**).
+Retrieval and provenance-grounded reporting of reactions and perspectives from polarized news corpora.
+
+> **Course Project:** Built for **CS F469: Information Retrieval** (BITS Pilani, K. K. Birla Goa Campus — Fall 2026, Instructor: Dr. Amitava Das).
+>
+> **Team & Credits:** Jointly created by **Nikunj Goyal** (Team Lead — Agentic Orchestration, Baselines, Evaluation & UI), **Aaditya Singh** (Corpus Ingestion, Partitioned Retrieval & Calibration), and **Atharva Chauhan** (Provenance Engine, NLI/SCS, Stance Divergence & Verification). This public repository mirrors the full team codebase with all contributors' work preserved.
 
 ## Quickstart
 
